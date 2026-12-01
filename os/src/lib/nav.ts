@@ -39,6 +39,7 @@ export const COACH_TABS = [
 
 export const SETTINGS_TABS = [
   { id: "profile", label: "Profile" },
+  { id: "avatar", label: "Avatar" },
   { id: "occupation", label: "Work" },
   { id: "equipment", label: "Equipment" },
   { id: "data", label: "Data" },

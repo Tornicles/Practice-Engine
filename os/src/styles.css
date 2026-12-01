@@ -45,12 +45,15 @@
     -moz-osx-font-smoothing: grayscale;
     background: var(--color-background);
     color: var(--color-foreground);
+    overscroll-behavior-y: contain;
+    touch-action: manipulation;
   }
   body {
     min-height: 100dvh;
     background: var(--color-background);
     color: var(--color-foreground);
     font-family: var(--font-sans);
+    overscroll-behavior-y: contain;
   }
   h1,
   h2,

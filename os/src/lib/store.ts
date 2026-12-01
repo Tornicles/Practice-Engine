@@ -4,6 +4,7 @@ import { generateNudges, stageForXp } from "./engine-loop";
 import { createSeed, todayStamp } from "./seed";
 import type {
   AppSettings,
+  AvatarSpec,
   DietaryPrefs,
   Equipment,
   FitnessEvent,
@@ -43,6 +44,7 @@ type Actions = {
   resetDemo: () => void;
   tickDay: () => void;
   updateProfile: (patch: Partial<UserProfile>) => void;
+  updateAvatar: (patch: Partial<AvatarSpec>) => void;
   updateOccupation: (patch: Partial<OccupationProfile>) => void;
   updateEquipment: (patch: Partial<Equipment>) => void;
   updateDietary: (patch: Partial<DietaryPrefs>) => void;
@@ -102,6 +104,13 @@ export const useForge = create<FitnessState & Actions>()(
       },
 
       updateProfile: (patch) => set({ profile: { ...get().profile, ...patch } }),
+      updateAvatar: (patch) =>
+        set({
+          profile: {
+            ...get().profile,
+            avatar: { ...get().profile.avatar, ...patch },
+          },
+        }),
       updateOccupation: (patch) => set({ occupation: { ...get().occupation, ...patch } }),
       updateEquipment: (patch) => set({ equipment: { ...get().equipment, ...patch } }),
       updateDietary: (patch) => set({ dietary: { ...get().dietary, ...patch } }),

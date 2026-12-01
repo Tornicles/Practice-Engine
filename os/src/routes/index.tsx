@@ -1,8 +1,11 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Flame } from "lucide-react";
+import { useState } from "react";
 import { AvatarFigure, AvatarStageBadge } from "@/components/avatar";
+import { AvatarModal } from "@/components/avatar-studio";
 import { Button } from "@/components/ui/button";
 import { AreaLink, Kpi, PageHeader, Panel } from "@/components/engine";
+import { avatarDisplayLabel } from "@/lib/avatars";
 import { readiness, streakDays, todaysSchedule, weeklyVolume } from "@/lib/engine-loop";
 import { parseTabSearch } from "@/lib/nav";
 import { useForge } from "@/lib/store";
@@ -24,6 +27,7 @@ function Home() {
   const weekKm = volume[volume.length - 1]?.km ?? 0;
   const firstName = state.profile.name.split(" ")[0];
   const nudges = state.nudges.filter((n) => !n.dismissed);
+  const [avatarOpen, setAvatarOpen] = useState(false);
 
   return (
     <div>
@@ -32,12 +36,26 @@ function Home() {
         title={`Morning, ${firstName}.`}
         detail="AI suggests, you decide. Check the plan, adapt it to your day, then train."
         action={
-          <div className="flex items-center gap-3">
+          <button
+            type="button"
+            onClick={() => setAvatarOpen(true)}
+            aria-label="Customize avatar"
+            className="group flex items-center gap-3 rounded-md border border-border bg-card px-3 py-2 text-left transition-colors hover:border-primary/50"
+          >
             <AvatarFigure spec={state.profile.avatar} stage={state.avatar.stage} size={52} />
-            <AvatarStageBadge stage={state.avatar.stage} xp={state.avatar.xp} />
-          </div>
+            <div className="min-w-0">
+              <div className="truncate text-xs font-medium text-foreground">
+                {avatarDisplayLabel(state.profile.avatar)}
+              </div>
+              <AvatarStageBadge stage={state.avatar.stage} xp={state.avatar.xp} />
+              <div className="mt-0.5 text-[0.6875rem] text-primary group-hover:underline">
+                Change avatar
+              </div>
+            </div>
+          </button>
         }
       />
+      <AvatarModal open={avatarOpen} onClose={() => setAvatarOpen(false)} />
 
       {nudges.length > 0 ? (
         <div className="mb-6 space-y-2">

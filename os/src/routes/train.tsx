@@ -17,7 +17,8 @@ export const Route = createFileRoute("/train")({
 });
 
 function Train() {
-  const [tab, setTab] = useState("today");
+  const { tab: initialTab } = Route.useSearch();
+  const [tab, setTab] = useState(initialTab ?? "today");
   return (
     <div>
       <PageHeader

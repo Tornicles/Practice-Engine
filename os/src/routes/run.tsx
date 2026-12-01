@@ -16,7 +16,8 @@ export const Route = createFileRoute("/run")({
 });
 
 function Run() {
-  const [tab, setTab] = useState("plan");
+  const { tab: initialTab } = Route.useSearch();
+  const [tab, setTab] = useState(initialTab ?? "plan");
   return (
     <div>
       <PageHeader

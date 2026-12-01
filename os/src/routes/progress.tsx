@@ -1,7 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { AvatarFigure, AvatarStageBadge } from "@/components/avatar";
+import { AvatarModal } from "@/components/avatar-studio";
+import { Button } from "@/components/ui/button";
 import { EmptyState, Kpi, PageHeader, Panel, StatusBadge, TabBar } from "@/components/engine";
+import { avatarDisplayLabel } from "@/lib/avatars";
 import { streakDays, weeklyVolume } from "@/lib/engine-loop";
 import { PROGRESS_TABS, parseTabSearch } from "@/lib/nav";
 import { useForge } from "@/lib/store";
@@ -48,6 +51,7 @@ function Bars({ data, max, format }: { data: { label: string; value: number }[];
 
 function Overview() {
   const state = useForge();
+  const [avatarOpen, setAvatarOpen] = useState(false);
   const streak = streakDays(state);
   const volume = weeklyVolume(state, 8);
   const maxW = Math.max(1, ...volume.map((v) => v.workouts));
@@ -72,25 +76,40 @@ function Overview() {
         </Panel>
       </div>
 
-      <Panel title="Avatar evolution">
+      <Panel
+        title="Avatar evolution"
+        action={
+          <Button type="button" size="sm" variant="outline" onClick={() => setAvatarOpen(true)}>
+            Customize avatar
+          </Button>
+        }
+      >
         <div className="flex flex-wrap items-center gap-6">
           <AvatarFigure spec={state.profile.avatar} stage={state.avatar.stage} size={96} />
-          <div className="space-y-2">
+          <div className="space-y-2.5">
+            <div className="text-sm font-semibold">{avatarDisplayLabel(state.profile.avatar)}</div>
             <AvatarStageBadge stage={state.avatar.stage} xp={state.avatar.xp} />
-            <div className="flex gap-3">
+            <div className="flex flex-wrap gap-4 pt-1">
               {AVATAR_STAGES.map((s) => (
                 <div key={s.id} className="text-center">
-                  <AvatarFigure spec={state.profile.avatar} stage={s.id} size={44} className={s.id === state.avatar.stage ? "" : "opacity-40"} />
-                  <div className="mt-1 font-mono text-[0.625rem] uppercase text-muted-foreground">{s.label}</div>
+                  <AvatarFigure
+                    spec={state.profile.avatar}
+                    stage={s.id}
+                    size={48}
+                    className={s.id === state.avatar.stage ? "" : "opacity-45"}
+                  />
+                  <div className="mt-1 font-mono text-[0.625rem] uppercase text-foreground">{s.label}</div>
+                  <div className="font-mono text-[0.5625rem] text-muted-foreground">{s.xp} XP</div>
                 </div>
               ))}
             </div>
             <p className="max-w-md text-xs text-muted-foreground">
-              Every workout (+20 XP) and run (+15 XP) evolves your avatar. Spark → Ember → Forge → Titan.
+              Every workout (+20 XP) and run (+15 XP) evolves your avatar ring. Spark → Ember → Forge → Titan.
             </p>
           </div>
         </div>
       </Panel>
+      <AvatarModal open={avatarOpen} onClose={() => setAvatarOpen(false)} />
     </div>
   );
 }

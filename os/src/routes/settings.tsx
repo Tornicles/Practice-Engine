@@ -1,14 +1,16 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { toast } from "sonner";
-import { AvatarFigure } from "@/components/avatar";
+import { AvatarFigure, AvatarStageBadge } from "@/components/avatar";
+import { AvatarStudio } from "@/components/avatar-studio";
+import { PWAInstallCard } from "@/components/pwa-install";
 import { Button } from "@/components/ui/button";
 import { Field, PageHeader, Panel, Select, TabBar } from "@/components/engine";
+import { avatarDisplayLabel } from "@/lib/avatars";
 import { downloadExport } from "@/lib/export";
 import { SETTINGS_TABS, parseTabSearch } from "@/lib/nav";
 import { useForge } from "@/lib/store";
 import {
-  AVATAR_STYLE_LABELS,
   EQUIPMENT_LABELS,
   FITNESS_LEVEL_LABELS,
   GOAL_LABELS,
@@ -17,7 +19,7 @@ import {
   SEX_LABELS,
   WORK_TYPE_LABELS,
 } from "@/lib/types";
-import type { AvatarStyle, EquipmentKey, FitnessGoal, FitnessLevel, Sex, WorkType } from "@/lib/types";
+import type { EquipmentKey, FitnessGoal, FitnessLevel, Sex, WorkType } from "@/lib/types";
 
 export const Route = createFileRoute("/settings")({
   validateSearch: parseTabSearch,
@@ -25,27 +27,45 @@ export const Route = createFileRoute("/settings")({
 });
 
 function Settings() {
-  const [tab, setTab] = useState("profile");
+  const { tab: initialTab } = Route.useSearch();
+  const [tab, setTab] = useState(initialTab ?? "profile");
+
+  useEffect(() => {
+    if (initialTab) setTab(initialTab);
+  }, [initialTab]);
+
   return (
     <div>
       <PageHeader
         kicker="Settings"
         title="Your Forge"
-        detail="Profile, work, equipment, and your data. Forge tunes everything around these."
+        detail="Profile, avatar, work, equipment, and your data. Forge tunes everything around these."
       />
       <TabBar tabs={[...SETTINGS_TABS]} value={tab} onChange={setTab} />
-      {tab === "profile" ? <Profile /> : tab === "work" ? <Work /> : tab === "equipment" ? <Equipment /> : <Data />}
+      {tab === "profile" ? (
+        <Profile onOpenAvatar={() => setTab("avatar")} />
+      ) : tab === "avatar" ? (
+        <Panel title="Avatar studio">
+          <AvatarStudio />
+        </Panel>
+      ) : tab === "occupation" ? (
+        <Work />
+      ) : tab === "equipment" ? (
+        <Equipment />
+      ) : (
+        <Data />
+      )}
       <p className="mt-6 border-t border-border pt-4 text-xs text-muted-foreground">{MEDICAL_DISCLAIMER}</p>
     </div>
   );
 }
 
-function Profile() {
+function Profile({ onOpenAvatar }: { onOpenAvatar: () => void }) {
   const profile = useForge((s) => s.profile);
   const updateProfile = useForge((s) => s.updateProfile);
   const updateSettings = useForge((s) => s.updateSettings);
   const coachPersona = useForge((s) => s.settings.coachPersona);
-  const stage = useForge((s) => s.avatar.stage);
+  const avatarState = useForge((s) => s.avatar);
 
   return (
     <div className="space-y-4">
@@ -99,18 +119,24 @@ function Profile() {
         </Field>
       </Panel>
 
-      <Panel title="Your avatar">
-        <div className="flex items-center gap-4">
-          <AvatarFigure spec={profile.avatar} stage={stage} size={72} />
-          <Field label="Style" className="w-48">
-            <Select value={profile.avatar.style} onChange={(e) => updateProfile({ avatar: { ...profile.avatar, style: e.target.value as AvatarStyle } })}>
-              {(Object.keys(AVATAR_STYLE_LABELS) as AvatarStyle[]).map((s) => (
-                <option key={s} value={s}>{AVATAR_STYLE_LABELS[s]}</option>
-              ))}
-            </Select>
-          </Field>
+      <Panel
+        title="Your avatar"
+        action={
+          <Button type="button" size="sm" variant="outline" onClick={onOpenAvatar}>
+            Customize avatar
+          </Button>
+        }
+      >
+        <div className="flex flex-wrap items-center gap-4">
+          <AvatarFigure spec={profile.avatar} stage={avatarState.stage} size={72} />
+          <div className="space-y-1">
+            <div className="text-sm font-semibold">{avatarDisplayLabel(profile.avatar)}</div>
+            <AvatarStageBadge stage={avatarState.stage} xp={avatarState.xp} />
+            <p className="text-xs text-muted-foreground">
+              Pick an athlete portrait, build a custom Forge vector, or upload your own photo.
+            </p>
+          </div>
         </div>
-        <p className="mt-2 text-xs text-muted-foreground">Your avatar evolves with XP — spark, ember, forge, titan.</p>
       </Panel>
 
       <Panel title="Coach personality">
@@ -186,6 +212,7 @@ function Data() {
   const resetDemo = useForge((s) => s.resetDemo);
   return (
     <div className="space-y-4">
+      <PWAInstallCard />
       <Panel title="Your data">
         <p className="text-sm text-muted-foreground">
           Everything Forge knows about you — profile, sessions, meals, runs, scans — exports as one JSON file. Your data, your hands.

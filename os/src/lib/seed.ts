@@ -37,7 +37,14 @@ export function createSeed(): FitnessState {
       goalDetail: "Lose 8 kg and run a 5K without stopping.",
       fitnessLevel: "beginner",
       injuries: "Mild right-knee ache on deep squats — low-impact preferred.",
-      avatar: { skin: "#c98d64", color: "#c9a84e", style: "bolt" },
+      avatar: {
+        mode: "preset",
+        presetId: "striker",
+        skin: "#c98d64",
+        color: "#F7B32B",
+        style: "bolt",
+        accessory: "headband",
+      },
     },
     occupation: {
       workType: "sedentary",

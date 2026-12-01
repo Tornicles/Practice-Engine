@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useRef, useState } from "react";
 import { toast } from "sonner";
+import { AvatarFigure, CoachAvatar } from "@/components/avatar";
 import { Button } from "@/components/ui/button";
 import { AreaLink, EmptyState, PageHeader, Panel, TabBar } from "@/components/engine";
 import { adaptForOccupation, coachChat, occupationAdaptation } from "@/lib/ai";
@@ -75,12 +76,35 @@ function Chat() {
 
   return (
     <div className="mx-auto max-w-2xl">
-      <Panel title={`Forge · ${PERSONA_LABELS[state.settings.coachPersona]} mode`}>
+      <Panel
+        title={`Forge · ${PERSONA_LABELS[state.settings.coachPersona]} mode`}
+        action={<CoachAvatar size={28} />}
+      >
         <div className="mb-4 max-h-[50vh] space-y-3 overflow-y-auto">
           {messages.map((m, i) => (
-            <div key={i} className={cn("max-w-[85%] rounded-md p-3 text-sm", m.from === "you" ? "ml-auto bg-secondary" : "border border-border bg-card")}>
-              <div className="engine-kicker mb-1">{m.from === "you" ? "You" : "Forge"}</div>
-              <p className="whitespace-pre-wrap">{m.text}</p>
+            <div
+              key={i}
+              className={cn(
+                "flex items-start gap-2.5",
+                m.from === "you" ? "flex-row-reverse" : "flex-row",
+              )}
+            >
+              {m.from === "you" ? (
+                <AvatarFigure spec={state.profile.avatar} stage={state.avatar.stage} size={32} className="mt-0.5" />
+              ) : (
+                <CoachAvatar size={32} className="mt-0.5" />
+              )}
+              <div
+                className={cn(
+                  "max-w-[82%] rounded-md p-3 text-sm",
+                  m.from === "you" ? "bg-secondary" : "border border-border bg-card",
+                )}
+              >
+                <div className="engine-kicker mb-1">
+                  {m.from === "you" ? state.profile.name.split(" ")[0] : "Coach Forge"}
+                </div>
+                <p className="whitespace-pre-wrap">{m.text}</p>
+              </div>
             </div>
           ))}
           <div ref={bottomRef} />

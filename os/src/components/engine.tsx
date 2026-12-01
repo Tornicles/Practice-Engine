@@ -116,14 +116,14 @@ export function TabBar({
 }) {
   const items = tabs.map((t) => (typeof t === "string" ? { id: t, label: t } : t));
   return (
-    <div className="mb-4 flex gap-1 overflow-x-auto border-b border-border">
+    <div className="mb-4 flex gap-0.5 overflow-x-auto border-b border-border sm:gap-1">
       {items.map((t) => (
         <button
           key={t.id}
           type="button"
           onClick={() => onChange(t.id)}
           className={cn(
-            "h-11 shrink-0 px-3 text-xs uppercase tracking-wider",
+            "h-11 shrink-0 px-2.5 text-[0.6875rem] uppercase tracking-wider sm:px-3.5 sm:text-xs",
             value === t.id ? "border-b-2 border-primary text-foreground" : "text-muted-foreground",
           )}
         >

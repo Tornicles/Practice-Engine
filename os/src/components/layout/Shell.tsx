@@ -14,10 +14,12 @@ import {
 import { useEffect, useState } from "react";
 import { Toaster } from "sonner";
 import { AvatarFigure } from "@/components/avatar";
+import { OfflineIndicator, PWAInstallButton } from "@/components/pwa-install";
 import { Button } from "@/components/ui/button";
 import { readiness, streakDays, todaysSchedule } from "@/lib/engine-loop";
 import type { AreaPath } from "@/lib/nav";
 import { useForge } from "@/lib/store";
+import { registerServiceWorker } from "@/lib/use-pwa-install";
 import { cn } from "@/lib/utils";
 
 const items: { name: string; href: AreaPath; icon: typeof Home }[] = [
@@ -50,6 +52,7 @@ export function Shell() {
 
   useEffect(() => {
     let cancelled = false;
+    registerServiceWorker();
     void Promise.resolve(useForge.persist.rehydrate()).then(() => {
       if (!cancelled) useForge.getState().hydrate();
     });
@@ -107,8 +110,12 @@ export function Shell() {
           </div>
         </nav>
         <div className="border-t border-sidebar-border p-3">
-          <Link to="/settings" className="flex items-center gap-2.5 px-2">
-            <AvatarFigure spec={profile.avatar} stage={state.avatar.stage} size={32} />
+          <Link
+            to="/settings"
+            search={{ tab: "avatar" }}
+            className="flex items-center gap-2.5 rounded-md px-2 py-1.5 transition-colors hover:bg-secondary/60"
+          >
+            <AvatarFigure spec={profile.avatar} stage={state.avatar.stage} size={36} />
             <div className="min-w-0">
               <div className="truncate text-xs font-medium">{profile.name}</div>
               <div className="truncate font-mono text-[0.625rem] uppercase tracking-wider text-muted-foreground">
@@ -131,6 +138,20 @@ export function Shell() {
                 <X className="size-5" />
               </button>
             </div>
+            <Link
+              to="/settings"
+              search={{ tab: "avatar" }}
+              onClick={() => setOpen(false)}
+              className="mb-4 flex items-center gap-3 rounded-md border border-border bg-card p-2.5"
+            >
+              <AvatarFigure spec={profile.avatar} stage={state.avatar.stage} size={40} />
+              <div className="min-w-0">
+                <div className="truncate text-xs font-semibold">{profile.name}</div>
+                <div className="truncate font-mono text-[0.625rem] uppercase tracking-wider text-muted-foreground">
+                  {state.avatar.stage} · {state.avatar.xp} XP
+                </div>
+              </div>
+            </Link>
             {items.map((item) => (
               <Link
                 key={item.href}
@@ -175,6 +196,15 @@ export function Shell() {
             >
               Ready <strong className="ml-1 text-primary">{ready}</strong>
             </span>
+            <PWAInstallButton />
+            <Link
+              to="/settings"
+              search={{ tab: "avatar" }}
+              aria-label="Open avatar studio"
+              className="grid size-10 place-items-center rounded-full md:hidden"
+            >
+              <AvatarFigure spec={profile.avatar} stage={state.avatar.stage} size={32} />
+            </Link>
             <Link to={nextHref}>
               <Button size="sm">{sched.strengthDue ? "Start workout" : sched.runDue ? "Start run" : "Train"}</Button>
             </Link>
@@ -183,7 +213,7 @@ export function Shell() {
         <main className="flex-1 px-4 py-6 pb-24 md:px-8 md:pb-8">
           <Outlet />
         </main>
-        <nav className="fixed inset-x-0 bottom-0 z-20 flex border-t border-border bg-background md:hidden">
+        <nav className="fixed inset-x-0 bottom-0 z-20 flex border-t border-border bg-background pb-[env(safe-area-inset-bottom)] md:hidden">
           {mobileTabs.map((tab) => {
             const active =
               tab.href === "/"
@@ -206,6 +236,7 @@ export function Shell() {
           })}
         </nav>
       </div>
+      <OfflineIndicator />
       <Toaster theme="dark" position="bottom-right" />
     </div>
   );

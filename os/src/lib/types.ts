@@ -69,11 +69,24 @@ export const GOAL_LABELS: Record<FitnessGoal, string> = {
 export type FitnessLevel = "beginner" | "intermediate" | "advanced";
 export type Sex = "male" | "female" | "other";
 export type AvatarStyle = "spark" | "bolt" | "wave";
+export type AvatarMode = "preset" | "custom" | "photo";
+export type AvatarPresetId =
+  | "striker"
+  | "valkyrie"
+  | "ironclad"
+  | "flow"
+  | "phoenix"
+  | "mentor";
+export type AvatarAccessory = "none" | "headband" | "visor" | "crest";
 
 export interface AvatarSpec {
+  mode?: AvatarMode;
+  presetId?: AvatarPresetId;
+  photoDataUrl?: string;
   skin: string;
   color: string;
   style: AvatarStyle;
+  accessory?: AvatarAccessory;
 }
 
 export interface UserProfile {
