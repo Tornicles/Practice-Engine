@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "registryVersion": "2026-12-02.1",
+  "identityReferenceSheet": {
+    "file": "/human-coaches/portraits/trainers-sheet.webp",
+    "dimensions": { "width": 1086, "height": 1448 },
+    "sourcePrototype": "/assets/aistudio/FORM_Fitness_Complete__2__639b30ad.html",
+    "coaches": [
+      {
+        "id": "nova",
+        "name": "Nova",
+        "identityVersion": "nova-v1",
+        "panel": "upper-left",
+        "portrait": "/human-coaches/portraits/nova-portrait.png",
+        "face": "/human-coaches/portraits/nova-face.png"
+      },
+      {
+        "id": "atlas",
+        "name": "Atlas",
+        "identityVersion": "atlas-v1",
+        "panel": "upper-middle",
+        "portrait": "/human-coaches/portraits/atlas-portrait.png",
+        "face": "/human-coaches/portraits/atlas-face.png"
+      },
+      {
+        "id": "kai",
+        "name": "Kai",
+        "identityVersion": "kai-v1",
+        "panel": "upper-right",
+        "portrait": "/human-coaches/portraits/kai-portrait.png",
+        "face": "/human-coaches/portraits/kai-face.png"
+      },
+      {
+        "id": "maya",
+        "name": "Maya",
+        "identityVersion": "maya-v1",
+        "panel": "lower-left",
+        "portrait": "/human-coaches/portraits/maya-portrait.png",
+        "face": "/human-coaches/portraits/maya-face.png"
+      },
+      {
+        "id": "jade",
+        "name": "Jade",
+        "identityVersion": "jade-v1",
+        "panel": "lower-middle",
+        "portrait": "/human-coaches/portraits/jade-portrait.png",
+        "face": "/human-coaches/portraits/jade-face.png"
+      },
+      {
+        "id": "orion",
+        "name": "Orion",
+        "identityVersion": "orion-v1",
+        "panel": "lower-right",
+        "portrait": "/human-coaches/portraits/orion-portrait.png",
+        "face": "/human-coaches/portraits/orion-face.png"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "id": "nova-bodyweight-squat-pulse-front-v1",
+      "legacyId": "nova-squat-front-v1",
+      "coachId": "nova",
+      "identityVersion": "nova-v1",
+      "exerciseId": "squat",
+      "variantId": "bodyweight-pulse",
+      "viewId": "front",
+      "kind": "video",
+      "ready": true,
+      "label": "Nova · Bodyweight squat (pulse preview)",
+      "presentationNote": "AI-generated movement preview · includes a partial rise and second dip (squat pulse). Not a standard single-repetition squat. Log only the repetitions you complete.",
+      "sources": [
+        {
+          "src": "/human-coaches/motion/nova/squat-front-v1.mp4",
+          "type": "video/mp4",
+          "bytes": 1648084
+        }
+      ],
+      "poster": "/human-coaches/motion/nova/squat-front-v1-poster.jpg",
+      "durationSeconds": 8,
+      "loopStartSeconds": 0,
+      "loopEndSeconds": 8,
+      "loopable": false,
+      "loop": false,
+      "width": 768,
+      "height": 1344,
+      "frameRate": 24,
+      "capabilities": {
+        "playPause": true,
+        "seek": true,
+        "freeOrbit": false,
+        "loop": false,
+        "availableViews": ["front"]
+      },
+      "provenance": {
+        "reviewed": true,
+        "sourceKind": "generated-video",
+        "sourcePortraitId": "nova-v1",
+        "referenceFile": "/human-coaches/portraits/trainers-sheet.webp",
+        "referencePanel": "upper-left",
+        "provider": "Canva",
+        "generationId": "7d6fb678-c6da-4af2-add1-8968458664e8",
+        "videoAssetId": "VAHcnCNL_GM",
+        "reviewOutcome": "Accepted as human-style squat pulse movement preview (verified at 0.5s, 3.5s, 7.0s for face/hair/outfit/watch continuity); NOT accepted as a standard single-repetition bodyweight squat.",
+        "deliveryConversion": "Original video re-encoded to H.264 (768x1344, 24fps, 192 frames) with audio removed and faststart metadata. Extracted verbatim from FORM_Fitness_Complete__2__639b30ad.html.",
+        "sha256": "fe209f6d9704881def775bad7a7d1d4785140e2a30b894145bc8037d3f2cd8f2"
+      }
+    }
+  ],
+  "referenceVideos": [
+    {
+      "id": "barbell-squat",
+      "displayTitle": "Barbell back squat",
+      "exerciseId": "squat",
+      "src": "/human-coaches/videos/barbell-squat.webm",
+      "poster": "/human-coaches/videos/barbell-squat-poster.jpg",
+      "durationSeconds": 7.1,
+      "width": 1280,
+      "height": 720,
+      "codec": "vp9",
+      "bytes": 564942,
+      "author": "FitnessScape",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "sha256": "2440985661c3533a4ce78472b0f4577dbdf023aff3f8f9a225bbb5ff8071b1e9",
+      "note": "Real-person barbell demonstration separate from the six fictional human coaches."
+    },
+    {
+      "id": "bent-over-row",
+      "displayTitle": "Bent-over barbell row",
+      "exerciseId": "db-row",
+      "src": "/human-coaches/videos/bent-over-row.webm",
+      "poster": "/human-coaches/videos/bent-over-row-poster.jpg",
+      "durationSeconds": 5.166,
+      "width": 1280,
+      "height": 720,
+      "codec": "vp9",
+      "bytes": 376097,
+      "author": "FitnessScape",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "sha256": "f6b90f2f72e9020dcc261fadb09725913fa31719a8614de26fab372826987f62",
+      "note": "Real-person barbell demonstration separate from the six fictional human coaches."
+    },
+    {
+      "id": "shoulder-press",
+      "displayTitle": "Standing barbell shoulder press",
+      "exerciseId": "overhead-press",
+      "src": "/human-coaches/videos/shoulder-press.webm",
+      "poster": "/human-coaches/videos/shoulder-press-poster.jpg",
+      "durationSeconds": 6.9,
+      "width": 1280,
+      "height": 720,
+      "codec": "vp9",
+      "bytes": 463728,
+      "author": "FitnessScape",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "sha256": "c0ffde36fca4e9702460ffe35ce2dea50f4c0a5ad9ef426d134466a45d0e3b7a",
+      "note": "Real-person barbell demonstration separate from the six fictional human coaches."
+    }
+  ]
+}

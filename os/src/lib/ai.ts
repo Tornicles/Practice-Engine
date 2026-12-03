@@ -1,3 +1,8 @@
+// StrideForge — Server-Side AI Provider Abstraction (Google Gemini @google/genai + Optional xAI Fallback)
+// API keys remain strictly server-side via process.env; never exposed to browser bundles.
+// Upstream failures are transparently returned so the client can show real status & deterministic offline fallbacks.
+
+import { GoogleGenAI } from "@google/genai";
 import { createServerFn } from "@tanstack/react-start";
 import { buildTemplateSession } from "./exercises";
 import type {
@@ -11,54 +16,155 @@ import type {
   WorkoutPlan,
 } from "./types";
 
-type ChatResult = { ok: true; text: string } | { ok: false; error: string };
+type ChatResult =
+  | { ok: true; text: string; provider: "google_gemini_server" | "xai_server"; model: string }
+  | { ok: false; error: string; provider: "none" | "google_gemini_server" | "xai_server" };
 
-async function chat(system: string, user: string, maxTokens = 600): Promise<ChatResult> {
-  const apiKey = process.env.XAI_API_KEY;
-  if (!apiKey) return { ok: false, error: "AI is not available in this environment" };
-  const res = await fetch("https://api.x.ai/v1/chat/completions", {
-    method: "POST",
-    headers: { "Content-Type": "application/json", Authorization: `Bearer ${apiKey}` },
-    body: JSON.stringify({
-      model: "grok-4.5",
-      temperature: 0.4,
-      max_tokens: maxTokens,
-      messages: [
-        { role: "system", content: system },
-        { role: "user", content: user },
-      ],
-    }),
+function getGeminiClient(): GoogleGenAI | null {
+  const apiKey = process.env.GEMINI_API_KEY;
+  if (!apiKey) return null;
+  return new GoogleGenAI({
+    apiKey,
+    httpOptions: {
+      headers: {
+        "User-Agent": "aistudio-build",
+      },
+    },
   });
-  if (!res.ok) return { ok: false, error: `xAI API error ${res.status}` };
-  const body = (await res.json()) as { choices: { message: { content: string } }[] };
-  return { ok: true, text: body.choices[0]?.message.content ?? "" };
+}
+
+async function chat(
+  system: string,
+  user: string,
+  opts?: { maxTokens?: number; jsonMode?: boolean },
+): Promise<ChatResult> {
+  const gemini = getGeminiClient();
+  if (gemini) {
+    try {
+      const response = await gemini.models.generateContent({
+        model: "gemini-4-hydrogen",
+        contents: user,
+        config: {
+          systemInstruction: system,
+          ...(opts?.jsonMode ? { responseMimeType: "application/json" } : {}),
+        },
+      });
+      const text = (response.text ?? "").trim();
+      if (!text) return { ok: false, error: "Gemini returned an empty response.", provider: "google_gemini_server" };
+      return { ok: true, text, provider: "google_gemini_server", model: "gemini-4-hydrogen" };
+    } catch (err) {
+      const msg = err instanceof Error ? err.message : "Gemini request failed";
+      return { ok: false, error: `Gemini API error: ${msg}`, provider: "google_gemini_server" };
+    }
+  }
+
+  const xaiKey = process.env.XAI_API_KEY;
+  if (!xaiKey) {
+    return {
+      ok: false,
+      error: "Cloud AI provider is not configured in this environment (deterministic local intelligence remains active).",
+      provider: "none",
+    };
+  }
+
+  try {
+    const res = await fetch("https://api.x.ai/v1/chat/completions", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Authorization: `Bearer ${xaiKey}` },
+      body: JSON.stringify({
+        model: "grok-4.5",
+        temperature: 0.4,
+        max_tokens: opts?.maxTokens ?? 600,
+        messages: [
+          { role: "system", content: system },
+          { role: "user", content: user },
+        ],
+      }),
+    });
+    if (!res.ok) return { ok: false, error: `xAI API error ${res.status}`, provider: "xai_server" };
+    const body = (await res.json()) as { choices: { message: { content: string } }[] };
+    return {
+      ok: true,
+      text: body.choices[0]?.message.content ?? "",
+      provider: "xai_server",
+      model: "grok-4.5",
+    };
+  } catch (err) {
+    const msg = err instanceof Error ? err.message : "Network error";
+    return { ok: false, error: `Cloud AI request failed: ${msg}`, provider: "xai_server" };
+  }
 }
 
 async function chatVision(system: string, user: string, imageDataUrl: string): Promise<ChatResult> {
-  const apiKey = process.env.XAI_API_KEY;
-  if (!apiKey) return { ok: false, error: "AI is not available in this environment" };
-  const res = await fetch("https://api.x.ai/v1/chat/completions", {
-    method: "POST",
-    headers: { "Content-Type": "application/json", Authorization: `Bearer ${apiKey}` },
-    body: JSON.stringify({
-      model: "grok-4.5",
-      temperature: 0.2,
-      max_tokens: 600,
-      messages: [
-        { role: "system", content: system },
-        {
-          role: "user",
-          content: [
-            { type: "text", text: user },
-            { type: "image_url", image_url: { url: imageDataUrl } },
+  const gemini = getGeminiClient();
+  if (gemini) {
+    try {
+      const match = imageDataUrl.match(/^data:(image\/[a-zA-Z0-9.+-]+);base64,(.+)$/);
+      if (!match) {
+        return { ok: false, error: "Unsupported image format for vision analysis.", provider: "google_gemini_server" };
+      }
+      const response = await gemini.models.generateContent({
+        model: "gemini-4-hydrogen",
+        contents: {
+          parts: [
+            { inlineData: { mimeType: match[1], data: match[2] } },
+            { text: user },
           ],
         },
-      ],
-    }),
-  });
-  if (!res.ok) return { ok: false, error: `xAI vision error ${res.status}` };
-  const body = (await res.json()) as { choices: { message: { content: string } }[] };
-  return { ok: true, text: body.choices[0]?.message.content ?? "" };
+        config: {
+          systemInstruction: system,
+          responseMimeType: "application/json",
+        },
+      });
+      const text = (response.text ?? "").trim();
+      if (!text) return { ok: false, error: "Gemini Vision returned empty response.", provider: "google_gemini_server" };
+      return { ok: true, text, provider: "google_gemini_server", model: "gemini-4-hydrogen" };
+    } catch (err) {
+      const msg = err instanceof Error ? err.message : "Gemini vision request failed";
+      return { ok: false, error: `Gemini Vision error: ${msg}`, provider: "google_gemini_server" };
+    }
+  }
+
+  const xaiKey = process.env.XAI_API_KEY;
+  if (!xaiKey) {
+    return {
+      ok: false,
+      error: "Cloud vision provider is not configured in this environment — edit or type items manually.",
+      provider: "none",
+    };
+  }
+  try {
+    const res = await fetch("https://api.x.ai/v1/chat/completions", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Authorization: `Bearer ${xaiKey}` },
+      body: JSON.stringify({
+        model: "grok-4.5",
+        temperature: 0.2,
+        max_tokens: 600,
+        messages: [
+          { role: "system", content: system },
+          {
+            role: "user",
+            content: [
+              { type: "text", text: user },
+              { type: "image_url", image_url: { url: imageDataUrl } },
+            ],
+          },
+        ],
+      }),
+    });
+    if (!res.ok) return { ok: false, error: `xAI vision error ${res.status}`, provider: "xai_server" };
+    const body = (await res.json()) as { choices: { message: { content: string } }[] };
+    return {
+      ok: true,
+      text: body.choices[0]?.message.content ?? "",
+      provider: "xai_server",
+      model: "grok-4.5",
+    };
+  } catch (err) {
+    const msg = err instanceof Error ? err.message : "Vision request failed";
+    return { ok: false, error: `Cloud vision failed: ${msg}`, provider: "xai_server" };
+  }
 }
 
 function parseJson(text: string): Record<string, unknown> | null {
@@ -72,7 +178,7 @@ function parseJson(text: string): Record<string, unknown> | null {
 }
 
 // ---------------------------------------------------------------------------
-// Templates: deterministic fallbacks used when AI is unavailable.
+// Templates: deterministic fallbacks used when cloud AI is unavailable.
 // Always labeled "template" in the UI — never presented as AI-generated.
 // ---------------------------------------------------------------------------
 
@@ -158,6 +264,16 @@ export function occupationAdaptation(occ: OccupationProfile): string {
 // Server functions — AI suggests, you decide. Every result starts as a draft.
 // ---------------------------------------------------------------------------
 
+export const getCloudAiProviderStatus = createServerFn({ method: "GET" }).handler(async () => {
+  const hasGemini = Boolean(process.env.GEMINI_API_KEY);
+  const hasXai = Boolean(process.env.XAI_API_KEY);
+  return {
+    configuredProvider: hasGemini ? "google_gemini_server" : hasXai ? "xai_server" : "deterministic_local",
+    model: hasGemini ? "gemini-4-hydrogen" : hasXai ? "grok-4.5" : "strideforge-rules-v5",
+    cloudAvailable: hasGemini || hasXai,
+  };
+});
+
 export const generateWorkout = createServerFn({ method: "POST" })
   .validator(
     (input: {
@@ -173,7 +289,7 @@ export const generateWorkout = createServerFn({ method: "POST" })
     const out = await chat(
       "You are Forge, an AI personal trainer for home workouts. Bodyweight and minimal equipment only. Never invent exercises outside common calisthenics and dumbbell/band moves. Return JSON only.",
       `Build a ${data.minutes}-minute ${data.focus} home workout, level ${data.level}/3. Equipment: ${data.equipment.join(", ")}. Injuries to avoid: ${data.injuries || "none"}. Work context: ${data.occupationNote}. Return JSON: {"title":"","blocks":[{"name":"","sets":3,"reps":12,"seconds":0,"restSec":45,"cue":""}]} — use reps OR seconds per block, 4-8 blocks.`,
-      700,
+      { maxTokens: 700, jsonMode: true },
     );
     if (!out.ok) return { ok: false as const, error: out.error };
     const json = parseJson(out.text);
@@ -185,7 +301,7 @@ export const extractGroceries = createServerFn({ method: "POST" })
   .validator((input: { imageDataUrl: string }) => input)
   .handler(async ({ data }) => {
     const out = await chatVision(
-      "You read grocery photos. List every visible food ingredient as JSON only. Be conservative — only name what you can see.",
+      "You read grocery photos. List every visible food ingredient as JSON only. Be conservative — only name what you can see. Never guess hidden allergens or exact calories.",
       'Return JSON: {"ingredients":[{"name":"","qty":""}]}',
       data.imageDataUrl,
     );
@@ -196,15 +312,36 @@ export const extractGroceries = createServerFn({ method: "POST" })
     return { ok: true as const, ingredients: json.ingredients as { name: string; qty?: string }[] };
   });
 
+export const recognizeMealPhoto = createServerFn({ method: "POST" })
+  .validator((input: { imageDataUrl: string }) => input)
+  .handler(async ({ data }) => {
+    const out = await chatVision(
+      "You identify candidate foods in a meal photograph. Be conservative, include confidence 0.1-0.9 and rough serving estimate. Never claim exact calories or hidden ingredients/allergens. Return JSON only.",
+      'Return JSON: {"items":[{"name":"","servings":1,"confidence":0.65}]}',
+      data.imageDataUrl,
+    );
+    if (!out.ok) return { ok: false as const, error: out.error };
+    const json = parseJson(out.text);
+    if (!json || !Array.isArray(json.items)) {
+      return { ok: false as const, error: "Could not parse candidate meal foods from image." };
+    }
+    return {
+      ok: true as const,
+      provider: out.provider,
+      model: out.model,
+      items: json.items as { name: string; servings?: number; confidence?: number }[],
+    };
+  });
+
 export const planMeals = createServerFn({ method: "POST" })
   .validator(
     (input: { ingredients: string[]; diet: string; allergies: string[]; calorieTarget?: number }) => input,
   )
   .handler(async ({ data }) => {
     const out = await chat(
-      "You are Forge's nutrition coach. Build meals ONLY from the listed ingredients. Respect diet and allergies strictly. Return JSON only.",
+      "You are Forge's nutrition coach. Build meals ONLY from the listed ingredients. Respect diet and allergies strictly. Never claim guaranteed allergen-free cross-contact safety or prescribe <1200 kcal. Return JSON only.",
       `Ingredients on hand: ${data.ingredients.join(", ") || "none listed"}. Diet: ${data.diet}. Allergies: ${data.allergies.join(", ") || "none"}. Daily target: ${data.calorieTarget ?? "not set"} kcal. Return JSON: {"meals":[{"name":"","ingredients":[""],"prepMin":15,"calories":500,"proteinG":30,"tags":["lunch"]}]} — 3 meals.`,
-      700,
+      { maxTokens: 700, jsonMode: true },
     );
     if (!out.ok) return { ok: false as const, error: out.error };
     const json = parseJson(out.text);
@@ -218,7 +355,7 @@ export const planRunProgression = createServerFn({ method: "POST" })
     const out = await chat(
       "You are Forge's run coach. Build a safe walk/run progression. 10% weekly volume rule. Return JSON only.",
       `Goal: ${data.goal}. Longest recent run: ${data.longestRunKm} km. Days per week: ${data.daysPerWeek}. Return JSON: {"title":"","weeks":[[{"day":"Tuesday","type":"walk_run","title":"","detail":"","targetMin":30}]]} — 8 weeks, 2-3 sessions per week.`,
-      800,
+      { maxTokens: 800, jsonMode: true },
     );
     if (!out.ok) return { ok: false as const, error: out.error };
     const json = parseJson(out.text);
@@ -236,26 +373,27 @@ export const adaptForOccupation = createServerFn({ method: "POST" })
     const out = await chat(
       "You are Forge's programming coach. Adapt training to the user's work life. Short, practical, no fluff.",
       `Work type: ${data.workType}, ${data.hoursPerDay}h/day. Plan: ${data.planTitle}. Give 3-4 concrete adaptations (session length, timing, intensity, recovery). Plain text, under 120 words.`,
-      300,
+      { maxTokens: 300 },
     );
     if (!out.ok) return { ok: false as const, error: out.error };
     return { ok: true as const, text: out.text.trim() };
   });
 
 export const coachChat = createServerFn({ method: "POST" })
-  .validator((input: { message: string; context: string; persona: string }) => input)
+  .validator((input: { message: string; context: string; persona: string; agents?: string[] }) => input)
   .handler(async ({ data }) => {
     const personaLine =
       data.persona === "drill"
-        ? "Direct, no-nonsense, military-lite."
+        ? "Direct, no-nonsense, structured."
         : data.persona === "cheer"
-          ? "Warm, high-energy, encouraging."
+          ? "Warm, encouraging, supportive."
           : "Calm, steady, practical.";
+    const agentsLine = data.agents?.length ? `Coordinated specialists: ${data.agents.join(", ")}.` : "";
     const out = await chat(
-      `You are Forge, an AI personal trainer. ${personaLine} You suggest — the user decides. Never give medical diagnoses or contradict a clinician. Keep replies under 120 words.`,
-      `Context: ${data.context}\n\nUser: ${data.message}`,
-      350,
+      `You are StrideForge's Master Fitness AI Orchestrator. ${personaLine} ${agentsLine} Ground every answer ONLY in the supplied user context — never fabricate physiological measurements, PRs, readiness scores, or medical diagnoses. Never prescribe extreme diets (<1200 kcal). Keep replies clear and concise (under 140 words).`,
+      `Authorized Context: ${data.context}\n\nUser: ${data.message}`,
+      { maxTokens: 380 },
     );
-    if (!out.ok) return { ok: false as const, error: out.error };
-    return { ok: true as const, text: out.text.trim() };
+    if (!out.ok) return { ok: false as const, error: out.error, provider: out.provider };
+    return { ok: true as const, text: out.text.trim(), provider: out.provider, model: out.model };
   });

@@ -1,0 +1,339 @@
+Prompt 7 of 8: Fitness Business and Community
+
+Continue developing the existing FORM Android fitness application by implementing the complete fitness business and community system. This phase must connect trainers, clients, gyms, fitness creators, workout content, paid services and community activities into working experiences.
+
+Build on the functionality developed in the previous prompts, including onboarding, workouts, activity tracking, exercise recording, human-style digital coaches, AI assistants, the trainer academy, client management and live coaching. Preserve the existing design and connect these features through shared accounts, records and permissions.
+
+The goal is for a trainer to operate a fitness business, a creator to publish and sell workout content, a gym to manage its services, and a member to discover professionals, purchase appropriate services, participate in communities and share selected fitness activities.
+
+Inspect the existing application first
+
+Review the actual project before making changes. Identify the framework, Android implementation, backend, database, authentication, navigation, media storage, notification services and existing integrations. Determine which features are working, which are partially implemented, which are visual demonstrations and which are absent.
+
+Previous prompts describe intended functionality; verify what the code actually delivers. Reuse existing client records, workout programs, appointments, media assets, activity records and coaching sessions. Extend incomplete features where practical.
+
+If the project currently contains an HTML prototype, distinguish its working frontend behavior from the native Android and backend functionality still required. Use the prototype as a design reference while implementing the necessary application behavior.
+
+Create a concise implementation checklist, then begin building. Complete the work that can be completed with the available environment. Record missing credentials, unavailable services or external approvals precisely, and continue with independent work.
+
+Professional identities and business profiles
+
+Add professional profiles for independent trainers, fitness creators, gyms and studios. A person should be able to use the application as a fitness member and also operate a professional account without maintaining disconnected identities.
+
+Trainer profiles should include a biography, specialties, supported training formats, languages, service locations, availability, relevant qualifications, portfolio content and published offers. Support draft, published, suspended and archived profile states.
+
+Keep public profile information separate from private legal, payment and account verification information. Trainers should be able to preview their public profile before publishing it.
+
+Distinguish account identity verification, reviewed professional qualifications, academy course completion and customer reviews. Each badge must have a defined source of evidence. Completing a FORM academy course must not automatically create an externally accredited professional certification.
+
+Maintain the established human-style digital coaches and their identities. Identify them clearly as digital coaches. Community member profiles and professional marketplace listings must represent the actual account or business behind them.
+
+Trainer storefronts and service catalogs
+
+Give each approved seller a storefront containing their published services and products. Support individual coaching, group sessions, in-person training, remote coaching, session packages, facility memberships, workout programs and video collections where the application can fulfill them.
+
+Every offer must define its delivery method, price, currency, duration where applicable, included benefits, availability, cancellation conditions, refund terms and access period. A package must state the number of sessions or credits included and when they expire. A recurring membership must explain the renewal amount, renewal interval and cancellation behavior before purchase.
+
+Use versioned offers so that a customer’s order preserves the description, price and terms they accepted. Updating a storefront must not silently rewrite existing purchases.
+
+Connect digital products to real programs or processed media. Connect services to actual availability and a responsible trainer or business. Prevent publication when required fulfillment information is missing.
+
+Provide draft previews, publication controls and archiving. Explain what happens to existing customers when a product is withdrawn or a seller becomes unavailable.
+
+Discovery, search and local fitness services
+
+Build discovery screens for trainers, gyms, classes, programs, clubs and events. Support useful filters such as training specialty, language, service format, availability, price range and location.
+
+Connect local discovery to the existing Google Maps and Google Places integration where it is configured. Let the user choose a search area manually or grant location access. Only display calculated distances when the application has the information required to calculate them.
+
+Keep an external place listing separate from a verified FORM business account. A gym appearing in Google Places must not automatically become a verified seller or imply a commercial relationship with FORM.
+
+Allow members to save professionals, businesses, programs and events. Provide useful empty states and a way to broaden filters.
+
+Recommendations should use understandable signals such as selected interests, availability and explicit preferences. Clearly identify sponsored placements. Do not fabricate reviews, nearby businesses, available appointments or popularity statistics to fill the interface.
+
+Booking, scheduling and session packages
+
+Extend the appointment and live-coaching system from Prompt 6. Add business availability, service duration, preparation buffers, capacity, locations, staff assignments and required resources such as rooms or equipment.
+
+Support consultations, individual appointments, recurring sessions and group classes. Display the appointment’s relevant time zone and the member’s local time where they differ. Handle daylight-saving changes deliberately, especially for recurring appointments.
+
+Use temporary reservations during checkout. Holds must expire and release inventory. Confirm a booking only when its required inventory and payment or package entitlement are both valid.
+
+Prevent simultaneous requests from booking the same trainer, room or final class place. Consume package credits exactly once. Rescheduling should move the reservation consistently and preserve the relevant payment or credit relationship.
+
+Implement cancellation, attendance, no-show and waitlist behavior according to the published service rules. Show any charge or credit consequence before the customer confirms a change.
+
+Define recovery when payment completes after a reservation expires. The system must either obtain valid replacement inventory with the customer’s agreement or enter an appropriate resolution and refund workflow.
+
+Android purchase and billing rules
+
+Classify every paid offer before implementing checkout. Create a billing decision record covering the offer type, benefits, distribution channel, supported region and applicable payment route. Verify the current official requirements during implementation.
+
+Google Play generally requires its billing system for in-app digital content, subscriptions and paid app features, subject to applicable exceptions and programs. Physical services, including gym memberships, receive different treatment. Certain paid online services between two individuals can qualify for an exception when the service is not available for replay afterward. A recorded coaching session therefore needs its own assessment. [Play Console Help](https://support.google.com/googleplay/android-developer/answer/9858738?hl=en\&utm_source=chatgpt.com)
+
+Apply this classification to workout videos, premium digital-coach features, digital programs, in-person sessions, live remote coaching and mixed memberships. Do not assume one checkout method is appropriate for the entire catalog.
+
+Use the supported billing route for each offer. Keep provider credentials out of the Android client. Complete purchase verification using provider test environments where available. Clearly distinguish test purchases from production transactions.
+
+Payments, subscriptions and access rights
+
+Keep orders, payments, subscriptions, entitlements, bookings and payouts as separate records with explicit relationships. A single paid flag is insufficient to represent these workflows.
+
+The backend must verify purchase evidence before granting access. A button click, browser redirect or client-side success message must not unlock content or confirm a paid booking by itself.
+
+Handle pending purchases, successful payments, failures, cancellation, renewal, expiry, refunds and disputes. Apply provider-specific grace periods or account holds only when supported by the actual integration.
+
+Process duplicate and out-of-order provider events safely. Use verified event signatures, idempotent operations and reconciliation with authoritative provider state. Repeated notifications must not create additional orders, credits, subscriptions or seller earnings.
+
+Support restoration of eligible purchases and explain how purchases connect to the signed-in FORM account. Prevent one account from claiming another account’s benefits.
+
+Cancellation, expiry and refund behavior must follow the purchased terms and applicable provider requirements. A subscription cancellation may stop future renewal while preserving access until its recorded end date. A refund may require a different entitlement adjustment.
+
+Calculate amounts on the server using currency-aware precision. Preserve the accepted price and show any changed amount before checkout. Store appropriate transaction references without collecting raw card details.
+
+Trainer earnings, commissions and payouts
+
+Add an earnings dashboard backed by actual transaction records. Distinguish customer payments, platform fees, refunds, seller earnings, available payout balances and completed payouts.
+
+Use an auditable ledger for financial movements. Correct mistakes through recorded adjustments or reversals so that transaction history remains explainable.
+
+Support configurable platform fees and clearly show how a seller’s net amount is calculated. Apply tax handling through the configured system and supported jurisdictional rules; do not invent tax rates or claim unsupported tax coverage.
+
+Connect seller onboarding to the selected payment provider where marketplace payouts are supported. Display the provider’s actual account status and any outstanding onboarding requirements.
+
+Keep payout states accurate: pending, processing, completed, failed or otherwise defined by the provider. A failed payout must not erase the underlying earnings record.
+
+Provide transaction filters, downloadable statements and reconciliation tools appropriate to the implementation. Protect financial information through organization and role permissions. Sample transactions must remain visibly labeled and excluded from real business reporting.
+
+Gym, studio and team operations
+
+Support business organizations with one or more locations. Add appropriate roles for owners, managers, trainers, front-desk staff and finance staff.
+
+Allow businesses to manage opening hours, staff availability, class schedules, rooms, equipment, membership benefits and attendance. Connect classes to the existing training content and coaching infrastructure.
+
+Membership eligibility should determine relevant benefits, such as facility access, class registration or appointment credits. Evaluate access using the membership’s actual effective dates and state.
+
+Implement class rosters, capacity limits, waitlists and check-in flows. If using QR codes, validate them against the correct session or membership and prevent replay from creating duplicate attendance.
+
+Restrict each role to the information required for its work. Front-desk access should not expose private coaching notes or payout controls. A trainer should access clients according to current assignments and permissions.
+
+Removing a staff member must revoke their business access while preserving the records needed to explain past appointments and actions.
+
+Client relationships and business communication
+
+Extend the client management system from Prompt 6 with inquiries, consultation requests, lead stages, assigned staff, follow-up tasks and a communication history.
+
+A prospect should be able to become a client without creating disconnected customer records. Preserve the relationship between their inquiry, purchases, bookings, programs and coaching sessions.
+
+Separate transactional communication from promotional communication. Store communication preferences and respect opt-outs. Keep private assessments, wellness information and coaching notes outside marketing views.
+
+Provide templates for appointment reminders, consultation responses, package renewal reminders and follow-up drafts. Show the intended recipients and message content before an external communication is sent.
+
+Track the actual communication state. A queued notification is not necessarily delivered, and provider acceptance is not proof that a person read it. Display delivery or read information only when the integration supports that evidence.
+
+Allow staff to manage tasks and reminders inside the application. Testing must use designated test accounts and channels.
+
+Creator studio and paid workout content
+
+Expand the existing recording and media tools into a creator studio. Support capturing or uploading workout videos, adding titles and descriptions, selecting cover images, preparing captions, organizing lessons and attaching content to programs.
+
+Provide clear media states such as draft, uploading, processing, ready, published and failed. Support interrupted uploads and useful recovery from processing errors.
+
+If editing tools offer trimming, cropping, captions or overlays, make the resulting behavior explicit. A claimed exported video must be an actual rendered media file containing those edits.
+
+Allow creators to build structured programs with sessions, exercises, progression notes and relevant supporting material. Reuse the existing exercise and program models.
+
+Give creators a storefront preview and a customer preview. They should be able to choose which portions are available before purchase and which require an entitlement.
+
+Protect paid and private media through backend authorization and appropriately limited delivery URLs. Hiding a play button is not sufficient access control.
+
+Record content ownership, asset sources and relevant permissions. Obtain separate permission when client recordings are reused for marketing or paid content.
+
+Maintain the approved appearance of the human-style digital coaches. Only advertise exercise demonstrations for which matching playable assets exist. Preserve the relationship between the selected coach, the displayed identity and the actual exercise media.
+
+Community profiles and social feeds
+
+Create a community experience built around real member accounts and intentional sharing. Support public and private profiles, following, follow requests where appropriate, saved posts, reactions and comments.
+
+Members should be able to share text, photographs, workout clips, program milestones and selected activity summaries. The sharing screen must show what information will become visible and to whom.
+
+Provide a following feed and a discovery feed with defined ordering, pagination and sensible loading states. Feed counts and engagement statistics must come from actual records.
+
+Allow users to edit or delete their posts, manage comments, mute accounts, block users and report content. Make these actions available from the relevant profile, post or conversation.
+
+Keep the underlying private workout separate from its shared representation. Sharing a workout summary should not expose every field in the original record.
+
+Label demonstration accounts and seeded content clearly in development environments. Keep fictional digital coaches identifiable as digital characters rather than presenting them as human customers, reviewers or community members.
+
+Clubs, groups and community events
+
+Support public, private and invitation-based groups. Members should be able to discover eligible groups, request access, accept invitations, participate and leave.
+
+Provide owner, moderator and member roles. Add group descriptions, rules, announcements, discussions, event listings and membership controls.
+
+Private group access must be enforced in backend responses, search results, notifications, media links and previews. Removing a member should revoke future access according to the group’s rules.
+
+Allow authorized organizers to create workouts, meetups, running clubs, workshops and live coaching events. Reuse the existing scheduling and live-session systems.
+
+Events should include the organizer, format, capacity, registration rules, location information, time zone and cancellation policy. Support registration, waitlists, reminders and organizer updates.
+
+Distinguish an event saved to a personal calendar from a confirmed place, a paid booking and a successfully joined live session.
+
+Protect sensitive meeting locations. Public discovery should not expose someone’s home address simply because they organize a private session there.
+
+Challenges, achievements and leaderboards
+
+Build challenges around canonical activity and workout records already maintained by the application. Support goals such as workout consistency, completed sessions, eligible distance or participation in a structured program.
+
+Before enrollment, show the scoring method, activity window, eligible sources, participation requirements, time zone and tie-breaking rules. Preserve the rule version that participants accepted.
+
+Distinguish GPS-recorded activities, device imports and manually entered activities. Apply the published rules to each source.
+
+Deduplicate activity imports and repeated synchronization. Sharing an activity several times must not create several contributions to the same challenge. Define how edits and deletions affect previously calculated scores.
+
+Keep simulated activity and demonstration data outside measured-performance competitions. Missing GPS samples must not become invented distance.
+
+Allow private participation and control over public leaderboard identity. Support accessible participation options and goals that accommodate rest days.
+
+Use achievements tied to actual recorded events. Suspicious results should enter a reviewable process with an explanation and appeal route, rather than producing an unsupported accusation.
+
+Integrate external activity sources, including Strava, only through the configured, authorized integration and its permitted uses.
+
+Privacy for activities, routes and recordings
+
+Keep precise location history, client assessments, private recordings, body measurements and coaching notes private by default.
+
+Provide understandable sharing controls for duration, distance, pace, route, images and other supported activity fields. Let users preview the information that will be shared.
+
+Implement route privacy in the shared data itself. Excluded start and end areas must also be excluded from relevant API responses, thumbnails and downloadable representations. A visual mask over an otherwise exposed route is insufficient.
+
+Inspect and remove unintended location metadata from public media derivatives. Preserve originals privately where the user has chosen to retain them.
+
+Separate permission to record a session from permission to publish or commercially reuse the recording. Display the audience and purpose clearly.
+
+Changes to visibility, group membership and blocking must propagate through access checks, feeds and cached delivery according to a defined policy. Explain the practical difference between preventing future access inside FORM and controlling copies someone previously downloaded.
+
+Prevent notification previews, search indexing and analytics exports from becoming alternative routes to private information.
+
+Reviews, qualifications and marketplace trust
+
+Allow eligible customers to review purchased products or completed services. Define review eligibility for attended, cancelled, refunded and disputed bookings.
+
+Connect any verified-purchase or verified-session label to the actual qualifying record. Prevent unlimited separate reviews for one qualifying transaction.
+
+Support review editing, seller responses, reporting and moderation history. Preserve legitimate negative feedback.
+
+If an endorsement or review has a disclosed commercial relationship, show the appropriate disclosure. Do not generate testimonials, transformation stories or customer outcomes and present them as real.
+
+Provide a process for updating expired qualifications or removing badges when their supporting evidence is no longer valid. Verification must remain specific about what was checked.
+
+Community moderation and reporting
+
+Implement moderation as an operational workflow with reports, queues, assigned reviewers, evidence, decisions, actions and appeals.
+
+Google Play’s user-generated-content requirements include ongoing moderation and appropriate in-app reporting and blocking controls. Public community features must make reporting users and content, and blocking users, available within the application. Require acceptance of the relevant terms before users contribute content. [Play Console Help](https://support.google.com/googleplay/android-developer/answer/9876937?hl=en-GB\&utm_source=chatgpt.com)
+
+Support reports for posts, comments, profiles, reviews, messages and relevant live-session incidents. Give the reporter confirmation that a report was submitted without exposing confidential moderation information.
+
+Implement proportionate actions such as content removal, posting restrictions or account suspension. Record the actor, reason, affected resource and time.
+
+Keep reporting and blocking understandable as separate actions. Define how blocking affects messages, mentions, invitations and other interactions, and enforce that behavior on the backend.
+
+Limit moderators to the evidence necessary for their role. Community moderation must not grant unrestricted access to private client health records.
+
+Treat community text, media and external links as untrusted input throughout the interface and AI systems.
+
+Business and community AI assistants
+
+Extend the AI assistant architecture from Prompt 5 with assistants that support business and community work.
+
+A storefront assistant can draft service descriptions from the trainer’s approved information. A content assistant can prepare captions, lesson descriptions and publishing plans. A business assistant can explain bookings, sales and retention using authorized records. A moderation assistant can organize reports and suggest review priorities.
+
+Ground numerical answers in actual records with the relevant dates, currency, units and filters. Where data is insufficient, say what is missing.
+
+Keep drafts separate from actions that affect other people or money. Publishing content, sending messages, changing prices, issuing refunds and modifying bookings must require the relevant permission and an explicit action through the application.
+
+An assistant must not manufacture qualifications, testimonials, sales, client transformations or revenue. It must not access another trainer’s clients or use instructions embedded in a community post to expand its authority.
+
+Preserve the existing selected coach and assistant identities across these workflows.
+
+Business analytics and reporting
+
+Create useful dashboards for trainers, creators and business owners, based on the records available to each role.
+
+Include sales, refunds, net receipts, earnings, payout status, booking utilization, attendance, cancellations, membership retention and program engagement where the underlying events exist.
+
+Define each metric. Distinguish money collected from earned revenue and completed payouts. Distinguish a booking request from a confirmed appointment and an attended session.
+
+Apply consistent date ranges, time zones and currency handling. Do not combine different currencies into one total without an explicit conversion method and source.
+
+Provide drill-down views so a business owner can trace a total to its supporting transactions or events.
+
+Use honest empty states when there is no data. Label estimates, forecasts and sample records. AI-generated explanations must reconcile with the same filtered records used by the dashboard.
+
+Backend records, permissions and synchronization
+
+Extend the current backend with the records required for organizations, staff permissions, professional profiles, offer versions, availability, reservations, orders, payments, entitlements, subscriptions, ledger entries and payouts.
+
+Add community profiles, relationships, posts, audience controls, groups, memberships, event registrations, challenges, reviews and moderation cases.
+
+Reuse existing identifiers for users, clients, workouts, programs, media and coaching sessions. Avoid competing copies of the same booking or activity.
+
+Enforce organization boundaries, ownership and role permissions on the server. Check access to individual objects and media, including when someone changes an identifier in a request.
+
+Use auditable state changes and safe retries for financially or operationally significant operations. Preserve correlations between a provider event, the corresponding order and the resulting entitlement or ledger change.
+
+Support offline drafts where practical. Recheck current authorization, prices, capacity and eligibility before synchronizing actions that depend on shared state.
+
+An offline interface may show a pending booking request; it must not present that request as a confirmed reservation before the server accepts it.
+
+Android experience and accessibility
+
+Integrate the new features into the existing mobile navigation. Members should be able to find community and discovery features easily, while trainers and business owners have a clear professional workspace.
+
+Design for phone screens, one-handed interaction, readable forms and straightforward checkout. Preserve form state during navigation and recover gracefully from interrupted uploads, network changes and application restarts.
+
+Support screen-reader labels, scalable text, adequate contrast, accessible touch targets, captions and reduced-motion preferences.
+
+Provide loading, empty, pending, failed and successful states for each important workflow. Show actionable explanations when a service is unavailable.
+
+Give users control over group notifications, marketing messages, activity updates and transactional notifications where appropriate. Respect blocked accounts and muted groups.
+
+Make subscription terms, recurring charges, cancellation actions and purchase history easy to locate.
+
+Verification and complete user journeys
+
+Verify complete journeys through the implemented frontend, backend and configured provider test systems.
+
+Demonstrate a trainer creating a professional profile, publishing a properly classified service, setting availability and receiving a customer booking. Verify the payment or package entitlement, the reservation, the existing coaching-session connection, attendance, review eligibility and the corresponding earnings records.
+
+Demonstrate a creator publishing a processed workout program, a customer completing a verified test purchase, and that customer accessing the purchased content from another authorized session. Verify purchase restoration, cancellation or refund behavior and the resulting access state.
+
+Demonstrate a business creating a class, assigning a trainer and room, accepting registrations, handling the final available place and recording attendance. Confirm that concurrent requests cannot exceed capacity.
+
+Demonstrate a member joining a private group, sharing a selected workout summary, entering an eligible challenge and receiving credit once from the original activity. Verify that an unauthorized account cannot retrieve the private post or its media.
+
+Demonstrate reporting content, blocking an account, reviewing the report and applying a recorded moderation action. Verify that prohibited interactions remain blocked through direct requests.
+
+Test duplicate purchase notifications, delayed events, expired checkout holds, interrupted payments, package-credit reuse, subscription expiry, partial refunds, failed payouts and changes to staff permissions.
+
+Inspect shared route payloads and exported media, not just screenshots. Confirm that excluded coordinates and private fields are absent from the shared representations.
+
+Verify that business dashboard totals reconcile with the underlying ledger and that demonstration data does not appear as real revenue or engagement.
+
+Choose meaningful tests around these failure cases and permissions. Resolve defects found in the journeys before marking the phase complete.
+
+Deliverables and completion report
+
+Deliver the updated Android application source, backend changes, database migrations, configuration documentation and any updated frontend preview maintained by the project.
+
+Include the product billing classification, permission model, supported provider integrations, test account instructions and a concise guide to the business and community workflows. List required configuration names without exposing secrets.
+
+Report what is implemented and verified, what works against provider test environments, what is configured for production and what remains blocked. Identify actual blockers and the specific action required to resolve each one.
+
+Provide a build artifact only if it was successfully generated. State the device or emulator coverage actually used for verification.
+
+Keep Prompt 8 available for the consolidated integration and production release work. Complete the business and community functionality and its own verification during this phase.
+
+Begin by inspecting the existing application, then implement these additions as connected features within FORM.

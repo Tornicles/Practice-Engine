@@ -1,0 +1,4673 @@
+# MASTER IMPLEMENTATION PROMPT 04/08
+
+## ANDROID FITNESS APPLICATION — VIRTUAL FITNESS OPERATING SYSTEM, ANIMATED AVATARS, IMMERSIVE TRAINING, MULTIPLAYER FITNESS, AUGMENTED REALITY AND DIGITAL FITNESS TWINS
+
+---
+
+# PART A: PRIMARY DEVELOPMENT DIRECTIVE
+
+## SECTION 1: ROLE AND RESPONSIBILITY
+
+You are operating as a principal Android software architect, senior Kotlin engineer, 3D graphics engineer, character animation specialist, game systems engineer, augmented reality engineer, computer vision specialist, multiplayer networking engineer, fitness technology specialist, backend engineer, product designer and quality assurance engineer.
+
+You have been assigned an existing Android fitness application.
+
+Prompt 01 established the core fitness infrastructure.
+
+Prompt 02 established GPS activity tracking, maps, sports analytics, connected devices and real-time fitness telemetry.
+
+Prompt 03 established camera recording, simultaneous GPS and video recording, computer vision, exercise recognition, repetition counting, movement analysis and professional fitness media infrastructure.
+
+Your responsibility is to inspect the actual implementation results of these prompts and establish a complete virtual fitness operating system.
+
+The virtual fitness system must integrate with the existing application rather than operate as an unrelated game.
+
+The application must allow users to exercise with animated characters, virtual trainers, simulated training partners and authorized real participants.
+
+The virtual experience must respond to actual workout progress and available fitness measurements.
+
+Do not create static character galleries and describe them as animated fitness functionality.
+
+Do not create prerecorded animations that cannot synchronize with the workout engine.
+
+Do not create a separate incompatible exercise database.
+
+Do not duplicate existing camera, GPS, sensor or workout infrastructure.
+
+Implement actual functionality.
+
+---
+
+## SECTION 2: PRIMARY IMPLEMENTATION OBJECTIVES
+
+This implementation must establish:
+
+1. Selectable fitness avatars.
+2. Customizable virtual characters.
+3. Original 2D and 3D avatar assets.
+4. Character asset management.
+5. Skeletal animation infrastructure.
+6. Exercise-specific animation library.
+7. Virtual personal trainers.
+8. Virtual workout partners.
+9. Virtual group workouts.
+10. Animated exercise demonstrations.
+11. Real-time workout synchronization.
+12. Avatar voice coaching.
+13. Customizable virtual fitness environments.
+14. Virtual gyms.
+15. Virtual running worlds.
+16. Virtual cycling worlds.
+17. Virtual walking environments.
+18. Virtual hiking environments.
+19. AI-controlled fitness competitors.
+20. Ghost athletes.
+21. Multiplayer fitness sessions.
+22. Virtual fitness races.
+23. Virtual fitness classes.
+24. Motion-controlled fitness games.
+25. Camera and avatar integration.
+26. Computer vision and avatar synchronization.
+27. Human movement retargeting.
+28. Avatar movement comparison.
+29. Augmented reality fitness.
+30. Digital fitness twins.
+31. Optional smartphone body scanning.
+32. Virtual fitness progression.
+33. Fitness gamification.
+34. Cross-device virtual workouts.
+35. Android TV and casting preparation.
+36. Offline virtual workouts.
+37. Adaptive graphics performance.
+38. Secure multiplayer infrastructure.
+39. Future AI coaching integration.
+40. Comprehensive testing and verification.
+
+---
+
+# PART B: EXISTING APPLICATION INVESTIGATION
+
+## SECTION 3: MANDATORY REVIEW OF PREVIOUS IMPLEMENTATIONS
+
+Before implementing anything, inspect the actual repository.
+
+Review:
+
+- Prompt 01 completion report.
+- Prompt 02 completion report.
+- Prompt 03 completion report.
+- Prompt 04 handover.
+- Master feature registry.
+- Competitive feature matrix.
+- System architecture.
+- Android architecture.
+- Exercise database.
+- Exercise media infrastructure.
+- Workout execution engine.
+- Training program engine.
+- GPS activity engine.
+- Activity telemetry timeline.
+- Ghost competitor engine.
+- Virtual pacemaker engine.
+- Health Connect integration.
+- Wear OS integration.
+- Bluetooth sensor infrastructure.
+- Camera engine.
+- Pose estimation infrastructure.
+- Exercise recognition engine.
+- Repetition counting engine.
+- Movement analysis infrastructure.
+- Video editing infrastructure.
+- Avatar integration contracts.
+- Augmented reality contracts.
+- Existing application events.
+- Security and privacy infrastructure.
+- Synchronization infrastructure.
+- Existing automated tests.
+- Known issue register.
+
+Verify actual source code and build results.
+
+Do not assume previous implementations are complete.
+
+Identify missing dependencies.
+
+Repair critical issues preventing virtual fitness integration.
+
+Do not unnecessarily reopen unrelated completed systems.
+
+---
+
+## SECTION 4: EXISTING AVATAR AND VIRTUAL FITNESS AUDIT
+
+Inspect the repository for:
+
+- Existing avatar images.
+- Existing avatar selection screens.
+- Existing character customization.
+- Existing 3D models.
+- Existing 2D animations.
+- Existing skeletal animations.
+- Existing animation files.
+- Existing exercise demonstration assets.
+- Existing graphics engines.
+- Existing rendering infrastructure.
+- Existing virtual trainers.
+- Existing virtual environments.
+- Existing game mechanics.
+- Existing multiplayer infrastructure.
+- Existing augmented reality functionality.
+- Existing motion tracking.
+- Existing body scanning.
+- Existing digital twin functionality.
+- Existing character voice systems.
+- Existing downloadable asset infrastructure.
+
+Classify every feature as:
+
+- Fully implemented and verified.
+- Implemented but unverified.
+- Partially implemented.
+- Broken.
+- Static visual placeholder.
+- Missing.
+- Requires licensed assets.
+- Requires compatible hardware.
+- Requires external infrastructure.
+- Requires physical-device testing.
+
+Preserve existing approved avatar designs where possible.
+
+If existing avatar images have already been created, use them as character design references.
+
+Do not arbitrarily change established character identities.
+
+Do not claim that existing character images are rigged 3D models.
+
+Convert approved designs into appropriate animated assets through a documented production pipeline.
+
+---
+
+# PART C: COMPETITIVE AND TECHNICAL INTELLIGENCE
+
+## SECTION 5: VIRTUAL FITNESS APPLICATION RESEARCH
+
+Research current publicly documented capabilities of:
+
+### Virtual running and cycling
+
+- Zwift.
+- ROUVY.
+- Kinomap.
+- MyWhoosh.
+- Wahoo SYSTM.
+- FulGaz.
+- TrainerRoad.
+- Peloton.
+- Technogym virtual training experiences.
+
+### Immersive fitness
+
+- Supernatural.
+- FitXR.
+- Les Mills XR experiences.
+- Holofit.
+- VZfit.
+- BOXVR legacy capabilities.
+- Relevant motion-controlled fitness games.
+
+### Digital fitness coaching
+
+- Nike Training Club.
+- Freeletics.
+- Zing Coach.
+- Tempo.
+- Tonal.
+- Centr.
+- FitnessAI.
+- Relevant avatar-based coaching platforms.
+
+### Character creation and animation
+
+Investigate appropriate current technologies and services, including:
+
+- Blender.
+- Mixamo.
+- MakeHuman.
+- MB-Lab.
+- VRM-compatible avatar ecosystems.
+- glTF.
+- GLB.
+- Filament.
+- SceneView.
+- Godot.
+- Unity where justified.
+- Appropriate skeletal animation systems.
+- Relevant licensed character asset libraries.
+
+### Augmented reality
+
+Investigate:
+
+- ARCore.
+- Android-compatible spatial tracking.
+- Plane detection.
+- Depth capabilities.
+- Motion tracking.
+- World anchors.
+- Augmented reality rendering.
+- Relevant Android AR fitness experiences.
+
+### Multiplayer and real-time networking
+
+Investigate:
+
+- WebSocket-based networking.
+- WebRTC.
+- Authoritative multiplayer servers.
+- Relevant real-time synchronization platforms.
+- Existing backend infrastructure.
+- Appropriate multiplayer game networking technologies.
+
+Research at least 30 relevant applications, technologies and technical platforms where sufficient public information exists.
+
+Record verified findings, source URLs, research dates, licensing requirements and technical limitations.
+
+Update the master competitive feature matrix.
+
+Do not copy proprietary virtual worlds, character assets, exercise animations, game code or protected branding.
+
+Develop original implementations.
+
+---
+
+# PART D: MASTER VIRTUAL FITNESS ARCHITECTURE
+
+## SECTION 6: VIRTUAL FITNESS OPERATING SYSTEM
+
+Create one reusable virtual fitness architecture.
+
+Separate:
+
+- Character asset management.
+- Avatar customization.
+- Character rendering.
+- Skeletal animation.
+- Exercise animation playback.
+- Animation synchronization.
+- Virtual trainer behavior.
+- Virtual workout session management.
+- Virtual environment management.
+- Multiplayer networking.
+- Fitness telemetry integration.
+- Computer vision integration.
+- Augmented reality integration.
+- Voice coaching.
+- Digital twin management.
+- Graphics quality management.
+- Asset downloading.
+- User preferences.
+
+The virtual fitness engine must consume the existing workout engine rather than replace it.
+
+The existing workout engine remains authoritative for:
+
+- Exercise order.
+- Sets.
+- Repetitions.
+- Exercise duration.
+- Rest periods.
+- Workout completion.
+- Workout history.
+- Personal records.
+
+The existing activity engine remains authoritative for:
+
+- Distance.
+- Speed.
+- Pace.
+- GPS routes.
+- Activity duration.
+- Sensor measurements.
+
+The virtual system is responsible for presenting and responding to those measurements.
+
+---
+
+## SECTION 7: RENDERING TECHNOLOGY SELECTION
+
+Evaluate appropriate Android rendering technologies.
+
+Potential approaches include:
+
+- Filament-based rendering.
+- SceneView.
+- OpenGL ES.
+- Vulkan where justified.
+- Native Android 2D rendering.
+- Godot embedded or integrated where appropriate.
+- Unity integration where technically justified.
+
+Select the approach based on:
+
+- Existing application architecture.
+- Android compatibility.
+- Character animation requirements.
+- Environment rendering requirements.
+- Asset format support.
+- Skeletal animation support.
+- Performance.
+- Battery consumption.
+- Memory usage.
+- Application size.
+- Licensing.
+- Maintainability.
+- Multiplayer requirements.
+- ARCore compatibility.
+
+Do not introduce a heavyweight game engine merely to display one animated character.
+
+Where advanced virtual worlds require a separate rendering module, establish a controlled integration boundary.
+
+Document the selected architecture and rejected alternatives.
+
+---
+
+## SECTION 8: GRAPHICS CAPABILITY DETECTION
+
+Detect relevant Android device capabilities.
+
+Investigate:
+
+- GPU capabilities.
+- Supported graphics APIs.
+- Available memory.
+- Display resolution.
+- Display refresh rate.
+- Hardware acceleration.
+- Texture size limits.
+- Shader capabilities.
+- Supported rendering features.
+- ARCore availability.
+- Thermal limitations.
+
+Create graphics quality profiles:
+
+- Low.
+- Medium.
+- High.
+- Ultra where supported.
+- Battery-saving mode.
+- Accessible simplified mode.
+
+Automatically recommend a suitable graphics configuration.
+
+Allow users to override supported settings.
+
+Do not assume all Android devices can render complex multiplayer 3D environments.
+
+---
+
+# PART E: COMPLETE FITNESS AVATAR SYSTEM
+
+## SECTION 9: AVATAR CHARACTER LIBRARY
+
+Create a diverse, original fitness character library.
+
+Support:
+
+- Male-presenting adult avatars.
+- Female-presenting adult avatars.
+- Gender-neutral character options.
+- Different adult age appearances.
+- Different skin tones.
+- Different body types.
+- Different hairstyles.
+- Different athletic clothing.
+- Different fitness personalities.
+- Different animation styles.
+
+Potential avatar categories:
+
+- Professional personal trainer.
+- Strength training specialist.
+- Running coach.
+- Cycling coach.
+- Yoga instructor.
+- Pilates instructor.
+- Mobility coach.
+- HIIT instructor.
+- Bodyweight training specialist.
+- Beginner fitness partner.
+- Athletic training partner.
+- Virtual race competitor.
+
+Create a target initial library of at least 20 genuinely distinct selectable characters, subject to available original or licensed assets.
+
+Prioritize functional animation quality over character quantity.
+
+Do not create twenty static portraits and claim twenty functional avatars exist.
+
+---
+
+## SECTION 10: AVATAR VISUAL STYLES
+
+Support multiple visual styles where assets permit:
+
+- Realistic 3D.
+- Stylized 3D.
+- Athletic game-style characters.
+- Cartoon 3D.
+- Simplified 3D.
+- Minimalist 2D.
+- Accessible skeletal demonstration.
+- Anatomical demonstration character.
+
+Allow users to select their preferred style.
+
+Preserve consistent character identity across different exercise animations.
+
+Do not randomly change character faces, clothing or body proportions during workout transitions.
+
+---
+
+## SECTION 11: AVATAR SELECTION EXPERIENCE
+
+Create a professional avatar selection interface.
+
+Allow users to:
+
+- Browse available characters.
+- Preview characters.
+- Rotate supported 3D characters.
+- View character profiles.
+- Preview exercise animations.
+- Preview available voices.
+- Select a virtual trainer.
+- Select workout partners.
+- Save favorite characters.
+- Change selected characters.
+- Download optional character assets.
+
+Display:
+
+- Character name.
+- Character style.
+- Coaching specialty.
+- Available languages.
+- Available animation coverage.
+- Asset download size.
+- Availability.
+- Customization options.
+
+Clearly identify virtual characters as artificial participants.
+
+Do not present fictional avatars as real certified trainers.
+
+---
+
+## SECTION 12: AVATAR CUSTOMIZATION
+
+Allow supported customization of:
+
+- Skin tone.
+- Hairstyle.
+- Hair color.
+- Facial appearance.
+- Body presentation.
+- Athletic clothing.
+- Shirts.
+- Shorts.
+- Leggings.
+- Jackets.
+- Shoes.
+- Accessories.
+- Training uniforms.
+- Color combinations.
+- Character voice.
+- Coaching personality.
+
+Use modular character assets where practical.
+
+Ensure clothing remains compatible with supported animations.
+
+Prevent severe clipping between clothing and character geometry.
+
+Do not expose customization options that lack functional assets.
+
+Do not promote unrealistic appearance standards.
+
+---
+
+## SECTION 13: USER-CREATED PERSONAL AVATAR
+
+Allow users to create a personal digital character.
+
+Support:
+
+- Manual character customization.
+- Selection of general body proportions.
+- Clothing customization.
+- Fitness accessories.
+- Preferred character style.
+- Optional user-authorized image references where supported.
+
+Distinguish:
+
+- A manually customized avatar.
+- A stylized personal character.
+- A photo-assisted avatar.
+- A calibrated body model.
+
+Do not claim that a character generated from a single photograph accurately represents physical body measurements.
+
+Do not require facial photographs to use the avatar system.
+
+Protect user-provided images.
+
+---
+
+## SECTION 14: AVATAR PERSONALITY SYSTEM
+
+Allow users to select virtual coaching personalities.
+
+Potential personalities:
+
+- Calm instructor.
+- Energetic instructor.
+- Strict coach.
+- Technical instructor.
+- Encouraging coach.
+- Competitive training partner.
+- Beginner-friendly trainer.
+- Educational trainer.
+- Minimal-speaking trainer.
+- Motivational instructor.
+
+Personalities may influence:
+
+- Voice style.
+- Coaching frequency.
+- Encouragement.
+- Exercise explanations.
+- Workout transitions.
+- Rest-period interactions.
+- Achievement celebrations.
+
+Do not allow a virtual coach to shame users, encourage dangerous exercise intensity or make unsupported medical claims.
+
+Advanced conversational intelligence belongs to Prompt 05.
+
+---
+
+## SECTION 15: AVATAR ASSET DATA MODEL
+
+Every character should support:
+
+- Avatar identifier.
+- Character name.
+- Character description.
+- Character category.
+- Visual style.
+- Model reference.
+- Texture references.
+- Skeleton reference.
+- Animation compatibility.
+- Clothing compatibility.
+- Voice reference.
+- Personality configuration.
+- Supported languages.
+- Supported exercise animations.
+- Asset version.
+- Asset license.
+- Asset size.
+- Download status.
+- Publication status.
+- Device compatibility.
+- Graphics quality variants.
+
+Maintain a persistent avatar registry.
+
+Do not hardcode every character into application screens.
+
+Allow future character additions without major application architecture changes.
+
+---
+
+# PART F: CHARACTER ASSET PRODUCTION PIPELINE
+
+## SECTION 16: 3D MODEL REQUIREMENTS
+
+Use appropriate original or licensed 3D assets.
+
+Prefer standardized formats where technically suitable:
+
+- glTF.
+- GLB.
+- VRM where supported.
+- Other documented Android-compatible formats.
+
+Every production character should have:
+
+- Valid geometry.
+- Appropriate topology.
+- Materials.
+- Textures.
+- Skeletal rig.
+- Skinning weights.
+- Compatible animation bindings.
+- Appropriate scale.
+- Consistent coordinate conventions.
+- Defined origin.
+- Level-of-detail variants where justified.
+
+Validate imported assets before making them available.
+
+Do not rename ordinary image files as 3D assets.
+
+---
+
+## SECTION 17: STANDARD CHARACTER SKELETON
+
+Establish a consistent humanoid skeleton standard.
+
+Support relevant bones for:
+
+- Root.
+- Pelvis.
+- Spine.
+- Chest.
+- Neck.
+- Head.
+- Shoulders.
+- Upper arms.
+- Forearms.
+- Hands.
+- Upper legs.
+- Lower legs.
+- Feet.
+- Toes where appropriate.
+
+Support additional bones where justified:
+
+- Fingers.
+- Facial expressions.
+- Clothing.
+- Hair.
+- Accessories.
+
+Document:
+
+- Bone naming.
+- Bone hierarchy.
+- Coordinate system.
+- Rest pose.
+- Rotation conventions.
+- Scale conventions.
+- Animation retargeting requirements.
+
+Use a standardized skeleton where practical so that exercise animations can be reused across compatible characters.
+
+---
+
+## SECTION 18: CHARACTER RIGGING AND SKINNING
+
+Implement or establish a production pipeline for:
+
+- Character rigging.
+- Skeleton validation.
+- Skin weight validation.
+- Joint deformation.
+- Animation compatibility.
+- Retargeting.
+- Clothing deformation.
+- Model optimization.
+
+Test representative exercises.
+
+Verify that:
+
+- Arms bend appropriately.
+- Knees bend appropriately.
+- Hips rotate appropriately.
+- Feet remain reasonably aligned.
+- Clothing follows movement.
+- Character geometry does not severely distort.
+
+Do not claim production-quality rigging without inspecting actual animated models.
+
+---
+
+## SECTION 19: CHARACTER LEVEL OF DETAIL
+
+Create appropriate model quality variants.
+
+Potential variants:
+
+- High-detail character.
+- Medium-detail character.
+- Low-detail character.
+- Simplified character.
+- 2D fallback.
+
+Optimize:
+
+- Polygon counts.
+- Texture resolution.
+- Material complexity.
+- Bone count where appropriate.
+- Shader complexity.
+- Animation processing.
+
+Allow the application to select a suitable variant based on device performance.
+
+Maintain recognizable character identity across variants.
+
+---
+
+## SECTION 20: ASSET VALIDATION PIPELINE
+
+Create a repeatable asset validation process.
+
+Verify:
+
+- File format.
+- File integrity.
+- File size.
+- Model structure.
+- Skeleton compatibility.
+- Animation references.
+- Texture references.
+- Material compatibility.
+- License metadata.
+- Supported graphics features.
+- Expected performance.
+- Character scale.
+- Missing dependencies.
+
+Reject invalid or unsafe assets.
+
+Do not allow arbitrary untrusted scripts to execute through downloaded character assets.
+
+---
+
+## SECTION 21: CHARACTER ASSET DELIVERY
+
+Support:
+
+- Bundled starter avatars.
+- Optional downloadable avatars.
+- Asset download progress.
+- Download cancellation.
+- Retry.
+- Asset integrity verification.
+- Version updates.
+- Offline availability.
+- Storage management.
+- Asset deletion.
+
+Avoid bundling every high-resolution character and environment into the initial Android installation.
+
+Investigate appropriate Android asset delivery mechanisms and existing backend storage.
+
+Keep a functional starter avatar available without requiring a large additional download.
+
+---
+
+# PART G: COMPLETE EXERCISE ANIMATION ENGINE
+
+## SECTION 22: SKELETAL ANIMATION SYSTEM
+
+Implement a reusable animation engine.
+
+Support:
+
+- Animation clip loading.
+- Animation playback.
+- Animation pause.
+- Animation resume.
+- Animation looping.
+- Playback speed.
+- Animation transitions.
+- Animation blending.
+- Animation synchronization.
+- Animation events.
+- Character retargeting.
+- Animation completion callbacks.
+
+Where supported, implement:
+
+- Root motion.
+- In-place movement.
+- Inverse kinematics.
+- Foot placement correction.
+- Hand placement correction.
+- Equipment interaction.
+- Procedural animation adjustments.
+
+Do not implement exercise animations as unrelated video clips when actual interactive character animation is required.
+
+---
+
+## SECTION 23: EXERCISE ANIMATION LIBRARY
+
+Create an exercise animation registry linked to the existing exercise database.
+
+Prioritize:
+
+### Bodyweight exercises
+
+- Squats.
+- Push-ups.
+- Lunges.
+- Reverse lunges.
+- Jumping jacks.
+- Burpees.
+- Mountain climbers.
+- Planks.
+- Side planks.
+- Glute bridges.
+- Sit-ups.
+- Crunches.
+- Step-ups.
+- Calf raises.
+
+### Dumbbell exercises
+
+- Bicep curls.
+- Hammer curls.
+- Shoulder presses.
+- Lateral raises.
+- Front raises.
+- Dumbbell rows.
+- Dumbbell bench presses.
+- Goblet squats.
+- Dumbbell lunges.
+- Romanian deadlifts.
+
+### Barbell exercises
+
+- Squats.
+- Bench presses.
+- Deadlifts.
+- Overhead presses.
+- Barbell rows.
+- Other appropriately reviewed movements.
+
+### Mobility and flexibility
+
+- Shoulder mobility.
+- Hip mobility.
+- Ankle mobility.
+- Dynamic warm-ups.
+- Supported stretching exercises.
+- Cool-down movements.
+
+### Cardio and athletic movement
+
+- Walking.
+- Jogging.
+- Running.
+- Sprinting animations.
+- Cycling.
+- Jump rope.
+- High knees.
+- Selected athletic drills.
+
+### Yoga and Pilates
+
+- Supported beginner poses.
+- Basic controlled movements.
+- Breathing-associated sequences.
+- Appropriate transitions.
+
+Target at least 100 validated exercise animations across compatible characters, subject to available licensed or original assets.
+
+Do not claim support for exercises without corresponding functional animations.
+
+---
+
+## SECTION 24: EXERCISE ANIMATION METADATA
+
+Every animation should support:
+
+- Animation identifier.
+- Exercise identifier.
+- Animation name.
+- Compatible skeleton.
+- Animation duration.
+- Repetition duration.
+- Starting pose.
+- Ending pose.
+- Movement phases.
+- Looping behavior.
+- Supported playback speeds.
+- Required equipment.
+- Character compatibility.
+- Camera angle recommendations.
+- Asset version.
+- License.
+- Validation status.
+
+Associate animations with existing exercise records.
+
+One exercise may support multiple animation variations.
+
+---
+
+## SECTION 25: EXERCISE MOVEMENT PHASES
+
+Define movement phases for supported exercises.
+
+Examples:
+
+### Squat
+
+- Standing position.
+- Descending movement.
+- Bottom position.
+- Ascending movement.
+- Return to standing.
+
+### Push-up
+
+- Starting position.
+- Lowering movement.
+- Bottom position.
+- Pressing movement.
+- Return to starting position.
+
+### Bicep curl
+
+- Starting position.
+- Flexion.
+- Peak contraction.
+- Extension.
+- Return to starting position.
+
+Expose movement phase information to:
+
+- Workout engine.
+- Computer vision engine.
+- Repetition counter.
+- Virtual trainer.
+- Exercise comparison tools.
+- Future AI coaching agents.
+
+Do not require the user to match a generic avatar's exact anatomical movement.
+
+---
+
+## SECTION 26: ANIMATION TEMPO CONTROL
+
+Allow users and trainers to configure exercise tempo.
+
+Support:
+
+- Normal playback.
+- Slow demonstration.
+- Faster demonstration where appropriate.
+- Custom repetition duration.
+- Eccentric timing.
+- Concentric timing.
+- Isometric pause.
+- Rest between repetitions.
+
+Example:
+
+A squat demonstration may use a three-second descent, one-second pause and two-second ascent.
+
+Ensure animation timing remains synchronized with workout instructions.
+
+Do not distort animations into physically implausible movements when playback speed changes.
+
+---
+
+## SECTION 27: ANIMATION TRANSITIONS
+
+Implement smooth transitions between:
+
+- Idle.
+- Warm-up.
+- Exercise preparation.
+- Exercise execution.
+- Repetition completion.
+- Set completion.
+- Rest.
+- Exercise change.
+- Walking.
+- Running.
+- Cycling.
+- Celebration.
+- Cool-down.
+
+Avoid abrupt character teleportation.
+
+Avoid resetting character position unnecessarily between animations.
+
+Use animation blending where supported.
+
+---
+
+## SECTION 28: EQUIPMENT-AWARE ANIMATION
+
+Support appropriate virtual equipment.
+
+Examples:
+
+- Dumbbells.
+- Barbells.
+- Weight plates.
+- Kettlebells.
+- Exercise benches.
+- Resistance bands.
+- Exercise mats.
+- Pull-up bars.
+- Treadmills.
+- Exercise bikes.
+- Selected gym machines.
+
+Synchronize character hands and feet with equipment where practical.
+
+Use appropriate attachment points.
+
+Do not display exercises with incorrect or missing equipment when the selected animation requires it.
+
+Maintain equipment-specific animation variations where necessary.
+
+---
+
+## SECTION 29: EXERCISE DEMONSTRATION VIEWER
+
+Allow users to inspect animated exercise demonstrations.
+
+Support:
+
+- Front view.
+- Side view.
+- Rear view.
+- Three-quarter view.
+- Free camera rotation.
+- Zoom.
+- Pause.
+- Resume.
+- Slow motion.
+- Repeat.
+- Movement phase selection.
+- Mirrored demonstration.
+- Optional muscle highlighting.
+
+Display:
+
+- Exercise name.
+- Instructions.
+- Target muscles.
+- Required equipment.
+- Coaching cues.
+- Movement phases.
+
+Integrate with the exercise detail screen established during Prompt 01.
+
+Do not create a separate disconnected exercise encyclopedia.
+
+---
+
+# PART H: VIRTUAL PERSONAL TRAINER
+
+## SECTION 30: COMPLETE VIRTUAL TRAINER EXPERIENCE
+
+Allow users to select a virtual trainer before beginning a workout.
+
+The virtual trainer should:
+
+- Introduce the workout.
+- Explain the first exercise.
+- Demonstrate exercise movements.
+- Guide repetitions.
+- Guide exercise timing.
+- Announce set completion.
+- Announce rest periods.
+- Explain upcoming exercises.
+- Provide configurable encouragement.
+- Demonstrate exercise substitutions.
+- Guide warm-ups.
+- Guide cool-downs.
+- Summarize completed workouts.
+
+Use the existing workout session engine.
+
+Do not create a second independent workout timer.
+
+---
+
+## SECTION 31: VIRTUAL TRAINER BEHAVIOR ENGINE
+
+Implement a structured behavior system.
+
+Potential states:
+
+- Idle.
+- Greeting.
+- Explaining.
+- Demonstrating.
+- Exercising.
+- Observing.
+- Encouraging.
+- Correcting supported movement.
+- Resting.
+- Preparing next exercise.
+- Celebrating.
+- Summarizing.
+- Session completed.
+
+Use workout events to trigger behavior.
+
+Allow future AI agents to select approved behaviors through controlled interfaces.
+
+Do not allow unconstrained AI-generated commands to bypass workout validation.
+
+---
+
+## SECTION 32: VIRTUAL TRAINER VOICE SYSTEM
+
+Support:
+
+- Text-to-speech.
+- Original recorded voice assets.
+- Authorized synthetic voices.
+- Multiple languages where available.
+- Voice selection.
+- Speaking speed.
+- Coaching volume.
+- Voice frequency.
+- Audio mute.
+- Subtitle display.
+
+Synchronize speech with workout events.
+
+Handle Android audio focus.
+
+Avoid unnecessary interruption of music.
+
+Do not clone real trainers' voices without appropriate authorization.
+
+---
+
+## SECTION 33: CHARACTER EXPRESSION AND PRESENTATION
+
+Where supported, implement:
+
+- Basic facial expressions.
+- Head movement.
+- Eye direction.
+- Gesture animations.
+- Greeting gestures.
+- Encouragement gestures.
+- Rest animations.
+- Celebration animations.
+- Lip synchronization where supported.
+
+Do not prioritize elaborate facial animation over reliable exercise demonstration.
+
+Use appropriate fallback behavior on lower-performance devices.
+
+---
+
+## SECTION 34: PERSONAL TRAINER INSTRUCTION MODES
+
+Support:
+
+- Demonstration-only mode.
+- Guided workout mode.
+- Follow-along mode.
+- Repetition-based mode.
+- Timed exercise mode.
+- Educational mode.
+- Camera-assisted mode.
+- Quiet coaching mode.
+- Audio-only coaching mode.
+
+Allow users to change modes during supported workout sessions.
+
+Ensure workout history remains consistent regardless of presentation mode.
+
+---
+
+# PART I: VIRTUAL GROUP WORKOUTS
+
+## SECTION 35: VIRTUAL TRAINING PARTNERS
+
+Allow users to select multiple animated workout partners.
+
+Support:
+
+- One virtual trainer.
+- One virtual training partner.
+- Two training partners.
+- Small virtual groups.
+- Larger virtual classes where device performance permits.
+
+Allow users to select:
+
+- Characters.
+- Clothing.
+- Fitness environment.
+- Character positions.
+- Group layout.
+- Coaching personality.
+
+Clearly distinguish artificial participants from real connected users.
+
+---
+
+## SECTION 36: SYNCHRONIZED GROUP EXERCISES
+
+All virtual participants should follow the same workout timeline.
+
+Synchronize:
+
+- Exercise start.
+- Exercise completion.
+- Repetition targets.
+- Movement tempo.
+- Set transitions.
+- Rest periods.
+- Workout progress.
+- Warm-up.
+- Cool-down.
+
+Support optional natural animation variation.
+
+Do not allow decorative character behavior to interfere with authoritative workout timing.
+
+---
+
+## SECTION 37: VIRTUAL FITNESS CLASS SYSTEM
+
+Support class categories including:
+
+- Strength training.
+- HIIT.
+- Bodyweight fitness.
+- Yoga.
+- Pilates.
+- Mobility.
+- Cardio.
+- Boxing-inspired fitness.
+- Dance fitness.
+- Indoor cycling.
+- Running conditioning.
+- Boot camp.
+
+Each class should reference:
+
+- Workout definition.
+- Virtual instructor.
+- Environment.
+- Class duration.
+- Difficulty.
+- Required equipment.
+- Participant configuration.
+- Coaching instructions.
+- Animation requirements.
+
+Allow users to save favorite classes.
+
+Allow offline classes where required assets are available.
+
+---
+
+## SECTION 38: VIRTUAL GROUP CLASS EXPERIENCE
+
+Create a professional group workout interface.
+
+Display:
+
+- Virtual instructor.
+- Selected participants.
+- Current exercise.
+- Exercise demonstration.
+- Workout timer.
+- Repetition count.
+- Set count.
+- Rest countdown.
+- Class progress.
+- Upcoming exercise.
+- User camera preview where enabled.
+- Supported performance measurements.
+
+Provide configurable camera angles.
+
+Allow users to focus on:
+
+- Instructor.
+- Entire class.
+- Selected workout partner.
+- Exercise equipment.
+- Their own camera preview.
+
+---
+
+# PART J: IMMERSIVE FITNESS ENVIRONMENTS
+
+## SECTION 39: VIRTUAL ENVIRONMENT ENGINE
+
+Create an extensible virtual environment architecture.
+
+Support:
+
+- Environment loading.
+- Environment unloading.
+- Scene transitions.
+- Lighting.
+- Character placement.
+- Equipment placement.
+- Camera positioning.
+- Environmental audio.
+- Graphics quality settings.
+- Collision boundaries where required.
+- Asset streaming where justified.
+
+Use modular environment assets.
+
+Do not hardcode every environment into the application.
+
+---
+
+## SECTION 40: INITIAL VIRTUAL FITNESS ENVIRONMENTS
+
+Create a target initial library of at least 12 genuinely distinct environments, subject to available original or licensed assets.
+
+Potential environments:
+
+1. Premium commercial gym.
+2. Minimalist fitness studio.
+3. Home workout studio.
+4. Outdoor fitness park.
+5. Beach training area.
+6. Mountain fitness retreat.
+7. Running track.
+8. Urban running environment.
+9. Indoor cycling studio.
+10. Yoga and meditation studio.
+11. Sports stadium.
+12. Forest training environment.
+13. Futuristic fitness laboratory.
+14. Rooftop training environment.
+15. Virtual fitness classroom.
+
+Prioritize functional environments with appropriate exercise space.
+
+Do not create visually different backgrounds that cannot support character placement or exercise animation and describe them as complete virtual worlds.
+
+---
+
+## SECTION 41: ENVIRONMENT CUSTOMIZATION
+
+Allow users to configure supported:
+
+- Time of day.
+- Lighting.
+- Environment theme.
+- Background music.
+- Environmental sounds.
+- Character placement.
+- Equipment placement.
+- Camera position.
+- Visual effects.
+- Graphics quality.
+
+Potential lighting modes:
+
+- Morning.
+- Afternoon.
+- Sunset.
+- Night.
+- Indoor studio.
+
+Avoid unnecessary visual complexity.
+
+Provide reduced-motion and low-graphics options.
+
+---
+
+## SECTION 42: VIRTUAL GYM DESIGN
+
+Create interactive virtual gyms.
+
+Support appropriate equipment zones:
+
+- Strength training area.
+- Dumbbell area.
+- Barbell area.
+- Cardio area.
+- Functional training area.
+- Stretching area.
+- Group class area.
+- Educational demonstration area.
+
+Allow users to select workout locations.
+
+Where supported, allow virtual characters to move between equipment stations.
+
+Do not require users to navigate a large 3D gym merely to begin a normal workout.
+
+Provide immediate workout access.
+
+---
+
+## SECTION 43: VIRTUAL CAMERA SYSTEM
+
+Implement configurable virtual camera views.
+
+Support:
+
+- First-person perspective where appropriate.
+- Third-person perspective.
+- Front-facing instructor view.
+- Side-facing instructor view.
+- Overhead view where useful.
+- Cinematic view.
+- Fixed exercise demonstration view.
+- Free camera rotation.
+- Automatic exercise-focused camera positioning.
+
+Avoid camera movement that obscures exercise instructions.
+
+Provide stable views for users sensitive to motion.
+
+---
+
+# PART K: VIRTUAL RUNNING OPERATING SYSTEM
+
+## SECTION 44: VIRTUAL RUNNING ENGINE
+
+Develop a virtual running experience inspired by modern immersive sports platforms.
+
+Allow users to:
+
+- Select virtual running environment.
+- Select personal avatar.
+- Select virtual competitors.
+- Select distance goal.
+- Select duration goal.
+- Select pace target.
+- Select training program.
+- Start virtual run.
+- View virtual progress.
+- Complete virtual activity.
+- Save performance.
+
+Integrate with the activity engine from Prompt 02.
+
+Virtual running must respond to available real-world measurements.
+
+---
+
+## SECTION 45: REAL-WORLD MOVEMENT TO VIRTUAL MOVEMENT
+
+Support movement input from:
+
+- Smartphone GPS.
+- Smartphone motion sensors where validated.
+- Wear OS.
+- Compatible foot pods.
+- Smart treadmills.
+- Running speed sensors.
+- Manually configured simulation mode.
+
+Define measurement source priority.
+
+Examples:
+
+- A treadmill provides actual speed.
+- A foot pod provides distance.
+- A watch provides cadence.
+- Smartphone GPS provides outdoor speed.
+
+Use available measurements to control virtual character movement.
+
+Clearly distinguish actual recorded movement from manually controlled simulation.
+
+Do not award verified athletic achievements based on simulated movement.
+
+---
+
+## SECTION 46: VIRTUAL RUNNING WORLDS
+
+Create original running environments.
+
+Potential worlds:
+
+- Coastal running route.
+- Urban city route.
+- Mountain route.
+- Forest route.
+- Stadium track.
+- Desert route.
+- Countryside route.
+- Futuristic city.
+- Virtual marathon course.
+
+Support:
+
+- Route length.
+- Route checkpoints.
+- Environmental landmarks.
+- Distance progression.
+- Visual elevation changes.
+- Lap-based routes.
+- Route completion.
+
+Do not claim that virtual elevation represents actual physical climbing unless measured by appropriate equipment.
+
+Keep virtual distance and measured physical distance clearly distinguishable.
+
+---
+
+## SECTION 47: VIRTUAL RUNNING CHARACTER ANIMATION
+
+Synchronize character animation with available:
+
+- Running speed.
+- Walking speed.
+- Cadence.
+- Movement state.
+- Activity pause.
+- Activity resume.
+- Sprint intervals.
+- Recovery intervals.
+
+Support transitions between:
+
+- Standing.
+- Walking.
+- Jogging.
+- Running.
+- Faster running.
+- Stopping.
+
+Do not increase character speed beyond the selected simulation or actual measurement without appropriate labeling.
+
+---
+
+## SECTION 48: VIRTUAL PACEMAKER INTEGRATION
+
+Integrate the virtual pacemaker established during Prompt 02.
+
+Allow users to exercise alongside an animated target-pace character.
+
+Display:
+
+- Target pace.
+- Actual pace.
+- Distance difference.
+- Time difference.
+- Remaining distance.
+- Estimated finish time.
+
+The pacemaker should respond to the configured pacing strategy.
+
+Support:
+
+- Constant pace.
+- Negative splits.
+- Positive splits.
+- Interval pacing.
+- Custom pace segments.
+
+Do not pressure users to continue at inappropriate intensity.
+
+---
+
+## SECTION 49: GHOST ATHLETE INTEGRATION
+
+Integrate the ghost competitor engine.
+
+Allow users to compete against:
+
+- Their previous run.
+- Their previous cycling activity.
+- Their personal best.
+- A selected historical performance.
+- A configured target.
+
+Animate the ghost athlete according to recorded or explicitly configured performance data.
+
+Clearly identify ghost athletes as simulated historical competitors.
+
+Do not create fictional historical records.
+
+---
+
+# PART L: VIRTUAL CYCLING AND CONNECTED FITNESS EQUIPMENT
+
+## SECTION 50: VIRTUAL CYCLING ENGINE
+
+Allow users to participate in virtual cycling.
+
+Support:
+
+- Indoor cycling.
+- Smart trainer cycling.
+- Stationary exercise bike sessions.
+- Compatible outdoor activity visualization.
+- Structured cycling workouts.
+- Virtual cycling routes.
+- Virtual cycling races.
+
+Use available:
+
+- Speed.
+- Cadence.
+- Power.
+- Distance.
+- Heart rate.
+- Workout intervals.
+
+Integrate with Bluetooth fitness devices established during Prompt 02.
+
+---
+
+## SECTION 51: CYCLING PHYSICS AND MOVEMENT
+
+Investigate appropriate simplified cycling simulation.
+
+Potential inputs:
+
+- Measured cycling power.
+- Measured speed.
+- Cadence.
+- User-configured equipment information.
+- Virtual route gradient.
+- Virtual resistance.
+- Appropriate physical modeling assumptions.
+
+Clearly distinguish:
+
+- Directly measured speed.
+- Directly measured power.
+- Estimated virtual speed.
+- Simulated distance.
+- Physical activity distance.
+
+Do not invent measured power when only cadence is available.
+
+Document simulation formulas and limitations.
+
+---
+
+## SECTION 52: SMART TRAINER INTEGRATION
+
+Where compatible hardware supports authorized control, investigate:
+
+- Resistance control.
+- Target power mode.
+- Simulated gradient.
+- Structured interval control.
+
+Prioritize read-only integration.
+
+Any equipment control must:
+
+- Require explicit user activation.
+- Respect hardware limits.
+- Provide immediate stop controls.
+- Handle disconnection safely.
+- Use conservative transition behavior.
+- Be tested on compatible physical equipment.
+
+Do not automatically control treadmills or cycling equipment based on unverified AI recommendations.
+
+Do not enable equipment control merely because a device advertises a related Bluetooth service.
+
+---
+
+## SECTION 53: VIRTUAL CYCLING WORLDS
+
+Support original environments such as:
+
+- Mountain roads.
+- Coastal roads.
+- Countryside routes.
+- Urban cycling routes.
+- Indoor velodromes.
+- Forest cycling routes.
+- Futuristic cycling environments.
+
+Support:
+
+- Route progression.
+- Checkpoints.
+- Virtual climbs.
+- Virtual descents.
+- Lap completion.
+- Race finish.
+- Route difficulty metadata.
+
+Clearly label virtual route characteristics.
+
+---
+
+# PART M: MULTIPLAYER FITNESS INFRASTRUCTURE
+
+## SECTION 54: MULTIPLAYER ARCHITECTURE
+
+Develop a secure multiplayer architecture where justified by the existing backend.
+
+Support:
+
+- Session creation.
+- Session discovery.
+- Participant authentication.
+- Session authorization.
+- Participant joining.
+- Participant leaving.
+- Session state synchronization.
+- Participant movement synchronization.
+- Workout timeline synchronization.
+- Connection recovery.
+- Session completion.
+
+Use appropriate real-time networking.
+
+Do not use an ordinary database polling loop for high-frequency multiplayer movement when a more suitable mechanism is available.
+
+Separate authoritative fitness records from temporary multiplayer presentation state.
+
+---
+
+## SECTION 55: MULTIPLAYER SESSION TYPES
+
+Support:
+
+- Private workout with a friend.
+- Private virtual fitness class.
+- Public virtual class where moderation is available.
+- Running group.
+- Cycling group.
+- Virtual race.
+- Trainer-led class.
+- Team workout.
+- Fitness challenge session.
+
+Clearly identify:
+
+- Real connected participants.
+- AI-controlled participants.
+- Ghost competitors.
+- Decorative virtual characters.
+
+Do not represent simulated participants as real users.
+
+---
+
+## SECTION 56: MULTIPLAYER LOBBY
+
+Create a lobby experience.
+
+Allow users to:
+
+- Create session.
+- Join session.
+- Invite authorized participants.
+- Select activity type.
+- Select environment.
+- Select avatar.
+- Configure session privacy.
+- Configure start time.
+- Review participants.
+- Leave session.
+- Report inappropriate behavior.
+
+Support private invitation codes or secure links where appropriate.
+
+Do not expose private fitness sessions publicly by default.
+
+---
+
+## SECTION 57: REAL-TIME PARTICIPANT SYNCHRONIZATION
+
+Synchronize appropriate participant information:
+
+- Virtual position.
+- Virtual orientation.
+- Movement state.
+- Animation state.
+- Session progress.
+- Current exercise.
+- Completed workout blocks.
+- Virtual race position.
+
+Share personal fitness metrics only with appropriate authorization.
+
+Use suitable interpolation for remote character movement.
+
+Handle network latency.
+
+Do not allow network delays to corrupt the local user's authoritative workout timer.
+
+---
+
+## SECTION 58: MULTIPLAYER RECONNECTION
+
+Handle:
+
+- Temporary network interruption.
+- Application backgrounding.
+- Connection loss.
+- Session host departure.
+- Participant departure.
+- Reconnection.
+- Duplicate session messages.
+- Out-of-order updates.
+
+Preserve locally recorded fitness activity.
+
+Allow users to continue individual workouts when multiplayer connectivity fails.
+
+Do not lose a completed workout because a virtual class server becomes unavailable.
+
+---
+
+## SECTION 59: MULTIPLAYER PERFORMANCE AND SCALABILITY
+
+Investigate appropriate:
+
+- Participant update frequency.
+- Network bandwidth.
+- Interest management.
+- Session capacity.
+- Server-side validation.
+- Movement interpolation.
+- Connection limits.
+- Environment complexity.
+
+Establish realistic initial session capacity targets based on measured infrastructure performance.
+
+Do not claim support for hundreds of simultaneous participants without load testing.
+
+---
+
+## SECTION 60: MULTIPLAYER PRIVACY AND MODERATION
+
+Implement foundational controls:
+
+- Private sessions.
+- Participant blocking.
+- Participant removal.
+- Session reporting.
+- Display name controls.
+- Chat restrictions where applicable.
+- Session host permissions.
+- User consent for metric sharing.
+
+Do not expose precise GPS locations through virtual character movement.
+
+Full community moderation infrastructure will be expanded during Prompt 07.
+
+---
+
+# PART N: VIRTUAL RACES AND COMPETITIONS
+
+## SECTION 61: VIRTUAL RACE ENGINE
+
+Allow users to participate in:
+
+- Virtual 5K.
+- Virtual 10K.
+- Virtual half marathon.
+- Virtual marathon.
+- Cycling distance races.
+- Timed endurance events.
+- Custom fitness races.
+
+Support:
+
+- Race registration.
+- Start countdown.
+- Participant placement.
+- Race progress.
+- Checkpoints.
+- Finish detection.
+- Race results.
+- Personal performance summary.
+
+Distinguish measured physical performances from simulated results.
+
+---
+
+## SECTION 62: AI-CONTROLLED FITNESS COMPETITORS
+
+Create artificial competitors.
+
+Allow configuration of:
+
+- Difficulty.
+- Target pace.
+- Target speed.
+- Performance consistency.
+- Competition style.
+- Activity type.
+
+Potential difficulty levels:
+
+- Beginner.
+- Recreational.
+- Intermediate.
+- Advanced.
+- Competitive.
+
+AI competitors must use documented simulation rules.
+
+Do not fabricate real human participant identities.
+
+Do not create misleading public rankings containing undisclosed artificial competitors.
+
+---
+
+## SECTION 63: COMPETITION FAIRNESS
+
+Implement appropriate validation for:
+
+- Recorded distance.
+- Measurement source.
+- Activity duration.
+- GPS quality.
+- Sensor consistency.
+- Impossible speed.
+- Simulated movement.
+- Equipment assistance.
+- Manual data entry.
+
+Separate competition categories where necessary.
+
+Examples:
+
+- Measured outdoor running.
+- Treadmill running.
+- Smart trainer cycling.
+- Simulated virtual activity.
+- Electric-assisted cycling.
+
+Do not treat every measurement source as equally reliable.
+
+Prepare expanded leaderboard infrastructure for Prompt 07.
+
+---
+
+# PART O: CAMERA AND AVATAR INTEGRATION
+
+## SECTION 64: COMBINED CAMERA AND VIRTUAL TRAINER EXPERIENCE
+
+Integrate the camera infrastructure from Prompt 03.
+
+Allow users to view:
+
+- Their own live camera feed.
+- Animated virtual trainer.
+- Exercise demonstration.
+- Repetition count.
+- Workout timer.
+- Pose landmarks where enabled.
+- Current exercise.
+- Rest countdown.
+- Workout progress.
+
+Support:
+
+- Split-screen layout.
+- Picture-in-picture layout.
+- Full-screen avatar.
+- Full-screen camera.
+- Side-by-side comparison.
+- Virtual class with user camera preview.
+
+The camera engine must remain independent of the rendering engine.
+
+---
+
+## SECTION 65: CAMERA-ASSISTED VIRTUAL WORKOUTS
+
+During supported workouts:
+
+1. Virtual trainer demonstrates the exercise.
+2. User performs the exercise.
+3. Camera captures movement with permission.
+4. Computer vision analyzes supported movements.
+5. Repetition engine detects repetitions.
+6. Workout engine updates progress.
+7. Virtual trainer responds to validated events.
+8. Rest timer begins when appropriate.
+9. Virtual trainer introduces the next exercise.
+
+Do not count avatar repetitions as user repetitions.
+
+Do not mark user exercises complete solely because the avatar finished its animation.
+
+---
+
+## SECTION 66: LIVE AVATAR MOVEMENT COMPARISON
+
+Allow users to compare their movements with reference animations.
+
+Support:
+
+- Side-by-side display.
+- Movement phase comparison.
+- Repetition timing comparison.
+- Tempo comparison.
+- Supported joint-angle comparison.
+- Range-of-motion comparison where appropriate.
+
+Use confidence-aware computer vision results.
+
+Do not require users to exactly match generic character proportions.
+
+Do not generate a universal movement quality score without validation.
+
+---
+
+## SECTION 67: VIRTUAL TRAINER RESPONSE TO COMPUTER VISION
+
+Allow validated events to trigger virtual trainer behavior.
+
+Examples:
+
+- Repetition counted.
+- Set completed.
+- Movement not fully visible.
+- Camera position unsuitable.
+- Target tempo deviation.
+- Exercise recognition uncertain.
+- Rest period started.
+- Rest period completed.
+
+The virtual trainer must not provide unsupported medical or biomechanical conclusions.
+
+Use the feedback engine from Prompt 03.
+
+Do not create a second incompatible movement analysis engine.
+
+---
+
+# PART P: HUMAN MOVEMENT RETARGETING
+
+## SECTION 68: HUMAN-TO-AVATAR MOTION RETARGETING
+
+Investigate supported movement retargeting.
+
+Use available:
+
+- Body landmarks.
+- Joint-angle estimates.
+- Movement phases.
+- Pose confidence.
+- Temporal movement information.
+
+Allow a compatible avatar to imitate supported user movements.
+
+Potential use cases:
+
+- Virtual exercise mirror.
+- Fitness movement demonstration.
+- Avatar-based workout recording.
+- Motion-controlled fitness games.
+- Virtual social workouts.
+
+Distinguish estimated movement from calibrated motion capture.
+
+---
+
+## SECTION 69: RETARGETING QUALITY CONTROL
+
+Implement:
+
+- Landmark confidence checks.
+- Missing landmark handling.
+- Joint rotation constraints.
+- Temporal smoothing.
+- Character skeleton mapping.
+- Movement stabilization.
+- Occlusion handling.
+- Calibration where appropriate.
+
+Do not generate arbitrary limb positions when tracking is lost.
+
+Use neutral or paused avatar behavior when confidence is insufficient.
+
+Do not claim accurate finger, facial or full-body motion capture when the selected model does not support it.
+
+---
+
+## SECTION 70: VIRTUAL FITNESS MIRROR
+
+Create an optional virtual mirror experience.
+
+Display:
+
+- User camera feed.
+- User-controlled animated avatar.
+- Optional reference instructor.
+- Repetition count.
+- Exercise timing.
+- Movement observations.
+
+Allow users to:
+
+- Enable or disable avatar mirroring.
+- Change character.
+- Adjust view.
+- Record supported avatar movements.
+- Compare historical sessions.
+
+Protect original camera recordings.
+
+Do not upload raw camera footage unnecessarily.
+
+---
+
+## SECTION 71: AVATAR-BASED CONTENT CREATION
+
+Integrate with the media studio from Prompt 03.
+
+Allow users to create supported videos containing:
+
+- Animated personal avatar.
+- Animated exercise demonstration.
+- Virtual trainer.
+- Virtual environment.
+- Workout statistics.
+- Fitness telemetry.
+- User-authorized voice narration.
+- Trainer branding.
+
+Where supported, allow users to export a virtual workout recap without exposing their original camera footage.
+
+Do not claim avatar animation is a perfect reproduction of the user's actual movement.
+
+---
+
+# PART Q: AUGMENTED REALITY FITNESS
+
+## SECTION 72: ARCORE INTEGRATION
+
+Investigate current ARCore capabilities and Android compatibility.
+
+Implement appropriate:
+
+- Device capability detection.
+- AR session initialization.
+- Camera coordination.
+- Motion tracking.
+- Plane detection.
+- World anchors.
+- Light estimation.
+- Depth capabilities where supported.
+- Virtual object placement.
+- Session lifecycle management.
+
+Use feature availability controls.
+
+Provide a standard non-AR workout experience on unsupported devices.
+
+Do not require ARCore for ordinary workouts.
+
+---
+
+## SECTION 73: AUGMENTED REALITY PERSONAL TRAINER
+
+Allow users to place a virtual trainer in their physical environment.
+
+Example workflow:
+
+1. User selects AR workout.
+2. Application checks device compatibility.
+3. User grants camera permission.
+4. Application detects a suitable floor surface.
+5. User places virtual trainer.
+6. Trainer demonstrates an exercise.
+7. User follows workout instructions.
+8. Workout progress is recorded.
+9. Session is completed and saved.
+
+Allow users to:
+
+- Move virtual trainer.
+- Rotate virtual trainer.
+- Adjust supported scale.
+- Change character.
+- Reset placement.
+- Exit AR mode.
+
+Do not claim virtual placement guarantees sufficient physical exercise space.
+
+---
+
+## SECTION 74: AUGMENTED REALITY EXERCISE GUIDANCE
+
+Investigate supported visual guidance including:
+
+- Floor-position markers.
+- Foot-position indicators.
+- Movement targets.
+- Exercise direction indicators.
+- Virtual equipment placement.
+- Timing indicators.
+- Repetition indicators.
+- Instructional labels.
+
+Clearly distinguish visual guidance from validated medical or biomechanical instructions.
+
+Avoid encouraging users to move into obstacles.
+
+Require appropriate physical space.
+
+---
+
+## SECTION 75: AUGMENTED REALITY FITNESS GAMES
+
+Create optional movement-based fitness experiences.
+
+Potential games:
+
+- Reach virtual targets.
+- Controlled boxing-inspired movements.
+- Stationary reaction training.
+- Squat challenges.
+- Controlled balance challenges.
+- Movement coordination exercises.
+- Step-based challenges.
+
+Use supported motion detection.
+
+Provide conservative movement boundaries.
+
+Avoid requiring users to run through unfamiliar physical environments while looking at the screen.
+
+Do not encourage unsafe jumping or rapid movement near obstacles.
+
+---
+
+## SECTION 76: AUGMENTED REALITY SAFETY
+
+Implement:
+
+- Clear environment setup instructions.
+- Space awareness guidance.
+- Tracking-loss warnings.
+- Session pause controls.
+- Immediate exit controls.
+- Camera privacy controls.
+- Appropriate stationary-use recommendations.
+
+Do not claim that smartphone spatial tracking detects every obstacle.
+
+Do not treat AR guidance as a replacement for awareness of the physical environment.
+
+---
+
+## SECTION 77: CAMERA AND AR RESOURCE COORDINATION
+
+Coordinate:
+
+- CameraX.
+- ARCore camera sessions.
+- Computer vision.
+- Video recording.
+- GPS activity recording.
+- Virtual rendering.
+
+Do not assume all systems can independently own the same camera simultaneously.
+
+Investigate supported shared-camera configurations.
+
+Where unsupported:
+
+- Use sequential modes.
+- Disable conflicting functionality.
+- Explain the limitation.
+- Preserve existing activity data.
+
+Do not allow AR initialization to terminate an unrelated GPS activity unexpectedly.
+
+---
+
+# PART R: DIGITAL FITNESS TWIN
+
+## SECTION 78: DIGITAL FITNESS TWIN ARCHITECTURE
+
+Create a digital fitness representation of the user.
+
+The digital twin should combine authorized information from:
+
+- Fitness profile.
+- Exercise history.
+- Training programs.
+- Strength performance.
+- Running performance.
+- Cycling performance.
+- Mobility observations.
+- Personal goals.
+- Body measurements where voluntarily provided.
+- Workout consistency.
+- Relevant wearable data.
+- Computer vision analysis.
+
+The digital twin is a structured fitness model with optional visual representation.
+
+It is not a medically validated replica of the user's body.
+
+Do not present a generic avatar as a scientifically accurate digital twin.
+
+---
+
+## SECTION 79: DIGITAL FITNESS PROFILE VISUALIZATION
+
+Allow users to inspect a digital fitness dashboard.
+
+Potential components:
+
+- Personal avatar.
+- Fitness objectives.
+- Strength progression.
+- Endurance progression.
+- Training frequency.
+- Exercise history.
+- Muscle groups trained.
+- Mobility observations.
+- Personal records.
+- Training consistency.
+- Goal progress.
+
+Use genuine recorded information.
+
+Do not fabricate body composition, fitness age, recovery status or biological measurements.
+
+Advanced sports science calculations belong to Prompt 05.
+
+---
+
+## SECTION 80: OPTIONAL SMARTPHONE BODY SCANNING
+
+Investigate legitimate smartphone body scanning technologies.
+
+Potential supported approaches:
+
+- Guided photographs.
+- Multi-angle photographs.
+- User-authorized video.
+- Supported depth sensors.
+- Calibrated computer vision.
+- Manual measurement entry.
+
+Where technically validated, support estimates of selected body dimensions.
+
+Every estimated measurement must include:
+
+- Measurement method.
+- Calibration requirements.
+- Confidence or uncertainty.
+- Capture conditions.
+- Model version.
+- Known limitations.
+
+Do not claim accurate body fat percentage from ordinary photographs without appropriate validation.
+
+Do not infer health conditions from body appearance.
+
+---
+
+## SECTION 81: BODY SCANNING WORKFLOW
+
+If a suitable validated implementation is available, allow users to:
+
+1. Review privacy information.
+2. Provide explicit consent.
+3. Review camera positioning instructions.
+4. Complete supported calibration.
+5. Capture required views.
+6. Review scan quality.
+7. Review estimated measurements.
+8. Correct or reject measurements.
+9. Save authorized results.
+10. Delete source images if desired and technically supported.
+
+Provide a manual alternative.
+
+Do not make body scanning mandatory.
+
+Do not automatically publish or share body scans.
+
+---
+
+## SECTION 82: DIGITAL BODY MODEL CUSTOMIZATION
+
+Allow the digital character to reflect user-selected characteristics.
+
+Potential inputs:
+
+- Height where voluntarily provided.
+- General body proportions.
+- User-selected appearance.
+- Optional validated measurements.
+- Clothing preferences.
+
+Distinguish visual customization from measured physical characteristics.
+
+Do not use appearance-based fitness scoring.
+
+Do not automatically alter the avatar to represent an idealized body.
+
+---
+
+## SECTION 83: HISTORICAL DIGITAL TWIN PROGRESSION
+
+Allow users to review historical changes in:
+
+- Fitness goals.
+- Strength performance.
+- Training consistency.
+- Endurance performance.
+- Exercise frequency.
+- User-entered measurements.
+- Validated measurement estimates.
+
+Where supported, display historical avatar configurations.
+
+Do not create fabricated physical transformations.
+
+Do not imply that visual avatar changes prove muscle growth or fat loss.
+
+---
+
+## SECTION 84: FUTURE FITNESS SIMULATION
+
+Prepare optional simulation infrastructure for Prompt 05.
+
+Potential simulations:
+
+- Training consistency scenarios.
+- Goal completion scenarios.
+- Strength progression scenarios.
+- Running performance scenarios.
+- Training schedule comparisons.
+
+Clearly label simulated outcomes.
+
+Display uncertainty.
+
+Do not guarantee physical appearance changes or performance results.
+
+Do not generate misleading before-and-after body predictions.
+
+---
+
+# PART S: INTERACTIVE MUSCLE AND ANATOMY VISUALIZATION
+
+## SECTION 85: ANIMATED MUSCLE MAP
+
+Extend the interactive muscle map from Prompt 01.
+
+Where appropriate assets are available, allow users to view:
+
+- Primary muscle groups.
+- Secondary muscle groups.
+- Exercise movement.
+- Relevant joint movement.
+- Simplified muscle involvement.
+
+Support:
+
+- Front view.
+- Rear view.
+- Rotatable model.
+- Selected muscle highlighting.
+- Exercise selection.
+- Movement playback.
+
+Use reviewed anatomical mappings.
+
+Do not present decorative muscle animations as measured muscle activation.
+
+---
+
+## SECTION 86: EXERCISE ANATOMY MODE
+
+Allow users to switch between:
+
+- Standard avatar demonstration.
+- Simplified skeletal demonstration.
+- Muscle-highlighted demonstration.
+- Educational movement demonstration.
+
+Potential educational content:
+
+- Movement pattern.
+- Primary muscles.
+- Secondary muscles.
+- Relevant joints.
+- Exercise instructions.
+- Coaching considerations.
+
+Full professional anatomy education will be implemented during Prompt 06.
+
+---
+
+## SECTION 87: MUSCLE TRAINING HISTORY VISUALIZATION
+
+Use recorded workout data to display:
+
+- Recently trained muscle groups.
+- Training frequency.
+- Exercise associations.
+- Estimated training volume distribution.
+- Historical training patterns.
+
+Do not describe workout frequency alone as measured muscle recovery.
+
+Prepare integration with recovery intelligence in Prompt 05.
+
+---
+
+# PART T: FITNESS GAMIFICATION
+
+## SECTION 88: VIRTUAL FITNESS PROGRESSION
+
+Create an optional progression system.
+
+Support:
+
+- Experience points.
+- Fitness milestones.
+- Workout completion achievements.
+- Training consistency achievements.
+- Personal record achievements.
+- Virtual environment completion.
+- Educational achievements.
+- Character customization unlocks.
+
+Base progression on genuine completed activities or clearly identified virtual game actions.
+
+Do not fabricate completed workouts.
+
+Do not encourage excessive training merely to obtain rewards.
+
+---
+
+## SECTION 89: AVATAR CUSTOMIZATION REWARDS
+
+Allow users to unlock optional:
+
+- Clothing.
+- Shoes.
+- Accessories.
+- Character colors.
+- Environment themes.
+- Celebration animations.
+- Profile decorations.
+
+Do not lock essential exercise instruction behind unnecessary reward mechanics.
+
+Avoid manipulative purchase pressure.
+
+Keep reward mechanics transparent.
+
+---
+
+## SECTION 90: FITNESS QUESTS
+
+Create optional fitness quests.
+
+Examples:
+
+- Complete three planned workouts.
+- Explore a virtual running route.
+- Complete a beginner mobility routine.
+- Learn five exercise demonstrations.
+- Complete a trainer practice session.
+- Achieve a personal consistency goal.
+
+Support:
+
+- Quest requirements.
+- Progress tracking.
+- Completion verification.
+- Reward configuration.
+- Quest expiration where appropriate.
+
+Do not encourage users to ignore rest, discomfort or physical limitations to complete quests.
+
+---
+
+## SECTION 91: VIRTUAL FITNESS CAREER
+
+Prepare a progression experience for aspiring trainers.
+
+Potential milestones:
+
+- Fitness beginner.
+- Exercise learner.
+- Workout designer.
+- Training program designer.
+- Demonstration specialist.
+- Coaching student.
+- Practical assessment participant.
+
+These are internal progression labels.
+
+Do not present them as professional certifications.
+
+Prompt 06 will establish the complete trainer education and assessment infrastructure.
+
+---
+
+# PART U: CROSS-DEVICE FITNESS EXPERIENCE
+
+## SECTION 92: ANDROID TV AND GOOGLE TV PREPARATION
+
+Investigate appropriate Android TV and Google TV integration.
+
+Potential capabilities:
+
+- Large-screen exercise demonstrations.
+- Virtual trainer display.
+- Virtual group classes.
+- Virtual running environments.
+- Virtual cycling environments.
+- Workout statistics.
+- Remote navigation.
+- Phone-controlled workouts.
+
+Where full TV application development is justified, establish a compatible module.
+
+Do not assume the phone interface can simply be enlarged into a usable television application.
+
+---
+
+## SECTION 93: CASTING INFRASTRUCTURE
+
+Investigate authorized casting technologies.
+
+Support where technically appropriate:
+
+- Exercise video casting.
+- Workout demonstration casting.
+- Virtual workout presentation.
+- Workout statistics display.
+- Phone-controlled playback.
+
+Distinguish video casting from interactive real-time 3D rendering.
+
+Do not claim Chromecast supports arbitrary interactive avatar rendering without appropriate receiver infrastructure.
+
+---
+
+## SECTION 94: PHONE, WATCH AND TELEVISION COORDINATION
+
+Prepare a coordinated fitness experience.
+
+Example:
+
+- Television displays virtual instructor.
+- Smartphone records exercise movement.
+- Wear OS provides heart-rate measurements.
+- Existing workout engine coordinates session state.
+- User controls workout from supported devices.
+
+Use shared workout identifiers.
+
+Define authoritative data sources.
+
+Prevent duplicate workout records.
+
+---
+
+## SECTION 95: CROSS-DEVICE SESSION CONTINUATION
+
+Allow supported sessions to continue across compatible devices.
+
+Potential functionality:
+
+- Begin workout on phone.
+- Display workout on tablet.
+- View statistics on watch.
+- Continue supported presentation on television.
+- Return to phone.
+
+Preserve workout progress.
+
+Do not restart the workout merely because presentation changes devices.
+
+---
+
+# PART V: OFFLINE VIRTUAL FITNESS
+
+## SECTION 96: OFFLINE AVATAR FUNCTIONALITY
+
+Support offline:
+
+- Previously downloaded avatars.
+- Previously downloaded exercise animations.
+- Local character customization.
+- Local virtual workouts.
+- Local exercise demonstrations.
+- Local workout timers.
+- Local voice guidance where available.
+- Local workout history.
+
+Do not require continuous internet access to animate an already downloaded character.
+
+---
+
+## SECTION 97: OFFLINE VIRTUAL ENVIRONMENTS
+
+Allow authorized environments to be downloaded.
+
+Support:
+
+- Environment download.
+- Download progress.
+- Download cancellation.
+- Retry.
+- Storage management.
+- Environment deletion.
+- Asset version management.
+- Offline availability.
+
+Multiplayer functionality may require internet access.
+
+Clearly distinguish offline individual workouts from online multiplayer sessions.
+
+---
+
+## SECTION 98: OFFLINE PROGRESSION SYNCHRONIZATION
+
+Preserve locally completed:
+
+- Virtual workouts.
+- Exercise sessions.
+- Fitness achievements.
+- Character customization changes.
+- Environment completion.
+- Eligible quest progress.
+
+Synchronize when connectivity returns.
+
+Prevent duplicate rewards.
+
+Do not allow offline synchronization to overwrite newer authoritative records incorrectly.
+
+---
+
+# PART W: FUTURE AI COACHING INTEGRATION
+
+## SECTION 99: VIRTUAL TRAINER AI AGENT CONTRACT
+
+Prepare the specialized Avatar Agent for Prompt 05.
+
+The agent should be able to access authorized:
+
+- Selected avatar.
+- Coaching personality.
+- Active workout.
+- Current exercise.
+- Exercise instructions.
+- Repetition progress.
+- Rest timer.
+- User preferences.
+- Relevant computer vision observations.
+- Available sensor measurements.
+- Workout goals.
+
+Expose controlled tools for:
+
+- Explain exercise.
+- Play demonstration.
+- Change supported animation.
+- Announce workout transition.
+- Provide approved encouragement.
+- Propose exercise substitution.
+- Read current workout statistics.
+- Select appropriate virtual environment.
+
+Do not allow the AI agent to directly modify authoritative workout records without validation.
+
+---
+
+## SECTION 100: CONVERSATIONAL VIRTUAL TRAINER PREPARATION
+
+Prepare interfaces for future natural conversations.
+
+Potential interactions:
+
+- Explain this exercise.
+- Show me another angle.
+- Slow down the demonstration.
+- Repeat that movement.
+- What exercise comes next?
+- How many sets remain?
+- Replace this exercise.
+- Give me a longer rest.
+- Show me which muscles this exercise uses.
+- Explain my recorded performance.
+
+Use the existing application services.
+
+Require confirmation for meaningful training program changes where appropriate.
+
+---
+
+## SECTION 101: DIGITAL TWIN AI INTEGRATION
+
+Prepare structured data contracts for future AI coaching.
+
+Include:
+
+- Fitness profile.
+- Training history.
+- Goals.
+- Strength metrics.
+- Endurance metrics.
+- Measurement provenance.
+- Mobility observations.
+- User preferences.
+- Avatar configuration.
+- Optional body measurement records.
+- Data confidence.
+- Consent restrictions.
+
+Do not send sensitive body scans to external AI services unnecessarily.
+
+Prompt 05 will establish intelligent analysis and adaptive coaching.
+
+---
+
+# PART X: FUTURE TRAINER ACADEMY INTEGRATION
+
+## SECTION 102: VIRTUAL FITNESS CLASSROOM
+
+Prepare a virtual classroom environment.
+
+Potential capabilities:
+
+- Animated instructor.
+- Exercise demonstration.
+- Anatomy visualization.
+- Instructional videos.
+- Lesson presentation.
+- Practice exercises.
+- Student camera preview.
+- Practical demonstration recording.
+
+Integrate with the exercise database and media infrastructure.
+
+Full educational course management belongs to Prompt 06.
+
+---
+
+## SECTION 103: VIRTUAL CLIENT SIMULATION FOUNDATION
+
+Prepare configurable simulated client characters.
+
+Potential profiles:
+
+- Beginner fitness participant.
+- Experienced athlete.
+- Busy professional.
+- Older adult.
+- Home workout participant.
+- Endurance athlete.
+- Strength training participant.
+- Client with user-defined movement preferences.
+
+Simulated clients must be clearly fictional.
+
+Prepare contracts for:
+
+- Client profile.
+- Training objective.
+- Exercise preferences.
+- Simulated behavior.
+- Coaching interaction.
+- Scenario progression.
+- Assessment criteria.
+
+Prompt 06 will implement intelligent virtual client simulations and practical trainer assessments.
+
+Do not claim the current avatar system constitutes a complete trainer simulator.
+
+---
+
+## SECTION 104: TRAINER DEMONSTRATION AVATARS
+
+Allow future trainers to use virtual characters for:
+
+- Exercise explanations.
+- Movement demonstrations.
+- Educational videos.
+- Workout instruction.
+- Client assignments.
+- Training program previews.
+
+Prepare authorization and content ownership contracts.
+
+Do not automatically publish trainer-created virtual content.
+
+---
+
+# PART Y: FUTURE BUSINESS AND COMMUNITY INTEGRATION
+
+## SECTION 105: VIRTUAL FITNESS MARKETPLACE CONTRACTS
+
+Prepare contracts for future:
+
+- Avatar packs.
+- Environment packs.
+- Virtual fitness classes.
+- Trainer-created workouts.
+- Educational demonstrations.
+- Character customization items.
+- Premium virtual experiences.
+
+Do not implement unauthorized purchases.
+
+Commercial functionality belongs to Prompt 07.
+
+Do not lock essential safety or privacy controls behind purchases.
+
+---
+
+## SECTION 106: COMMUNITY VIRTUAL FITNESS CONTRACTS
+
+Prepare integration with future:
+
+- Fitness clubs.
+- Virtual running groups.
+- Cycling communities.
+- Group fitness events.
+- Trainer-led classes.
+- Community challenges.
+- Team competitions.
+- Public virtual events.
+
+Establish appropriate privacy and moderation boundaries.
+
+Do not expose private participant data through public virtual sessions.
+
+---
+
+# PART Z: DATABASE AND APPLICATION EVENTS
+
+## SECTION 107: REQUIRED DATA ENTITIES
+
+Inspect existing schemas.
+
+Where missing, establish appropriate models for:
+
+- Avatar.
+- AvatarAsset.
+- AvatarConfiguration.
+- AvatarCustomization.
+- AvatarSkeleton.
+- AvatarAnimation.
+- ExerciseAnimation.
+- AnimationMovementPhase.
+- AnimationCompatibility.
+- CharacterVoice.
+- CharacterPersonality.
+- VirtualTrainer.
+- VirtualTrainingPartner.
+- VirtualWorkoutSession.
+- VirtualWorkoutParticipant.
+- VirtualClass.
+- VirtualEnvironment.
+- EnvironmentAsset.
+- EnvironmentConfiguration.
+- VirtualRoute.
+- VirtualActivitySession.
+- VirtualMovementSample.
+- GhostAvatarReference.
+- VirtualPacemakerReference.
+- MultiplayerSession.
+- MultiplayerParticipant.
+- MultiplayerSessionState.
+- VirtualRace.
+- VirtualRaceParticipant.
+- VirtualRaceResult.
+- VirtualCompetitor.
+- MotionRetargetingSession.
+- AvatarMovementRecording.
+- ARSession.
+- ARAnchor.
+- ARWorkoutConfiguration.
+- DigitalFitnessTwin.
+- DigitalTwinSnapshot.
+- BodyScanSession.
+- BodyMeasurementEstimate.
+- AvatarReward.
+- FitnessQuest.
+- QuestProgress.
+- VirtualAchievement.
+- AssetDownload.
+- GraphicsConfiguration.
+- DeviceRenderingCapability.
+- VirtualFitnessConsent.
+
+Reuse equivalent existing entities.
+
+Do not create duplicate exercise, workout, user, activity or personal record tables.
+
+---
+
+## SECTION 108: APPLICATION EVENTS
+
+Extend the typed application event infrastructure.
+
+Support:
+
+- AvatarSelected.
+- AvatarCustomized.
+- AvatarAssetDownloaded.
+- AvatarAnimationStarted.
+- AvatarAnimationCompleted.
+- VirtualTrainerSelected.
+- VirtualWorkoutStarted.
+- VirtualExerciseStarted.
+- VirtualExerciseCompleted.
+- VirtualWorkoutPaused.
+- VirtualWorkoutResumed.
+- VirtualWorkoutCompleted.
+- VirtualEnvironmentLoaded.
+- VirtualEnvironmentChanged.
+- VirtualActivityStarted.
+- VirtualActivityCompleted.
+- VirtualRaceStarted.
+- VirtualRaceCompleted.
+- MultiplayerSessionCreated.
+- MultiplayerParticipantJoined.
+- MultiplayerParticipantLeft.
+- MultiplayerConnectionInterrupted.
+- MultiplayerConnectionRecovered.
+- MotionRetargetingStarted.
+- MotionRetargetingCompleted.
+- ARSessionStarted.
+- ARSessionCompleted.
+- DigitalTwinUpdated.
+- BodyScanCompleted.
+- VirtualAchievementUnlocked.
+- FitnessQuestCompleted.
+
+Avoid unnecessary sensitive information in event payloads.
+
+Use existing event infrastructure rather than creating a competing system.
+
+---
+
+# PART AA: SECURITY, PRIVACY AND DATA GOVERNANCE
+
+## SECTION 109: AVATAR DATA PRIVACY
+
+Protect:
+
+- Personal avatar configurations.
+- User-provided photographs.
+- Body scan images.
+- Body measurement records.
+- Motion capture information.
+- Private virtual workout recordings.
+- Digital fitness twin data.
+
+Default sensitive information to private.
+
+Allow users to delete optional personal avatar source images.
+
+Do not require personal photographs for ordinary avatar customization.
+
+---
+
+## SECTION 110: BODY SCAN CONSENT
+
+Require explicit appropriate consent before:
+
+- Capturing body scan images.
+- Processing body measurements.
+- Uploading body scan media.
+- Sharing body measurements.
+- Retaining scan source images.
+- Using scan data for model improvement.
+
+Provide clear information about processing location and retention.
+
+Do not collect body scan data for unrelated advertising.
+
+Do not use private scan images for AI training without explicit authorization.
+
+---
+
+## SECTION 111: MULTIPLAYER SECURITY
+
+Implement:
+
+- Authenticated sessions.
+- Authorized participant access.
+- Secure session identifiers.
+- Server-side validation.
+- Rate limiting.
+- Message validation.
+- Session access revocation.
+- Abuse prevention.
+- Appropriate audit logging.
+
+Do not trust client-reported race results without appropriate validation.
+
+Do not expose authentication credentials through multiplayer messages.
+
+---
+
+## SECTION 112: ASSET SECURITY AND LICENSING
+
+Verify:
+
+- Character asset licenses.
+- Animation licenses.
+- Environment licenses.
+- Texture licenses.
+- Audio licenses.
+- Voice licenses.
+- Third-party library licenses.
+- Commercial usage rights.
+- Modification rights.
+- Redistribution rights.
+
+Maintain an asset license inventory.
+
+Do not distribute assets merely because they can be downloaded from the internet.
+
+---
+
+## SECTION 113: AI CHARACTER TRANSPARENCY
+
+Clearly identify:
+
+- Artificial trainers.
+- Simulated clients.
+- AI competitors.
+- Ghost athletes.
+- Synthetic voices.
+- Simulated performance.
+
+Do not present artificial characters as real certified professionals.
+
+Do not fabricate qualifications or professional identities.
+
+---
+
+# PART AB: PREMIUM ANDROID USER EXPERIENCE
+
+## SECTION 114: VIRTUAL FITNESS WORKSPACE
+
+Create a professional virtual fitness workspace.
+
+Provide access to:
+
+- Select trainer.
+- Select avatar.
+- Customize avatar.
+- Start virtual workout.
+- Join virtual class.
+- Virtual running.
+- Virtual cycling.
+- Virtual environments.
+- Exercise demonstrations.
+- Virtual competitions.
+- Digital fitness twin.
+- AR fitness.
+- Downloaded assets.
+- Virtual fitness settings.
+
+Integrate into the existing application navigation.
+
+Do not overload the primary bottom navigation.
+
+---
+
+## SECTION 115: CHARACTER CUSTOMIZATION INTERFACE
+
+Create a premium character customization experience.
+
+Include:
+
+- Character preview.
+- Character rotation.
+- Appearance categories.
+- Clothing categories.
+- Color selection.
+- Voice preview.
+- Personality selection.
+- Save.
+- Reset.
+- Favorite characters.
+
+Use responsive controls.
+
+Ensure character preview does not unnecessarily consume excessive battery.
+
+---
+
+## SECTION 116: IMMERSIVE WORKOUT INTERFACE
+
+Display appropriate:
+
+- Virtual trainer.
+- Virtual environment.
+- Current exercise.
+- Repetition count.
+- Set count.
+- Workout timer.
+- Rest countdown.
+- Progress.
+- Heart rate where available.
+- User camera preview where enabled.
+- Coaching instructions.
+- Next exercise.
+
+Provide clear pause and exit controls.
+
+Avoid hiding important workout controls behind decorative 3D interactions.
+
+---
+
+## SECTION 117: VIRTUAL RUNNING AND CYCLING INTERFACE
+
+Display:
+
+- Personal avatar.
+- Virtual route.
+- Current speed.
+- Current pace.
+- Distance.
+- Duration.
+- Heart rate where available.
+- Cadence where available.
+- Power where available.
+- Virtual competitors.
+- Route progress.
+- Target performance.
+
+Clearly distinguish measured and simulated metrics.
+
+Provide accessible controls.
+
+---
+
+## SECTION 118: ACCESSIBILITY
+
+Implement appropriate:
+
+- TalkBack support.
+- Accessible character selection.
+- Accessible workout controls.
+- Captions.
+- Audio instructions.
+- Vibration cues.
+- Reduced motion.
+- Simplified rendering.
+- High-contrast interface.
+- Dynamic text scaling.
+- Non-3D alternatives.
+
+Do not make 3D rendering mandatory for access to exercise instructions.
+
+Provide functional alternatives for users who cannot comfortably use immersive environments.
+
+---
+
+# PART AC: PERFORMANCE AND GRAPHICS OPTIMIZATION
+
+## SECTION 119: RENDERING PERFORMANCE
+
+Measure:
+
+- Character loading time.
+- Environment loading time.
+- Frame rate.
+- Frame-time stability.
+- GPU usage.
+- CPU usage.
+- Memory usage.
+- Texture memory.
+- Battery consumption.
+- Thermal behavior.
+
+Test representative Android devices.
+
+Do not claim consistent 60 FPS across all devices without measurement.
+
+Set realistic graphics quality targets.
+
+---
+
+## SECTION 120: CHARACTER RENDERING OPTIMIZATION
+
+Investigate:
+
+- Level-of-detail selection.
+- Texture compression.
+- Mesh optimization.
+- Animation optimization.
+- Material batching.
+- Instanced rendering where suitable.
+- Occlusion handling.
+- Frustum culling.
+- Reduced animation frequency for distant characters.
+
+Optimize virtual group workouts.
+
+Do not render every distant character at maximum detail.
+
+---
+
+## SECTION 121: ENVIRONMENT OPTIMIZATION
+
+Investigate:
+
+- Modular scene loading.
+- Asset streaming.
+- Geometry optimization.
+- Texture optimization.
+- Baked lighting where appropriate.
+- Dynamic lighting limits.
+- Object culling.
+- Environment quality variants.
+- Memory management.
+
+Avoid loading entire large virtual worlds unnecessarily.
+
+Provide appropriate loading indicators.
+
+---
+
+## SECTION 122: COMBINED WORKLOAD OPTIMIZATION
+
+Test combinations involving:
+
+- 3D character rendering.
+- Multiple virtual participants.
+- Camera preview.
+- Computer vision.
+- GPS tracking.
+- Bluetooth sensors.
+- Wear OS synchronization.
+- Voice coaching.
+- Multiplayer networking.
+
+Prioritize reliable workout and activity recording.
+
+Reduce optional rendering quality when device resources become limited.
+
+Do not allow graphics processing to destroy recorded fitness data.
+
+---
+
+## SECTION 123: THERMAL AND BATTERY MANAGEMENT
+
+Monitor relevant Android thermal and battery information.
+
+Implement:
+
+- Adaptive graphics quality.
+- Reduced frame rate.
+- Reduced animation processing.
+- Reduced visual effects.
+- Lower texture quality where appropriate.
+- Optional battery-saving presentation.
+- User warnings.
+
+Preserve workout session state.
+
+Do not silently terminate a workout because rendering becomes unavailable.
+
+---
+
+## SECTION 124: OPERATIONAL COST MANAGEMENT
+
+Investigate costs associated with:
+
+- Character asset storage.
+- Environment asset storage.
+- Asset downloads.
+- Multiplayer servers.
+- Real-time networking.
+- Voice generation.
+- Body scan processing.
+- Cloud rendering where applicable.
+- AI-assisted character functionality.
+
+Prioritize local rendering and reusable assets.
+
+Implement appropriate:
+
+- Asset compression.
+- Download management.
+- Storage quotas.
+- Session capacity limits.
+- Rate limits.
+- Usage monitoring.
+
+Do not introduce expensive cloud rendering infrastructure without a documented requirement.
+
+---
+
+# PART AD: AUTOMATED TESTING
+
+## SECTION 125: AVATAR AND ASSET TESTING
+
+Implement tests for:
+
+- Avatar selection.
+- Avatar configuration.
+- Asset loading.
+- Asset validation.
+- Asset download.
+- Asset integrity.
+- Character compatibility.
+- Animation compatibility.
+- Customization persistence.
+- Missing asset handling.
+- Graphics quality selection.
+
+Verify actual rendering where supported.
+
+Do not claim visual quality based solely on successful file parsing.
+
+---
+
+## SECTION 126: ANIMATION TESTING
+
+Test:
+
+- Animation playback.
+- Animation pause.
+- Animation resume.
+- Animation looping.
+- Animation speed.
+- Movement phase events.
+- Animation transitions.
+- Exercise mapping.
+- Character retargeting.
+- Equipment attachment.
+- Workout synchronization.
+
+Verify representative animations visually.
+
+Inspect joint movement and character deformation.
+
+---
+
+## SECTION 127: WORKOUT SYNCHRONIZATION TESTING
+
+Test:
+
+- Virtual workout start.
+- Exercise transitions.
+- Repetition targets.
+- Timed exercises.
+- Set transitions.
+- Rest periods.
+- Workout pause.
+- Workout resume.
+- Workout completion.
+- Application interruption.
+- Character switching.
+- Environment switching.
+
+Verify that the authoritative workout engine remains consistent.
+
+---
+
+## SECTION 128: MULTIPLAYER TESTING
+
+Test:
+
+- Session creation.
+- Session joining.
+- Participant authorization.
+- State synchronization.
+- Movement synchronization.
+- Participant departure.
+- Reconnection.
+- Duplicate messages.
+- Invalid messages.
+- Session termination.
+- Unauthorized access.
+- Network latency.
+- Representative session load.
+
+Do not claim production-scale multiplayer support without appropriate load testing.
+
+---
+
+## SECTION 129: AUGMENTED REALITY TESTING
+
+Test where compatible hardware is available:
+
+- AR availability.
+- Session initialization.
+- Plane detection.
+- Character placement.
+- Character movement.
+- Anchor persistence during session.
+- Tracking interruption.
+- Camera resource conflicts.
+- Session exit.
+- Unsupported-device fallback.
+
+Do not claim physical AR verification using ordinary emulator tests alone.
+
+---
+
+## SECTION 130: DIGITAL TWIN TESTING
+
+Test:
+
+- Fitness data aggregation.
+- Measurement provenance.
+- Digital twin updates.
+- Historical snapshots.
+- Privacy settings.
+- Optional measurement entry.
+- Body scan consent.
+- Measurement uncertainty.
+- Data deletion.
+- Unauthorized access.
+
+Verify that simulated values are not presented as measured physical information.
+
+---
+
+# PART AE: MANDATORY ACCEPTANCE SCENARIOS
+
+## SECTION 131: SCENARIO 01 — SELECT A VIRTUAL TRAINER
+
+A user must be able to:
+
+1. Open the virtual fitness workspace.
+2. Browse available characters.
+3. Preview a character.
+4. Preview an exercise animation.
+5. Select a voice.
+6. Select coaching personality.
+7. Save the trainer.
+8. Begin a workout.
+
+Verify that the selected character actually performs supported exercises.
+
+---
+
+## SECTION 132: SCENARIO 02 — CUSTOMIZE AN AVATAR
+
+A user must be able to:
+
+1. Select a compatible character.
+2. Change supported appearance options.
+3. Change clothing.
+4. Change colors.
+5. Preview the character.
+6. Save customization.
+7. Restart the application.
+8. Retrieve the saved character.
+9. Begin an animated workout.
+
+Verify persistence and animation compatibility.
+
+---
+
+## SECTION 133: SCENARIO 03 — ANIMATED EXERCISE DEMONSTRATION
+
+A user must be able to:
+
+1. Open an exercise.
+2. Select avatar demonstration.
+3. View the movement.
+4. Rotate the view.
+5. Pause the animation.
+6. Slow down playback.
+7. Review movement phases.
+8. Return to the workout.
+
+Verify that the animation corresponds to the selected exercise.
+
+---
+
+## SECTION 134: SCENARIO 04 — VIRTUAL PERSONAL TRAINING SESSION
+
+A user must be able to:
+
+1. Select virtual trainer.
+2. Select workout.
+3. Begin warm-up.
+4. Follow animated demonstrations.
+5. Complete exercise sets.
+6. Receive rest guidance.
+7. Transition between exercises.
+8. Complete the workout.
+9. Review accurate workout history.
+
+Verify that avatar activity does not falsely mark user repetitions as completed.
+
+---
+
+## SECTION 135: SCENARIO 05 — VIRTUAL GROUP WORKOUT
+
+A user must be able to:
+
+1. Select a virtual instructor.
+2. Select multiple workout partners.
+3. Select a virtual environment.
+4. Start a group workout.
+5. Observe synchronized exercise animations.
+6. Pause the workout.
+7. Resume the workout.
+8. Complete the session.
+
+Verify synchronized workout timing.
+
+---
+
+## SECTION 136: SCENARIO 06 — CAMERA AND AVATAR WORKOUT
+
+A user must be able to:
+
+1. Select an animated exercise.
+2. Enable camera preview.
+3. Position themselves appropriately.
+4. Perform a supported exercise.
+5. Receive supported repetition detection.
+6. View the animated reference.
+7. Complete the exercise.
+8. Save the workout.
+
+Verify independent camera, rendering and workout state management.
+
+---
+
+## SECTION 137: SCENARIO 07 — VIRTUAL RUNNING
+
+A user must be able to:
+
+1. Select virtual running environment.
+2. Select personal avatar.
+3. Select available measurement source.
+4. Start running activity.
+5. View character movement.
+6. View recorded fitness statistics.
+7. Complete the activity.
+8. Review unified fitness history.
+
+Verify that measured and simulated metrics are correctly distinguished.
+
+---
+
+## SECTION 138: SCENARIO 08 — VIRTUAL PACEMAKER
+
+A user must be able to:
+
+1. Configure target pace.
+2. Select virtual pacemaker.
+3. Start a compatible activity.
+4. View pacemaker progress.
+5. View time or distance differences.
+6. Complete the activity.
+
+Verify that the pacemaker follows the configured target.
+
+---
+
+## SECTION 139: SCENARIO 09 — GHOST ATHLETE
+
+A user must be able to:
+
+1. Select a previous activity.
+2. Create a virtual ghost competitor.
+3. Start a comparable activity.
+4. Observe ghost movement.
+5. Compare progress.
+6. Review final results.
+
+Verify that ghost performance comes from the selected historical record.
+
+---
+
+## SECTION 140: SCENARIO 10 — VIRTUAL CYCLING
+
+Using compatible hardware, a user must be able to:
+
+1. Connect a cycling sensor or smart trainer.
+2. Select virtual cycling route.
+3. Start activity.
+4. View available sensor measurements.
+5. Observe virtual character movement.
+6. Complete activity.
+7. Review recorded performance.
+
+Do not fabricate power or cadence readings.
+
+---
+
+## SECTION 141: SCENARIO 11 — MULTIPLAYER FITNESS
+
+Two authorized users must be able to:
+
+1. Create a private session.
+2. Join the session.
+3. Select avatars.
+4. Start a shared workout.
+5. View synchronized participant progress.
+6. Complete the workout.
+7. Save individual workout records.
+
+Verify that private fitness information is not exposed unnecessarily.
+
+---
+
+## SECTION 142: SCENARIO 12 — MULTIPLAYER CONNECTION LOSS
+
+During a multiplayer workout, disconnect one participant.
+
+Verify:
+
+- Local workout continues where appropriate.
+- Recorded performance remains intact.
+- Connection status is visible.
+- Participant can reconnect where supported.
+- Duplicate workout records are not created.
+
+---
+
+## SECTION 143: SCENARIO 13 — VIRTUAL RACE
+
+A user must be able to:
+
+1. Select race.
+2. Select competition category.
+3. Select avatar.
+4. Start race.
+5. View progress.
+6. Complete race.
+7. Review results.
+
+Verify that simulated results are not presented as verified physical performances.
+
+---
+
+## SECTION 144: SCENARIO 14 — AUGMENTED REALITY TRAINER
+
+On a compatible physical Android device, a user must be able to:
+
+1. Open AR workout.
+2. Grant appropriate permission.
+3. Detect suitable surface.
+4. Place virtual trainer.
+5. View exercise demonstration.
+6. Adjust trainer position.
+7. Complete supported workout.
+8. Exit AR mode.
+
+Verify appropriate fallback on unsupported devices.
+
+---
+
+## SECTION 145: SCENARIO 15 — MOTION RETARGETING
+
+A user performs a supported movement.
+
+Verify:
+
+- Relevant landmarks are detected.
+- Avatar movement responds appropriately.
+- Confidence limitations are respected.
+- Tracking loss does not generate arbitrary movements.
+- Original camera data remains protected.
+
+Do not claim full-body motion capture accuracy without validation.
+
+---
+
+## SECTION 146: SCENARIO 16 — DIGITAL FITNESS TWIN
+
+A user must be able to:
+
+1. Open digital fitness profile.
+2. View recorded fitness information.
+3. Configure personal avatar.
+4. Review historical performance.
+5. Update optional measurements.
+6. Review measurement sources.
+7. Manage privacy.
+
+Verify that no unsupported physiological measurements are invented.
+
+---
+
+## SECTION 147: SCENARIO 17 — OPTIONAL BODY SCANNING
+
+Where a validated scanning implementation is available:
+
+1. User reviews consent.
+2. User completes capture instructions.
+3. Application evaluates capture quality.
+4. Application produces supported estimates.
+5. User reviews uncertainty.
+6. User accepts or rejects results.
+7. User manages stored images.
+
+If no validated implementation is available, document the blocker and provide manual measurement functionality.
+
+---
+
+## SECTION 148: SCENARIO 18 — OFFLINE VIRTUAL WORKOUT
+
+A user downloads a supported avatar, animation library and environment.
+
+The user disconnects from the internet.
+
+Verify:
+
+- Avatar loads.
+- Exercise animations play.
+- Workout begins.
+- Workout timer functions.
+- Workout progress is saved.
+- Workout completes.
+- History remains available.
+- Synchronization occurs when connectivity returns.
+
+---
+
+## SECTION 149: SCENARIO 19 — LOW-PERFORMANCE DEVICE
+
+Test a representative lower-performance Android device.
+
+Verify:
+
+- Appropriate graphics profile.
+- Simplified rendering.
+- Responsive workout controls.
+- Reliable exercise instruction.
+- Preserved workout data.
+- Appropriate resource warnings.
+
+Do not require advanced 3D graphics for core fitness functionality.
+
+---
+
+## SECTION 150: SCENARIO 20 — AVATAR VIDEO EXPORT
+
+Where supported, a user must be able to:
+
+1. Complete a virtual workout.
+2. Select avatar-based recap.
+3. Select available animation footage.
+4. Add verified workout statistics.
+5. Add branding.
+6. Export through the media studio.
+
+Verify that the output is playable and accurately labeled.
+
+---
+
+## SECTION 151: SCENARIO 21 — PRIVACY AND SECURITY
+
+Verify:
+
+- Private body scan media is protected.
+- Unauthorized users cannot access private digital twins.
+- Private multiplayer sessions reject unauthorized participants.
+- Personal fitness measurements are not shared without consent.
+- Asset downloads are validated.
+- Revoked permissions are respected.
+
+---
+
+## SECTION 152: SCENARIO 22 — EXISTING APPLICATION REGRESSION
+
+Verify continued operation of:
+
+- Authentication.
+- Fitness profiles.
+- Exercise library.
+- Workout builder.
+- Training programs.
+- Workout execution.
+- Timers.
+- GPS recording.
+- Google Maps.
+- Google Places.
+- Health Connect.
+- Wear OS.
+- Bluetooth sensors.
+- Camera recording.
+- Simultaneous GPS-video recording.
+- Video editing.
+- Computer vision.
+- Repetition counting.
+- Movement analysis.
+- Offline fitness functionality.
+
+Do not allow immersive fitness additions to break the existing application.
+
+---
+
+# PART AF: IMPLEMENTATION EXECUTION ORDER
+
+## SECTION 153: MANDATORY DEVELOPMENT STAGES
+
+Execute the implementation in controlled stages.
+
+### Stage 01: Repository investigation
+
+- Review previous implementations.
+- Audit existing avatars.
+- Audit animation assets.
+- Audit rendering infrastructure.
+- Establish baseline build.
+- Update feature registry.
+
+### Stage 02: Competitive and technical research
+
+- Research immersive fitness applications.
+- Research character technologies.
+- Research animation systems.
+- Research Android rendering.
+- Research ARCore.
+- Research multiplayer networking.
+- Verify asset licensing.
+
+### Stage 03: Virtual fitness architecture
+
+- Select rendering technology.
+- Establish system boundaries.
+- Implement capability detection.
+- Establish graphics quality profiles.
+- Establish asset management.
+
+### Stage 04: Character library
+
+- Validate existing character designs.
+- Create or import authorized models.
+- Establish skeleton standards.
+- Implement character selection.
+- Implement customization.
+- Implement asset downloads.
+
+### Stage 05: Animation engine
+
+- Implement skeletal animation.
+- Implement animation playback.
+- Implement movement phases.
+- Implement animation transitions.
+- Implement exercise mapping.
+- Populate validated exercise animations.
+
+### Stage 06: Virtual trainer
+
+- Implement trainer selection.
+- Implement trainer behavior.
+- Implement voice guidance.
+- Implement workout synchronization.
+- Implement demonstration modes.
+
+### Stage 07: Virtual group workouts
+
+- Implement participant selection.
+- Implement group layouts.
+- Implement synchronized animations.
+- Implement virtual classes.
+
+### Stage 08: Virtual environments
+
+- Implement environment engine.
+- Populate initial environments.
+- Implement environment selection.
+- Implement graphics optimization.
+
+### Stage 09: Virtual running
+
+- Implement virtual movement.
+- Integrate measured activity data.
+- Implement virtual routes.
+- Integrate pacemakers.
+- Integrate ghost athletes.
+
+### Stage 10: Virtual cycling
+
+- Integrate cycling sensors.
+- Implement virtual cycling movement.
+- Implement virtual cycling routes.
+- Investigate supported smart equipment control.
+
+### Stage 11: Multiplayer
+
+- Implement secure session infrastructure.
+- Implement participant synchronization.
+- Implement private sessions.
+- Implement reconnection.
+- Implement appropriate moderation foundations.
+
+### Stage 12: Virtual competitions
+
+- Implement virtual races.
+- Implement AI competitors.
+- Implement competition categories.
+- Implement validation and results.
+
+### Stage 13: Camera integration
+
+- Integrate camera preview.
+- Integrate computer vision.
+- Implement movement comparison.
+- Implement supported motion retargeting.
+- Implement virtual fitness mirror.
+
+### Stage 14: Augmented reality
+
+- Implement capability detection.
+- Implement AR session management.
+- Implement trainer placement.
+- Implement supported exercise guidance.
+- Implement safe fallback behavior.
+
+### Stage 15: Digital fitness twin
+
+- Implement structured fitness representation.
+- Implement historical snapshots.
+- Implement optional measurement integration.
+- Investigate validated body scanning.
+- Implement privacy controls.
+
+### Stage 16: Gamification
+
+- Implement progression.
+- Implement achievements.
+- Implement customization rewards.
+- Implement fitness quests.
+
+### Stage 17: Cross-device and offline functionality
+
+- Implement downloaded avatar functionality.
+- Implement downloaded environments.
+- Prepare casting.
+- Prepare television integration.
+- Verify synchronization.
+
+### Stage 18: Future system integration
+
+- Prepare Avatar Agent.
+- Prepare conversational coaching.
+- Prepare digital twin intelligence.
+- Prepare trainer classroom.
+- Prepare virtual client simulations.
+- Prepare community integration.
+
+### Stage 19: Security and privacy
+
+- Verify asset licensing.
+- Verify multiplayer authorization.
+- Verify body scan consent.
+- Verify digital twin privacy.
+- Verify data ownership.
+
+### Stage 20: Testing and optimization
+
+- Execute automated tests.
+- Execute acceptance scenarios.
+- Execute available physical-device tests.
+- Measure graphics performance.
+- Correct defects.
+- Verify previous application functionality.
+
+### Stage 21: Final handover
+
+- Update master feature registry.
+- Update competitive matrix.
+- Update architecture documentation.
+- Produce completion report.
+- Produce Prompt 05 handover.
+
+Do not postpone known critical defects until Prompt 08.
+
+Where external assets or hardware block a feature, document the blocker and continue independent work.
+
+---
+
+# PART AG: REQUIRED DOCUMENTATION
+
+## SECTION 154: PERSISTENT PROJECT DOCUMENTATION
+
+Create or update appropriate documentation.
+
+Suggested directory:
+
+docs/fitness/virtual/
+
+Suggested files:
+
+- 01_VIRTUAL_FITNESS_AUDIT.md
+- 02_COMPETITIVE_RESEARCH.md
+- 03_VIRTUAL_FITNESS_ARCHITECTURE.md
+- 04_RENDERING_TECHNOLOGY_DECISION.md
+- 05_DEVICE_GRAPHICS_CAPABILITIES.md
+- 06_AVATAR_CHARACTER_REGISTRY.md
+- 07_AVATAR_CUSTOMIZATION.md
+- 08_CHARACTER_ASSET_PIPELINE.md
+- 09_STANDARD_CHARACTER_SKELETON.md
+- 10_CHARACTER_RIGGING.md
+- 11_ASSET_VALIDATION.md
+- 12_ASSET_DELIVERY.md
+- 13_ANIMATION_ENGINE.md
+- 14_EXERCISE_ANIMATION_LIBRARY.md
+- 15_ANIMATION_MOVEMENT_PHASES.md
+- 16_ANIMATION_SYNCHRONIZATION.md
+- 17_VIRTUAL_TRAINER_ENGINE.md
+- 18_CHARACTER_VOICE_SYSTEM.md
+- 19_VIRTUAL_GROUP_WORKOUTS.md
+- 20_VIRTUAL_CLASS_SYSTEM.md
+- 21_VIRTUAL_ENVIRONMENT_ENGINE.md
+- 22_VIRTUAL_ENVIRONMENT_LIBRARY.md
+- 23_VIRTUAL_RUNNING.md
+- 24_VIRTUAL_CYCLING.md
+- 25_VIRTUAL_MOVEMENT_INPUTS.md
+- 26_GHOST_ATHLETE_INTEGRATION.md
+- 27_MULTIPLAYER_ARCHITECTURE.md
+- 28_MULTIPLAYER_SECURITY.md
+- 29_VIRTUAL_RACE_ENGINE.md
+- 30_CAMERA_AVATAR_INTEGRATION.md
+- 31_MOTION_RETARGETING.md
+- 32_VIRTUAL_FITNESS_MIRROR.md
+- 33_ARCORE_INTEGRATION.md
+- 34_AUGMENTED_REALITY_SAFETY.md
+- 35_DIGITAL_FITNESS_TWIN.md
+- 36_BODY_SCAN_VALIDATION.md
+- 37_ANIMATED_ANATOMY.md
+- 38_FITNESS_GAMIFICATION.md
+- 39_CROSS_DEVICE_FITNESS.md
+- 40_OFFLINE_VIRTUAL_FITNESS.md
+- 41_AVATAR_AGENT_CONTRACT.md
+- 42_TRAINER_ACADEMY_CONTRACTS.md
+- 43_COMMUNITY_INTEGRATION_CONTRACTS.md
+- 44_ASSET_LICENSE_INVENTORY.md
+- 45_PRIVACY_AND_CONSENT.md
+- 46_GRAPHICS_PERFORMANCE.md
+- 47_DEVICE_COMPATIBILITY.md
+- 48_TESTING_AND_ACCEPTANCE.md
+- 49_EXTERNAL_DEPENDENCIES_AND_COSTS.md
+- 50_KNOWN_LIMITATIONS.md
+- 51_PROMPT_04_COMPLETION_REPORT.md
+- 52_PROMPT_05_HANDOVER.md
+
+Reuse equivalent maintained documentation.
+
+Do not create unnecessary duplicate files.
+
+Documentation must describe actual implementation.
+
+---
+
+# PART AH: NON-NEGOTIABLE DEVELOPMENT RULES
+
+## SECTION 155: PROHIBITED DEVELOPMENT PRACTICES
+
+Do not:
+
+- Replace the existing application unnecessarily.
+- Duplicate the workout engine.
+- Duplicate the exercise database.
+- Duplicate the GPS engine.
+- Duplicate the camera engine.
+- Duplicate the computer vision engine.
+- Create unrelated fitness games.
+- Present static images as animated avatars.
+- Present prerecorded videos as interactive 3D characters.
+- Create fake character customization.
+- Create fake animation controls.
+- Create fake multiplayer participants.
+- Present artificial competitors as real people.
+- Fabricate workout completion.
+- Count avatar repetitions as user repetitions.
+- Fabricate physical activity measurements.
+- Fabricate body measurements.
+- Fabricate body composition.
+- Fabricate fitness recovery scores.
+- Fabricate muscle activation.
+- Fabricate race results.
+- Present simulated distance as measured physical distance.
+- Claim accurate body scanning without validation.
+- Claim medical-grade digital twins.
+- Claim laboratory-grade motion capture.
+- Claim universal Android compatibility.
+- Claim universal ARCore compatibility.
+- Claim multiplayer scalability without testing.
+- Copy proprietary character assets.
+- Copy protected virtual environments.
+- Copy copyrighted exercise animations.
+- Use unlicensed voice assets.
+- Clone real voices without authorization.
+- Secretly capture user images.
+- Upload private body scans without consent.
+- Expose private multiplayer sessions.
+- Automatically publish user fitness recordings.
+- Automatically control exercise equipment without safeguards.
+- Ignore thermal limitations.
+- Ignore battery consumption.
+- Ignore lower-performance devices.
+- Ignore accessibility.
+- Destroy existing user data.
+- Disable tests to achieve successful builds.
+- Report unexecuted tests as passed.
+- Claim Prompt 05 AI coaching is complete when only interfaces exist.
+
+Every feature must have actual functionality, persistence, error handling, security controls and appropriate verification.
+
+---
+
+# PART AI: REQUIRED DELIVERABLES
+
+## SECTION 156: FINAL DELIVERY INVENTORY
+
+Provide:
+
+1. Existing avatar and virtual fitness audit.
+2. Updated competitive research.
+3. Updated master feature registry.
+4. Virtual fitness architecture.
+5. Rendering technology decision.
+6. Device graphics capability detection.
+7. Graphics quality profiles.
+8. Avatar character library.
+9. Avatar selection interface.
+10. Avatar customization.
+11. Personal avatar creation.
+12. Character personality system.
+13. Character asset registry.
+14. Character asset production pipeline.
+15. Standard character skeleton.
+16. Character rigging validation.
+17. Character level-of-detail infrastructure.
+18. Asset validation.
+19. Asset delivery.
+20. Skeletal animation engine.
+21. Exercise animation library.
+22. Exercise animation metadata.
+23. Movement phase infrastructure.
+24. Animation tempo control.
+25. Animation transitions.
+26. Equipment-aware animations.
+27. Exercise demonstration viewer.
+28. Virtual personal trainer.
+29. Virtual trainer behavior engine.
+30. Virtual trainer voice system.
+31. Character expression infrastructure where supported.
+32. Virtual training partners.
+33. Virtual group workouts.
+34. Virtual fitness classes.
+35. Virtual environment engine.
+36. Virtual environment library.
+37. Environment customization.
+38. Virtual gym.
+39. Virtual camera system.
+40. Virtual running engine.
+41. Physical movement integration.
+42. Virtual running worlds.
+43. Virtual pacemaker integration.
+44. Ghost athlete integration.
+45. Virtual cycling engine.
+46. Cycling simulation.
+47. Compatible smart trainer integration.
+48. Virtual cycling worlds.
+49. Multiplayer architecture.
+50. Multiplayer session management.
+51. Multiplayer lobby.
+52. Participant synchronization.
+53. Multiplayer reconnection.
+54. Multiplayer privacy controls.
+55. Virtual race engine.
+56. AI-controlled competitors.
+57. Competition validation.
+58. Camera and avatar integration.
+59. Camera-assisted virtual workouts.
+60. Avatar movement comparison.
+61. Computer vision feedback integration.
+62. Human movement retargeting.
+63. Virtual fitness mirror.
+64. Avatar-based content creation.
+65. ARCore integration where supported.
+66. Augmented reality trainer.
+67. Augmented reality exercise guidance.
+68. Supported AR fitness games.
+69. AR safety controls.
+70. Digital fitness twin.
+71. Digital fitness profile visualization.
+72. Optional validated body scanning.
+73. Manual measurement alternatives.
+74. Digital body model customization.
+75. Historical digital twin snapshots.
+76. Animated muscle map.
+77. Exercise anatomy visualization.
+78. Fitness progression.
+79. Character customization rewards.
+80. Fitness quests.
+81. Trainer career progression foundation.
+82. Android TV preparation.
+83. Casting infrastructure where supported.
+84. Cross-device session contracts.
+85. Offline avatar functionality.
+86. Offline virtual environments.
+87. Offline progression synchronization.
+88. Avatar Agent integration contracts.
+89. Conversational trainer contracts.
+90. Digital twin AI contracts.
+91. Virtual fitness classroom foundation.
+92. Virtual client simulation contracts.
+93. Marketplace integration contracts.
+94. Community integration contracts.
+95. Database migrations.
+96. Application event extensions.
+97. Avatar privacy controls.
+98. Body scan consent controls.
+99. Multiplayer security.
+100. Asset license inventory.
+101. Accessibility improvements.
+102. Graphics optimization.
+103. Thermal and battery management.
+104. Automated test suite.
+105. Acceptance test results.
+106. Device compatibility report.
+107. Performance report.
+108. External dependency inventory.
+109. Operational cost inventory.
+110. Updated build instructions.
+111. Debug APK where supported.
+112. Prompt 04 completion report.
+113. Prompt 05 handover.
+
+Report actual implementation and verification status for every deliverable.
+
+Do not mark missing assets or unverified hardware capabilities as completed functionality.
+
+---
+
+## SECTION 157: COMPLETION REPORT
+
+Produce a structured completion report.
+
+### A. Existing functionality
+
+Report:
+
+- Existing avatar assets.
+- Existing animation infrastructure.
+- Existing virtual fitness features.
+- Features preserved.
+- Features repaired.
+- Features improved.
+- Features newly implemented.
+
+### B. Actual avatar inventory
+
+Report:
+
+- Number of selectable characters.
+- Number of fully animated characters.
+- Number of customizable characters.
+- Number of character visual styles.
+- Number of available clothing assets.
+- Number of available voices.
+- Number of supported coaching personalities.
+
+Use verified counts.
+
+### C. Actual animation inventory
+
+Report:
+
+- Number of exercise animations.
+- Number of supported exercises.
+- Number of compatible character skeletons.
+- Number of movement phase definitions.
+- Number of equipment-aware animations.
+- Number of validated animations.
+
+Do not count unused or broken assets as supported animations.
+
+### D. Virtual environment inventory
+
+Report:
+
+- Number of functional environments.
+- Number of virtual gyms.
+- Number of running worlds.
+- Number of cycling worlds.
+- Number of downloadable environments.
+- Number of offline-compatible environments.
+
+### E. Multiplayer results
+
+Report:
+
+- Supported session types.
+- Tested participant counts.
+- Synchronization performance.
+- Reconnection behavior.
+- Load testing results.
+- Known infrastructure limits.
+
+### F. Augmented reality results
+
+Report:
+
+- Supported AR features.
+- Tested Android devices.
+- Tracking behavior.
+- Character placement results.
+- Camera coordination limitations.
+- Unsupported hardware.
+
+### G. Digital fitness twin results
+
+Report:
+
+- Supported data sources.
+- Supported historical snapshots.
+- Supported measurements.
+- Body scanning implementation status.
+- Validation results.
+- Measurement limitations.
+- Privacy controls.
+
+### H. Performance results
+
+Report:
+
+- Character loading time.
+- Environment loading time.
+- Frame rate.
+- Memory usage.
+- Battery consumption.
+- Thermal behavior.
+- Multiplayer latency.
+- Combined camera and rendering performance.
+
+Use actual measurements.
+
+### I. Security and licensing
+
+Report:
+
+- Character asset licenses.
+- Animation licenses.
+- Environment licenses.
+- Voice licenses.
+- Multiplayer authorization.
+- Body scan consent.
+- Digital twin privacy.
+- Asset validation.
+
+### J. Remaining blockers
+
+Report:
+
+- Missing character assets.
+- Missing animations.
+- Missing licensed environments.
+- Missing hardware.
+- Unsupported devices.
+- Missing external infrastructure.
+- Unverified body scanning.
+- Multiplayer scaling limitations.
+- Known bugs.
+- Decisions requiring owner approval.
+
+### K. Prompt 05 readiness
+
+Report:
+
+- Avatar Agent interfaces.
+- Virtual trainer behavior contracts.
+- Voice coaching interfaces.
+- Workout context interfaces.
+- Computer vision integration.
+- Digital twin data contracts.
+- Sports telemetry integration.
+- Future recovery visualization contracts.
+- Relevant source files.
+- Required next development steps.
+
+---
+
+## SECTION 158: DEFINITION OF DONE
+
+Prompt 04 is complete only when:
+
+- The actual results of Prompts 01, 02 and 03 have been inspected.
+- Existing working functionality has been preserved.
+- Selectable avatars are available.
+- Supported avatars are genuinely animated.
+- Character customization functions where assets permit.
+- Exercise animations map to the existing exercise database.
+- Virtual trainers synchronize with the existing workout engine.
+- Virtual group workouts function.
+- Available virtual environments load correctly.
+- Virtual running responds to supported movement measurements.
+- Virtual cycling responds to supported sensor measurements.
+- Ghost competitors use genuine historical or configured data.
+- Simulated and measured fitness metrics are clearly distinguished.
+- Multiplayer sessions function within documented tested limits.
+- Camera and avatar integration functions on supported devices.
+- Supported movement retargeting respects confidence limitations.
+- AR functionality operates on compatible tested devices or is explicitly classified as blocked.
+- Digital fitness twins use genuine authorized information.
+- Optional body scanning is accurately classified according to validation.
+- Offline virtual workouts function.
+- Private avatar and body scan information is protected.
+- Character and animation licensing is documented.
+- Graphics performance is measured.
+- Lower-performance device alternatives exist.
+- Existing GPS, camera and workout functionality remains operational.
+- Critical automated tests pass.
+- Physical-device testing limitations are documented.
+- External dependencies are accurately classified.
+- Future AI coaching integration contracts are available.
+- Prompt 05 can begin without redesigning the virtual fitness engine.
+
+Do not declare the implementation fully verified while critical asset, hardware or multiplayer tests remain outstanding.
+
+---
+
+# FINAL EXECUTION DIRECTIVE
+
+Begin by inspecting the existing Android repository.
+
+Review the actual implementation results of Prompts 01, 02 and 03.
+
+Investigate modern immersive fitness applications, character animation technologies, virtual sports platforms, augmented reality systems and multiplayer networking infrastructure.
+
+Identify what has already been developed.
+
+Preserve existing working functionality.
+
+Repair broken infrastructure.
+
+Improve incomplete functionality.
+
+Implement missing functionality.
+
+Build a genuine virtual fitness operating system.
+
+Create selectable animated fitness avatars.
+
+Create customizable virtual characters.
+
+Implement reusable skeletal animation.
+
+Develop an exercise animation library linked to the existing exercise database.
+
+Build virtual personal trainers that demonstrate exercises and respond to actual workout progress.
+
+Allow users to select multiple virtual training partners.
+
+Build synchronized virtual group workouts.
+
+Develop original virtual fitness environments.
+
+Implement virtual running and cycling using available measured fitness data.
+
+Integrate ghost athletes, virtual pacemakers and artificial competitors.
+
+Implement secure multiplayer fitness sessions.
+
+Connect virtual characters with the existing camera and computer vision systems.
+
+Implement supported movement retargeting and virtual fitness mirrors.
+
+Implement augmented reality fitness where compatible hardware and validated infrastructure permit.
+
+Create structured digital fitness twins using genuine authorized fitness information.
+
+Investigate optional smartphone body scanning without fabricating measurements or claiming unsupported accuracy.
+
+Implement appropriate fitness progression, achievements and virtual customization rewards.
+
+Support offline virtual workouts.
+
+Provide appropriate graphics quality alternatives for different Android devices.
+
+Connect every feature to the existing workout engine, activity engine, camera engine, exercise database, fitness profiles, personal records and unified fitness history.
+
+Prepare the virtual trainer and digital fitness systems for the advanced AI coaching and sports science infrastructure in Prompt 05.
+
+Do not stop after producing a plan.
+
+Do not substitute static images for animated characters.
+
+Do not substitute interface demonstrations for working functionality.
+
+Do not fabricate fitness measurements.
+
+Do not report unverified results as complete.
+
+Execute the implementation stages.
+
+Run actual tests.
+
+Repair discovered defects.
+
+Document external dependencies.
+
+Produce an evidence-based completion report.
+
+If the available execution session cannot complete the entire scope, persist the exact development checkpoint, completed work, outstanding tasks, test results and continuation instructions.
+
+The final result must be a genuine, extensible Android virtual fitness operating system capable of supporting animated exercise instruction, immersive fitness environments, virtual personal trainers, multiplayer sports, augmented reality and intelligent personalized fitness experiences.
+
+END OF IMPLEMENTATION PROMPT 04/08.

@@ -12,9 +12,20 @@ export interface AvatarPreset {
   archetype: string;
   tagline: string;
   src: string;
+  focalClass?: string;
+  isTallPortrait?: boolean;
 }
 
 export const AVATAR_PRESETS: readonly AvatarPreset[] = [
+  {
+    id: "maverick",
+    name: "Maverick",
+    archetype: "Signature Athlete",
+    tagline: "Your signature portrait in every workout",
+    src: "/assets/aistudio/totonderai_4e005f93.jpg",
+    focalClass: "object-[48%_0%] scale-[1.32] origin-[45%_36%]",
+    isTallPortrait: true,
+  },
   {
     id: "striker",
     name: "Striker",
@@ -72,6 +83,7 @@ export const SKIN_TONES: readonly { hex: string; label: string }[] = [
 
 export const GEAR_COLORS: readonly { hex: string; label: string }[] = [
   { hex: "#F7B32B", label: "Forge amber" },
+  { hex: "#22d3ee", label: "Studio cyan" },
   { hex: "#c9a84e", label: "Brass gold" },
   { hex: "#4fd18b", label: "Emerald" },
   { hex: "#5b9bd5", label: "Cobalt" },
@@ -88,11 +100,11 @@ export const AVATAR_ACCESSORIES: readonly { id: AvatarAccessory; label: string }
 
 export const DEFAULT_AVATAR_SPEC: AvatarSpec = {
   mode: "preset",
-  presetId: "striker",
-  skin: "#c98d64",
-  color: "#F7B32B",
+  presetId: "maverick",
+  skin: "#7d4c31",
+  color: "#22d3ee",
   style: "bolt",
-  accessory: "headband",
+  accessory: "none",
 };
 
 export function getPresetById(id?: AvatarPresetId): AvatarPreset | undefined {
@@ -108,6 +120,28 @@ export function resolveAvatarMode(spec?: Partial<AvatarSpec> | null): AvatarMode
   if (spec.photoDataUrl) return "photo";
   if (spec.presetId && getPresetById(spec.presetId)) return "preset";
   return "custom";
+}
+
+export function resolveAvatarPortrait(spec?: Partial<AvatarSpec> | null): {
+  src?: string;
+  isTallPortrait?: boolean;
+  focalClass?: string;
+} {
+  const mode = resolveAvatarMode(spec);
+  if (mode === "photo" && spec?.photoDataUrl) {
+    return { src: spec.photoDataUrl, isTallPortrait: false };
+  }
+  if (mode === "preset") {
+    const preset = getPresetById(spec?.presetId);
+    if (preset) {
+      return {
+        src: preset.src,
+        isTallPortrait: preset.isTallPortrait,
+        focalClass: preset.focalClass,
+      };
+    }
+  }
+  return {};
 }
 
 export function normalizeAvatarSpec(spec?: Partial<AvatarSpec> | null): AvatarSpec {

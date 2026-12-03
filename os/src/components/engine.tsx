@@ -81,20 +81,28 @@ export function Field({ label, children, className }: { label: string; children:
 
 export function Panel({
   title,
+  subtitle,
   children,
   className,
   action,
+  right,
 }: {
   title: string;
+  subtitle?: string;
   children: ReactNode;
   className?: string;
   action?: ReactNode;
+  right?: ReactNode;
 }) {
+  const headerRight = action ?? right;
   return (
     <section className={cn("engine-card overflow-hidden", className)}>
-      <header className="flex items-center justify-between gap-3 border-b border-border px-4 py-3">
-        <h2 className="text-sm font-semibold">{title}</h2>
-        {action}
+      <header className="flex flex-wrap items-center justify-between gap-3 border-b border-border px-4 py-3">
+        <div className="min-w-0">
+          <h2 className="text-sm font-semibold">{title}</h2>
+          {subtitle ? <p className="mt-0.5 text-xs text-muted-foreground">{subtitle}</p> : null}
+        </div>
+        {headerRight}
       </header>
       <div className="p-4">{children}</div>
     </section>

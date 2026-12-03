@@ -139,7 +139,7 @@ export function generateNudges(state: FitnessState, today = new Date()): Nudge[]
   return nudges.map((n) => ({ ...n, id: uid("ng"), createdAt: new Date().toISOString() }));
 }
 
-/** 0–100 readiness: recent difficulty ratings + occupation load. */
+/** 0–100 readiness: recent difficulty ratings + occupation load + daily sleep. */
 export function readiness(state: FitnessState): number {
   const recent = [...state.workoutSessions]
     .sort((a, b) => b.date.localeCompare(a.date))
@@ -152,6 +152,15 @@ export function readiness(state: FitnessState): number {
   if (state.occupation.workType === "physical") score -= 10;
   if (state.occupation.workType === "shift") score -= 5;
   if (state.occupation.hoursPerDay >= 10) score -= 5;
+
+  const todayKey = new Date().toISOString().slice(0, 10);
+  const sleepHours = state.vitalsByDate?.[todayKey]?.sleepHours;
+  if (typeof sleepHours === "number") {
+    if (sleepHours >= 7.5) score += 8;
+    else if (sleepHours >= 6.5) score += 2;
+    else if (sleepHours < 6) score -= 10;
+  }
+
   return Math.max(5, Math.min(100, score));
 }
 

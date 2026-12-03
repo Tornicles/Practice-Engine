@@ -1,0 +1,4964 @@
+# MASTER IMPLEMENTATION PROMPT 03/08
+
+## ANDROID FITNESS APPLICATION — CAMERA OPERATING SYSTEM, FITNESS MEDIA STUDIO, SYNCHRONIZED ACTIVITY RECORDING, COMPUTER VISION AND ADVANCED BIOMECHANICS
+
+---
+
+# PART A: PRIMARY DEVELOPMENT DIRECTIVE
+
+## SECTION 1: ROLE AND RESPONSIBILITY
+
+You are operating as a principal Android software architect, senior Kotlin engineer, camera systems engineer, video processing engineer, computer vision specialist, machine learning engineer, sports biomechanics specialist, multimedia engineer, backend engineer, product designer, cybersecurity engineer and quality assurance specialist.
+
+You have been assigned an existing Android fitness application.
+
+Prompt 01 established the core fitness infrastructure.
+
+Prompt 02 established the independent GPS activity tracking infrastructure, sports analytics, Google Maps, Google Places, connected fitness devices, Health Connect, Wear OS and activity telemetry contracts.
+
+Your responsibility is to inspect the actual results of both implementations and expand the existing application into a comprehensive fitness recording, media production and intelligent movement analysis platform.
+
+The application must support:
+
+- Fitness beginners.
+- Professional athletes.
+- Aspiring fitness trainers.
+- Certified personal trainers.
+- Online fitness coaches.
+- Fitness content creators.
+- Running enthusiasts.
+- Cycling enthusiasts.
+- Strength training participants.
+- Gym instructors.
+- Fitness students.
+- Clients receiving remote coaching.
+
+This implementation must establish a complete camera and media operating system integrated with the existing fitness platform.
+
+Do not create an unrelated camera application.
+
+Do not create an unrelated video editor.
+
+Do not create an independent exercise database.
+
+Do not duplicate the GPS tracking engine.
+
+Do not duplicate the workout session engine.
+
+Do not replace existing working functionality unnecessarily.
+
+Implement actual, connected, testable functionality.
+
+---
+
+## SECTION 2: PRIMARY IMPLEMENTATION OBJECTIVES
+
+This implementation must establish:
+
+1. Professional native Android camera infrastructure.
+2. Front and rear camera recording.
+3. Simultaneous GPS and video recording.
+4. Synchronized fitness telemetry.
+5. Exercise demonstration recording.
+6. Workout recording.
+7. Multiple recording modes.
+8. Advanced camera controls.
+9. Fitness-specific recording interfaces.
+10. Automatic exercise video organization.
+11. Professional mobile video editing.
+12. Animated fitness statistics overlays.
+13. Animated route overlays.
+14. Automatic workout recap videos.
+15. Fitness content creation studio.
+16. Automatic captions and subtitles.
+17. AI-assisted video editing.
+18. Human pose estimation.
+19. Real-time movement analysis.
+20. Automatic exercise recognition.
+21. Automatic repetition counting.
+22. Automatic set detection.
+23. Exercise tempo analysis.
+24. Range-of-motion estimation.
+25. Joint-angle analysis.
+26. Movement consistency analysis.
+27. Running gait analysis.
+28. Barbell trajectory tracking.
+29. Velocity-based training estimates.
+30. Equipment recognition.
+31. Multi-camera recording.
+32. Side-by-side exercise comparison.
+33. Trainer video feedback.
+34. Video-based practical assessments.
+35. Offline camera and video functionality.
+36. Secure media storage.
+37. Media synchronization.
+38. Future avatar integration.
+39. Future AI coaching integration.
+40. Comprehensive testing and verification.
+
+---
+
+# PART B: EXISTING APPLICATION INVESTIGATION
+
+## SECTION 3: MANDATORY REVIEW OF PROMPTS 01 AND 02
+
+Before implementing anything, inspect the actual repository and implementation results of the previous prompts.
+
+Locate and review:
+
+- Master feature registry.
+- Competitive feature matrix.
+- System architecture.
+- Android architecture.
+- Exercise knowledge engine.
+- Exercise database.
+- Workout builder.
+- Workout execution engine.
+- Training program engine.
+- Fitness profile infrastructure.
+- GPS tracking engine.
+- Activity session state machine.
+- Activity telemetry timeline.
+- GPS sample models.
+- Sensor measurement models.
+- Wear OS integration.
+- Bluetooth device infrastructure.
+- Media reference contracts.
+- Application event contracts.
+- Synchronization infrastructure.
+- Security and privacy infrastructure.
+- Feature availability infrastructure.
+- Prompt 01 completion report.
+- Prompt 02 completion report.
+- Prompt 03 handover.
+- Known issue register.
+- Existing automated tests.
+
+Verify actual source code.
+
+Do not assume the previous prompts were implemented successfully.
+
+Identify incomplete dependencies.
+
+Repair critical problems preventing camera, media and computer vision integration.
+
+Do not unnecessarily reopen unrelated completed systems.
+
+---
+
+## SECTION 4: EXISTING CAMERA AND MEDIA AUDIT
+
+Inspect the repository for:
+
+- CameraX.
+- Camera2.
+- Existing camera services.
+- Existing camera preview components.
+- Existing video recording.
+- Existing audio recording.
+- Existing photography.
+- Existing media playback.
+- Existing video editing.
+- Existing Media3 integrations.
+- Existing video compression.
+- Existing video export.
+- Existing media storage.
+- Existing media upload.
+- Existing media permissions.
+- Existing camera permissions.
+- Existing microphone permissions.
+- Existing video sharing.
+- Existing fitness video overlays.
+- Existing pose estimation.
+- Existing machine learning models.
+- Existing exercise recognition.
+- Existing repetition counting.
+- Existing computer vision.
+- Existing image recognition.
+- Existing object detection.
+- Existing exercise video library.
+- Existing trainer feedback.
+- Existing avatar media assets.
+
+Classify every discovered feature as:
+
+- Fully implemented and verified.
+- Implemented but unverified.
+- Partially implemented.
+- Broken.
+- Placeholder.
+- Missing.
+- Requires credentials.
+- Requires licensed assets.
+- Requires compatible hardware.
+- Requires physical-device testing.
+
+Update the master feature registry.
+
+Preserve existing working implementations.
+
+---
+
+# PART C: COMPETITIVE AND TECHNICAL INTELLIGENCE
+
+## SECTION 5: FITNESS CAMERA AND MEDIA APPLICATION RESEARCH
+
+Research current publicly documented capabilities of relevant applications.
+
+### Sports recording and activity visualization
+
+Investigate:
+
+- Strava.
+- Relive.
+- GoPro Quik.
+- DJI Mimo.
+- Garmin VIRB legacy capabilities.
+- Insta360.
+- Telemetry Overlay.
+- RaceRender.
+- Relevant sports telemetry recording applications.
+
+### Professional mobile video editing
+
+Investigate:
+
+- CapCut.
+- VN Video Editor.
+- InShot.
+- KineMaster.
+- LumaFusion.
+- Adobe Premiere mobile products.
+- PowerDirector.
+- Filmora.
+- Relevant Android video editing applications.
+
+### Sports movement analysis
+
+Investigate:
+
+- Kinovea.
+- Onform.
+- Hudl Technique.
+- Coach's Eye legacy capabilities.
+- Dartfish.
+- V1 Sports.
+- Sports motion analysis platforms.
+- Velocity-based training applications.
+- Running gait analysis applications.
+
+### AI fitness and exercise recognition
+
+Investigate:
+
+- Tempo.
+- Tonal.
+- Zing Coach.
+- Freeletics.
+- FitnessAI.
+- Kaia Health movement analysis capabilities.
+- Relevant camera-based fitness coaching applications.
+- Relevant automatic repetition counting applications.
+- Relevant wearable-based exercise recognition applications.
+
+### Computer vision technologies
+
+Investigate:
+
+- MediaPipe Pose Landmarker.
+- MediaPipe Tasks.
+- ML Kit Pose Detection.
+- MoveNet.
+- LiteRT.
+- TensorFlow Lite-compatible models.
+- OpenCV.
+- ONNX Runtime Mobile.
+- Android GPU acceleration.
+- Appropriate object detection models.
+- Relevant licensed open-source pose estimation projects.
+
+### Android multimedia technologies
+
+Investigate:
+
+- CameraX.
+- Camera2.
+- Android Media3.
+- Media3 Transformer.
+- MediaCodec.
+- MediaExtractor.
+- MediaMuxer.
+- AudioRecord.
+- Android graphics APIs.
+- OpenGL ES.
+- Vulkan where justified.
+- Android MediaStore.
+- Storage Access Framework.
+- Android Photo Picker.
+
+Research at least 35 relevant products, technologies and platforms where reliable information is available.
+
+Document:
+
+- Research source.
+- Research date.
+- Verified capabilities.
+- Technical limitations.
+- Licensing requirements.
+- Relevant implementation opportunities.
+- Existing application coverage.
+- Missing functionality.
+
+Do not copy proprietary code, protected media, copyrighted assets or restricted machine learning models.
+
+Build original implementations.
+
+---
+
+# PART D: PROFESSIONAL ANDROID CAMERA OPERATING SYSTEM
+
+## SECTION 6: CAMERA ARCHITECTURE
+
+Create or improve one reusable camera operating system.
+
+Use CameraX as the preferred starting point where compatible with the existing architecture.
+
+Use Camera2 or lower-level Android camera APIs only where advanced requirements justify them.
+
+Separate:
+
+- Camera hardware management.
+- Camera capability detection.
+- Camera preview.
+- Video capture.
+- Photography.
+- Audio capture.
+- Image analysis.
+- Recording state.
+- Media persistence.
+- Camera configuration.
+- Recording session management.
+- Computer vision processing.
+- Fitness telemetry integration.
+- Resource management.
+
+The camera engine must be reusable by:
+
+- Running recording.
+- Cycling recording.
+- Exercise recording.
+- Workout recording.
+- Trainer demonstration recording.
+- Fitness content creation.
+- Pose estimation.
+- Equipment scanning.
+- Future avatar sessions.
+- Future augmented reality sessions.
+- Future trainer practical assessments.
+
+Do not create a separate camera implementation for every screen.
+
+---
+
+## SECTION 7: CAMERA CAPABILITY DETECTION
+
+Detect actual device capabilities.
+
+Investigate and expose supported:
+
+- Front camera.
+- Rear camera.
+- Ultrawide camera.
+- Telephoto camera.
+- Camera resolutions.
+- Video recording resolutions.
+- Frame rates.
+- Autofocus.
+- Manual focus where supported.
+- Exposure compensation.
+- Optical stabilization.
+- Electronic stabilization.
+- Torch.
+- Flash.
+- HDR video where supported.
+- Slow-motion recording.
+- Concurrent camera support.
+- Camera zoom ranges.
+- Supported video codecs.
+- Supported audio codecs.
+- Hardware encoding.
+- Hardware decoding.
+
+Do not assume every Android device supports the same features.
+
+Unavailable controls must be disabled or hidden with appropriate explanations.
+
+Maintain a device capability registry.
+
+---
+
+## SECTION 8: PROFESSIONAL CAMERA CONTROLS
+
+Implement supported controls for:
+
+- Start recording.
+- Stop recording.
+- Pause recording.
+- Resume recording.
+- Capture photograph.
+- Switch camera.
+- Zoom.
+- Tap to focus.
+- Exposure adjustment.
+- Torch.
+- Flash.
+- Recording quality.
+- Frame rate.
+- Orientation.
+- Audio recording.
+- Microphone selection where supported.
+- Grid lines.
+- Countdown timer.
+- Recording duration.
+- Remaining storage.
+- Recording status.
+
+Support common recording quality options where available:
+
+- 480p.
+- 720p.
+- 1080p.
+- 1440p.
+- 4K.
+
+Support common frame rates where available:
+
+- 24 FPS.
+- 25 FPS.
+- 30 FPS.
+- 50 FPS.
+- 60 FPS.
+- Higher frame rates on compatible devices.
+
+Do not display unsupported quality combinations.
+
+Provide appropriate storage and battery estimates.
+
+---
+
+## SECTION 9: CAMERA ORIENTATION AND ASPECT RATIOS
+
+Support:
+
+- Portrait recording.
+- Landscape recording.
+- Vertical 9:16 composition.
+- Square 1:1 composition.
+- Landscape 16:9 composition.
+- Original camera aspect ratio.
+- Other supported export ratios.
+
+Handle:
+
+- Device rotation.
+- Camera sensor orientation.
+- Front-camera mirroring.
+- Preview orientation.
+- Recorded video orientation.
+- Export orientation.
+
+Ensure recorded media is not incorrectly rotated or mirrored.
+
+Allow users to choose whether front-camera recordings are saved mirrored.
+
+Distinguish preview mirroring from actual recording transformations.
+
+---
+
+## SECTION 10: RECORDING STATE MACHINE
+
+Implement a reliable recording state machine.
+
+Support states including:
+
+- Idle.
+- Initializing.
+- AwaitingPermission.
+- PreviewReady.
+- Countdown.
+- Recording.
+- Paused.
+- SwitchingCamera.
+- Finalizing.
+- Saved.
+- Interrupted.
+- Recovering.
+- Failed.
+- Cancelled.
+
+Define valid transitions.
+
+Prevent conflicting recording commands.
+
+Prevent duplicate recording starts.
+
+Ensure stopping a recording finalizes the media file correctly.
+
+Preserve successfully recorded clips when subsequent recording attempts fail.
+
+---
+
+## SECTION 11: CAMERA PERMISSIONS AND LIFECYCLE
+
+Implement appropriate Android permission handling.
+
+Support:
+
+- Camera permission.
+- Microphone permission.
+- Media access permissions where necessary.
+- Notification permissions where necessary.
+- Foreground service permissions where justified.
+
+Handle:
+
+- Permission denial.
+- Permission revocation.
+- Application backgrounding.
+- Screen rotation.
+- Activity recreation.
+- Camera resource contention.
+- Incoming calls.
+- Other applications requesting camera access.
+- Device locking.
+- Supported foreground service restrictions.
+
+Do not secretly record video or audio.
+
+Display clear recording indicators.
+
+Do not bypass Android camera privacy restrictions.
+
+Do not promise camera recording while the screen is off or the application is backgrounded unless supported by the relevant Android version, service configuration and device behavior.
+
+---
+
+# PART E: SIMULTANEOUS GPS AND VIDEO RECORDING
+
+## SECTION 12: MANDATORY RUNNING WITH CAMERA FEATURE
+
+This is a central product requirement.
+
+A user must be able to begin an outdoor running activity while recording themselves using the smartphone camera.
+
+The GPS activity engine from Prompt 02 must continue operating while video recording is active.
+
+The camera engine and activity engine must remain independently managed.
+
+Example workflow:
+
+1. User opens the activity recording workspace.
+2. User selects outdoor running.
+3. User selects Record With Camera.
+4. User chooses front or rear camera.
+5. User selects recording quality.
+6. User configures fitness statistics overlays.
+7. GPS acquires an appropriate signal.
+8. User starts the activity.
+9. GPS activity recording begins.
+10. Camera recording begins when requested.
+11. Distance and pace update continuously.
+12. Video and audio are recorded.
+13. User stops video recording.
+14. GPS activity continues.
+15. User starts another video clip.
+16. GPS activity continues without restarting.
+17. User finishes the activity.
+18. The application saves the complete activity.
+19. The application saves associated video clips.
+20. The application synchronizes video timestamps with recorded activity telemetry.
+21. The user opens the fitness video editor.
+22. The user selects footage and overlays.
+23. The application exports a professional fitness video.
+
+Implement this entire workflow.
+
+Do not substitute a simulated camera preview.
+
+Do not use fabricated distance or pace values.
+
+---
+
+## SECTION 13: INDEPENDENT CAMERA AND GPS CONTROL
+
+Implement independent controls for:
+
+### GPS activity
+
+- Start activity.
+- Pause activity.
+- Resume activity.
+- Record lap.
+- Finish activity.
+
+### Camera recording
+
+- Start video.
+- Stop video.
+- Pause video where supported.
+- Resume video where supported.
+- Start new clip.
+- Switch camera where supported.
+- Capture photograph.
+
+Stopping video must not automatically finish the activity.
+
+Starting a new video clip must not restart GPS tracking.
+
+Camera failure must not destroy recorded activity data.
+
+GPS interruption must not automatically destroy recorded video.
+
+Allow users to configure whether video continues during an activity pause.
+
+Record the relationship between camera state and activity state.
+
+---
+
+## SECTION 14: SHARED ACTIVITY AND MEDIA IDENTIFIERS
+
+Every recording associated with a fitness activity must contain appropriate references:
+
+- User identifier.
+- Activity identifier.
+- Workout session identifier where applicable.
+- Recording session identifier.
+- Video clip identifier.
+- Recording start timestamp.
+- Recording end timestamp.
+- Activity-relative start time.
+- Activity-relative end time.
+- Camera configuration.
+- Audio configuration.
+- Recording orientation.
+- Media storage reference.
+- Telemetry reference.
+- Synchronization status.
+
+One activity may contain multiple video clips.
+
+One workout may contain multiple exercise recordings.
+
+One exercise set may contain multiple recording attempts.
+
+Do not require one large video file to represent an entire activity.
+
+---
+
+## SECTION 15: HIGH-ACCURACY TELEMETRY SYNCHRONIZATION
+
+Implement a synchronized media and fitness timeline.
+
+Use the telemetry contracts established during Prompt 02.
+
+Synchronize applicable measurements:
+
+- GPS coordinates.
+- Activity elapsed time.
+- Moving time.
+- Distance.
+- Current pace.
+- Average pace.
+- Speed.
+- Elevation.
+- Heart rate.
+- Cadence.
+- Power.
+- Steps.
+- Lap events.
+- Interval events.
+- Personal record events.
+
+Investigate appropriate clock alignment using:
+
+- Monotonic timestamps.
+- Camera timestamps.
+- Video presentation timestamps.
+- Audio timestamps.
+- Sensor timestamps.
+- Activity-relative timestamps.
+- Wall-clock timestamps where necessary.
+
+Handle clock drift.
+
+Handle recording pauses.
+
+Handle multiple clips.
+
+Handle variable frame rates.
+
+Handle interrupted sensor data.
+
+Do not assume that video time zero always corresponds to activity time zero.
+
+Document synchronization accuracy and tested tolerances.
+
+---
+
+## SECTION 16: LIVE CAMERA FITNESS INTERFACE
+
+Create a professional camera recording interface.
+
+Display configurable elements:
+
+- Live camera preview.
+- Recording indicator.
+- Activity status.
+- Distance.
+- Current pace.
+- Average pace.
+- Speed.
+- Elapsed time.
+- Heart rate where available.
+- GPS quality.
+- Battery status.
+- Recording duration.
+- Remaining storage.
+- Current interval.
+- Current lap.
+
+Provide multiple layouts:
+
+- Full-screen camera.
+- Camera with statistics.
+- Camera with mini-map.
+- Split camera and map.
+- Camera with large performance metrics.
+- Minimal recording mode.
+- Fitness creator mode.
+
+Allow users to select overlay visibility.
+
+The preview overlay must not automatically become permanently embedded in the original video.
+
+Preserve clean original recordings where practical.
+
+Allow overlays to be edited during post-production.
+
+---
+
+## SECTION 17: HANDS-FREE FITNESS RECORDING
+
+Implement safe, optional hands-free controls where technically feasible.
+
+Support:
+
+- Recording countdown.
+- Voice command to start recording.
+- Voice command to stop recording.
+- Voice command to pause recording.
+- Voice command to record a lap.
+- Voice command to read current statistics.
+- Compatible Bluetooth remote controls.
+- Compatible Wear OS controls.
+- Audio confirmation.
+- Vibration confirmation.
+
+Do not require users to interact with small controls while running.
+
+Do not encourage handheld camera operation while cycling in traffic.
+
+Provide appropriate mount-based and stationary recording options.
+
+Avoid always-listening microphone behavior unless explicitly enabled and supported.
+
+---
+
+## SECTION 18: RECORDING RESOURCE MANAGEMENT
+
+Monitor relevant resources:
+
+- CPU usage.
+- GPU usage.
+- Battery level.
+- Thermal state.
+- Available storage.
+- Camera encoder availability.
+- Audio encoder availability.
+- GPS service status.
+- Bluetooth connection status.
+
+Implement graceful degradation.
+
+When device resources become limited:
+
+- Reduce optional preview processing.
+- Reduce computer vision analysis frequency.
+- Reduce unnecessary visual effects.
+- Warn about thermal limitations.
+- Offer lower recording quality.
+- Preserve completed video clips.
+- Prioritize reliable activity persistence.
+
+Do not silently stop recording without appropriate status reporting.
+
+Do not claim unlimited recording duration.
+
+---
+
+# PART F: FITNESS-SPECIFIC CAMERA MODES
+
+## SECTION 19: COMPLETE RECORDING MODE SYSTEM
+
+Create selectable recording modes.
+
+### Mode 01: Running camera
+
+Record running footage with synchronized GPS telemetry.
+
+### Mode 02: Walking camera
+
+Record walking activities and route information.
+
+### Mode 03: Cycling camera
+
+Support appropriate mounted recording with cycling telemetry.
+
+### Mode 04: Hiking camera
+
+Capture route footage, elevation and activity statistics.
+
+### Mode 05: Exercise recording
+
+Record an individual exercise.
+
+### Mode 06: Complete workout recording
+
+Record selected portions of an entire workout.
+
+### Mode 07: Set recording
+
+Associate a recording with an individual exercise set.
+
+### Mode 08: Form analysis
+
+Record exercises for computer vision analysis.
+
+### Mode 09: Trainer demonstration
+
+Create professional instructional exercise videos.
+
+### Mode 10: Fitness tutorial
+
+Create educational fitness content.
+
+### Mode 11: Progress recording
+
+Capture private progress photographs and videos.
+
+### Mode 12: Equipment scanner
+
+Recognize supported fitness equipment.
+
+### Mode 13: Multi-angle analysis
+
+Capture or import multiple exercise views.
+
+### Mode 14: Social content creation
+
+Record short-form fitness videos.
+
+### Mode 15: Practical assessment
+
+Record exercise demonstrations for future trainer education.
+
+Each mode must reuse the shared camera engine.
+
+---
+
+## SECTION 20: EXERCISE RECORDING WORKFLOW
+
+Allow users to:
+
+1. Select an exercise from the existing exercise database.
+2. Select a recording mode.
+3. Review recommended camera positioning.
+4. Select front, side or other supported recording angle.
+5. Configure countdown.
+6. Start recording.
+7. Perform the exercise.
+8. Stop recording.
+9. Review footage.
+10. Attach the recording to a workout or exercise set.
+11. Run supported movement analysis.
+12. Save the recording.
+13. Share with an authorized trainer.
+14. Compare with previous recordings.
+
+The recording must reference the existing exercise identifier.
+
+Do not create disconnected exercise names that cannot be associated with the exercise database.
+
+---
+
+## SECTION 21: INTELLIGENT CAMERA POSITIONING
+
+Provide optional camera setup assistance.
+
+Detect or estimate:
+
+- Whether the user is visible.
+- Whether relevant body landmarks are visible.
+- Whether the body is partially outside the frame.
+- Whether the camera is too close.
+- Whether the camera is too far away.
+- Whether lighting is insufficient.
+- Whether movement is obstructed.
+- Whether the selected exercise requires another camera angle.
+
+Provide visual and audio instructions.
+
+Examples:
+
+- Move farther from the camera.
+- Position the camera at an appropriate height.
+- Ensure your feet are visible.
+- Turn sideways for this analysis.
+- Improve lighting.
+- Remove obstacles from the recording area.
+
+Do not guarantee that camera positioning alone produces accurate biomechanical measurements.
+
+---
+
+## SECTION 22: AUTOMATIC RECORDING COUNTDOWN
+
+Support configurable countdowns:
+
+- Immediate start.
+- Three seconds.
+- Five seconds.
+- Ten seconds.
+- Custom duration.
+
+Provide:
+
+- Visual countdown.
+- Audio countdown.
+- Vibration.
+- Recording confirmation.
+
+Where validated, support automatic recording initiation after the user enters an appropriate position.
+
+Require explicit user activation of automatic recording modes.
+
+Do not record unsuspecting people.
+
+---
+
+# PART G: PROFESSIONAL FITNESS VIDEO EDITOR
+
+## SECTION 23: VIDEO EDITING ARCHITECTURE
+
+Develop a native Android fitness video editing infrastructure.
+
+Investigate Media3 Transformer and other appropriately licensed technologies.
+
+Use hardware acceleration where supported.
+
+Separate:
+
+- Editing project state.
+- Source media.
+- Timeline.
+- Video tracks.
+- Audio tracks.
+- Overlay tracks.
+- Text tracks.
+- Effect configuration.
+- Export configuration.
+- Rendering.
+- Encoding.
+- Export progress.
+
+Use nondestructive editing.
+
+Original source recordings must remain unchanged unless the user explicitly deletes or replaces them.
+
+---
+
+## SECTION 24: VIDEO PROJECT MANAGEMENT
+
+Allow users to:
+
+- Create video project.
+- Name project.
+- Save project.
+- Duplicate project.
+- Rename project.
+- Archive project.
+- Delete project.
+- Reopen unfinished project.
+- Import existing media.
+- Attach recorded activity.
+- Attach workout session.
+- Attach exercise recordings.
+
+Support automatic draft persistence.
+
+Prevent loss of editing work during supported application interruptions.
+
+---
+
+## SECTION 25: MULTITRACK VIDEO TIMELINE
+
+Implement an editing timeline supporting:
+
+- Multiple video clips.
+- Multiple audio clips.
+- Text overlays.
+- Image overlays.
+- Fitness statistics overlays.
+- Route overlays.
+- Voiceover tracks.
+- Captions.
+- Transition references.
+- Exercise markers.
+- Workout chapters.
+
+Support:
+
+- Timeline scrubbing.
+- Zooming.
+- Playhead movement.
+- Clip selection.
+- Clip reordering.
+- Clip trimming.
+- Clip splitting.
+- Clip duplication.
+- Clip deletion.
+- Undo.
+- Redo.
+
+Do not create a visual timeline without functional editing operations.
+
+---
+
+## SECTION 26: CORE VIDEO EDITING TOOLS
+
+Implement:
+
+- Trim.
+- Split.
+- Merge.
+- Crop.
+- Rotate.
+- Flip.
+- Resize.
+- Reframe.
+- Adjust aspect ratio.
+- Adjust playback speed.
+- Slow motion.
+- Fast motion.
+- Freeze frame where supported.
+- Reverse playback where feasible.
+- Basic transitions.
+- Fade in.
+- Fade out.
+- Video stabilization where supported.
+
+Clearly identify device-dependent operations.
+
+Ensure exported video matches the editing preview within supported rendering limitations.
+
+---
+
+## SECTION 27: VIDEO COLOR AND IMAGE ADJUSTMENTS
+
+Implement appropriate video adjustments:
+
+- Brightness.
+- Contrast.
+- Saturation.
+- Exposure.
+- Temperature.
+- Tint.
+- Highlights.
+- Shadows.
+- Sharpness where supported.
+- Basic filters.
+- Grayscale.
+- Vignette where appropriate.
+
+Support nondestructive adjustment settings.
+
+Avoid introducing excessive processing that makes the application unusable on ordinary Android devices.
+
+Do not claim professional color grading accuracy without appropriate validation.
+
+---
+
+## SECTION 28: AUDIO EDITING
+
+Support:
+
+- Original recording audio.
+- Voiceover recording.
+- Audio trimming.
+- Audio splitting.
+- Volume adjustment.
+- Mute.
+- Fade in.
+- Fade out.
+- Audio track synchronization.
+- Background music imported by the user.
+- Audio ducking where supported.
+- Noise reduction where supported.
+- Voice enhancement where supported.
+
+Allow users to retain or remove original workout audio.
+
+Do not provide copyrighted music without appropriate licensing.
+
+Document supported audio formats.
+
+---
+
+## SECTION 29: TEXT AND GRAPHICS EDITOR
+
+Allow users to add:
+
+- Titles.
+- Subtitles.
+- Exercise names.
+- Trainer names.
+- Workout names.
+- Session descriptions.
+- Custom text.
+- Logos.
+- Watermarks.
+- Images.
+- Graphic shapes.
+- Arrows.
+- Highlight circles.
+- Instructional labels.
+
+Support:
+
+- Font selection.
+- Font size.
+- Color.
+- Position.
+- Alignment.
+- Opacity.
+- Rotation.
+- Background.
+- Duration.
+- Basic animation.
+
+Allow users to position elements directly on the video canvas.
+
+Support reusable branding presets.
+
+---
+
+# PART H: FITNESS TELEMETRY OVERLAY ENGINE
+
+## SECTION 30: PROFESSIONAL FITNESS DATA OVERLAYS
+
+Develop a complete overlay engine.
+
+Support:
+
+- Distance.
+- Current pace.
+- Average pace.
+- Current speed.
+- Average speed.
+- Elapsed time.
+- Moving time.
+- Elevation.
+- Elevation gain.
+- Heart rate.
+- Heart-rate zone.
+- Cadence.
+- Power.
+- Steps.
+- Calories where available as estimates.
+- Exercise name.
+- Set number.
+- Repetition count.
+- Rest countdown.
+- Workout progress.
+- Lap number.
+- Interval number.
+- Personal records.
+
+Every dynamic overlay must retrieve genuine synchronized activity or workout data.
+
+Do not fabricate metrics for missing data.
+
+Allow users to select which statistics appear.
+
+---
+
+## SECTION 31: OVERLAY DESIGN LIBRARY
+
+Create a reusable overlay template system.
+
+Include styles such as:
+
+- Minimal fitness.
+- Professional sports broadcast.
+- Running performance.
+- Cycling performance.
+- Strength training.
+- Trainer education.
+- Social media fitness.
+- Cinematic sports.
+- Route-focused.
+- Heart-rate focused.
+- Race performance.
+- Personal record celebration.
+
+Support customizable:
+
+- Colors.
+- Typography.
+- Background opacity.
+- Position.
+- Scale.
+- Animation.
+- Metric formatting.
+- Units.
+- Branding.
+
+Target at least 20 genuinely distinct, functional overlay layouts.
+
+Do not create multiple identical layouts with different names.
+
+---
+
+## SECTION 32: ANIMATED PERFORMANCE GRAPHICS
+
+Support animated graphics including:
+
+- Speedometer.
+- Pace gauge.
+- Heart-rate gauge.
+- Distance counter.
+- Workout progress bar.
+- Elevation chart.
+- Heart-rate chart.
+- Cadence chart.
+- Power chart.
+- Repetition counter.
+- Interval countdown.
+- Lap indicator.
+- Personal record animation.
+
+Ensure graphics are synchronized with recorded timestamps.
+
+Support both live preview and exported video rendering where feasible.
+
+---
+
+## SECTION 33: ANIMATED GPS ROUTE OVERLAYS
+
+Allow users to add:
+
+- Miniature route map.
+- Animated route trace.
+- Start marker.
+- Finish marker.
+- Current route position.
+- Distance markers.
+- Elevation profile.
+- Route progress indicator.
+- Pace-colored route.
+- Speed-colored route.
+
+Use authorized map content.
+
+Do not assume Google Maps imagery can be embedded into exported videos without satisfying applicable licensing and attribution requirements.
+
+Where appropriate, generate original route graphics from the user's recorded coordinates without restricted basemap imagery.
+
+Apply location privacy controls before exporting routes.
+
+---
+
+## SECTION 34: TELEMETRY EDITING AND ALIGNMENT
+
+Allow users to:
+
+- Select an activity.
+- Select a video clip.
+- View the corresponding telemetry range.
+- Adjust synchronization offsets.
+- Review overlay alignment.
+- Correct supported timestamp mismatches.
+- Select metric smoothing preferences.
+- Choose measurement units.
+- Hide unavailable metrics.
+
+Preserve the authoritative activity record.
+
+Editing an overlay must not modify the original recorded distance, pace or sensor measurements.
+
+Clearly distinguish presentation adjustments from corrections to underlying activity data.
+
+---
+
+# PART I: AUTOMATED FITNESS VIDEO PRODUCTION
+
+## SECTION 35: AUTOMATIC ACTIVITY RECAPS
+
+After a completed activity, allow users to generate a video recap.
+
+Combine available:
+
+- Recorded video clips.
+- Photographs.
+- Route animation.
+- Activity statistics.
+- Personal records.
+- Elevation profile.
+- Activity title.
+- Date.
+- User-selected branding.
+- User-authorized audio.
+
+Support recap lengths such as:
+
+- 15 seconds.
+- 30 seconds.
+- 60 seconds.
+- 90 seconds.
+- Three minutes.
+- Custom duration.
+
+Allow users to edit the generated recap.
+
+Do not force automatic publishing.
+
+---
+
+## SECTION 36: INTELLIGENT WORKOUT HIGHLIGHTS
+
+Investigate suitable methods for identifying meaningful video segments.
+
+Potential highlights:
+
+- Exercise completion.
+- Set completion.
+- Personal record.
+- Final repetition.
+- Workout milestone.
+- Fastest valid interval.
+- Race finish.
+- Activity distance milestone.
+- User-marked moment.
+
+Use actual recorded events and available video timestamps.
+
+Allow manual highlight selection.
+
+Do not claim that an AI-generated highlight is objectively the most important moment.
+
+---
+
+## SECTION 37: AUTOMATIC FITNESS VIDEO CHAPTERS
+
+Generate editable chapters based on:
+
+- Workout start.
+- Warm-up.
+- Exercise transitions.
+- Set transitions.
+- Rest periods.
+- Interval transitions.
+- Cool-down.
+- Workout completion.
+
+For educational videos, allow trainers to define:
+
+- Introduction.
+- Exercise explanation.
+- Setup.
+- Demonstration.
+- Common mistakes.
+- Modifications.
+- Summary.
+
+Use the existing workout event infrastructure.
+
+---
+
+## SECTION 38: AUTOMATIC CAPTIONS AND TRANSCRIPTION
+
+Investigate suitable speech recognition technologies.
+
+Support:
+
+- Audio transcription.
+- Automatic subtitles.
+- Editable captions.
+- Caption timing.
+- Caption styling.
+- Supported multilingual transcription.
+- Caption export.
+- Subtitle file import.
+- Subtitle file export.
+
+Prefer on-device transcription where practical.
+
+If external transcription services are used, obtain appropriate user authorization and protect private recordings.
+
+Do not claim transcription is accurate without validation.
+
+Allow users to correct generated captions.
+
+---
+
+## SECTION 39: MULTILINGUAL FITNESS CONTENT
+
+Where supported, allow users to:
+
+- Translate instructional captions.
+- Generate translated transcripts.
+- Create alternative language subtitle tracks.
+- Generate authorized synthetic voice narration.
+- Select narration language.
+- Edit translated text.
+
+Do not clone another person's voice without appropriate authorization.
+
+Clearly identify synthetic narration where necessary.
+
+Preserve the original recording.
+
+---
+
+## SECTION 40: AI VIDEO ASSISTANT
+
+Create a controlled AI-assisted media workflow.
+
+Potential capabilities:
+
+- Suggest video titles.
+- Suggest exercise tutorial structure.
+- Suggest captions.
+- Suggest highlight clips.
+- Suggest overlay placement.
+- Suggest video chapters.
+- Generate narration from verified activity statistics.
+- Suggest social media descriptions.
+- Suggest thumbnail text.
+- Identify potential framing problems.
+
+The assistant must not invent workout statistics.
+
+It must not claim that a user completed exercises absent from the recorded data.
+
+Allow user review before applying suggested edits.
+
+Prepare integration with the specialized Media Agent in Prompt 05.
+
+---
+
+# PART J: FITNESS CONTENT CREATOR STUDIO
+
+## SECTION 41: PROFESSIONAL CREATOR WORKSPACE
+
+Create a dedicated fitness creator workspace.
+
+Include:
+
+- Record video.
+- Create tutorial.
+- Create workout demonstration.
+- Create running recap.
+- Create exercise analysis video.
+- Import media.
+- Open video editor.
+- Generate captions.
+- Create thumbnail.
+- Manage drafts.
+- Manage branding.
+- Export video.
+- Review content library.
+
+Integrate the workspace into the existing navigation.
+
+Do not create a separate incompatible media application.
+
+---
+
+## SECTION 42: TELEPROMPTER
+
+Implement a fitness content teleprompter.
+
+Support:
+
+- Script creation.
+- Script editing.
+- Script import.
+- Adjustable scrolling speed.
+- Adjustable font size.
+- Text alignment.
+- Countdown.
+- Pause.
+- Resume.
+- Manual scrolling.
+- Mirrored display where appropriate.
+
+Allow the teleprompter to appear over the camera preview without permanently appearing in recorded footage.
+
+Support future AI-assisted script creation.
+
+---
+
+## SECTION 43: TRAINER BRANDING SYSTEM
+
+Allow trainers and creators to configure:
+
+- Brand name.
+- Logo.
+- Brand colors.
+- Preferred typography.
+- Watermark.
+- Intro graphic.
+- Outro graphic.
+- Social media handles.
+- Website.
+- Professional contact information.
+
+Support reusable branding presets.
+
+Allow branding to be applied to:
+
+- Exercise demonstrations.
+- Workout videos.
+- Running recaps.
+- Educational videos.
+- Trainer feedback videos.
+- Progress reports.
+
+Do not automatically publish private contact information.
+
+---
+
+## SECTION 44: THUMBNAIL CREATOR
+
+Allow users to create thumbnails from:
+
+- Video frames.
+- Captured photographs.
+- Authorized imported images.
+- Original graphics.
+
+Support:
+
+- Cropping.
+- Text.
+- Logos.
+- Color adjustments.
+- Background styling.
+- Exercise labels.
+- Fitness statistics.
+- Template layouts.
+
+Support common thumbnail and social media dimensions.
+
+Do not claim that thumbnails guarantee increased engagement.
+
+---
+
+## SECTION 45: SOCIAL MEDIA EXPORT
+
+Support export presets for:
+
+- TikTok.
+- Instagram Reels.
+- Instagram Stories.
+- YouTube Shorts.
+- YouTube landscape videos.
+- Facebook.
+- WhatsApp.
+- Telegram.
+- General video sharing.
+
+Support common aspect ratios and resolutions.
+
+Use Android sharing mechanisms.
+
+Do not claim direct publishing unless the relevant platform provides authorized API access.
+
+Allow users to save exported videos locally.
+
+---
+
+# PART K: HUMAN POSE ESTIMATION INFRASTRUCTURE
+
+## SECTION 46: COMPUTER VISION ARCHITECTURE
+
+Create one reusable computer vision operating system.
+
+Investigate appropriate technologies:
+
+- MediaPipe Pose Landmarker.
+- ML Kit Pose Detection.
+- MoveNet.
+- LiteRT.
+- OpenCV.
+- Appropriate licensed machine learning models.
+
+Select technologies based on:
+
+- Accuracy.
+- Android compatibility.
+- Inference latency.
+- Battery consumption.
+- Memory usage.
+- Model size.
+- Offline capability.
+- Licensing.
+- Hardware acceleration.
+- Maintainability.
+
+Do not integrate multiple competing pose models without a justified purpose.
+
+Separate:
+
+- Frame acquisition.
+- Image preprocessing.
+- Model inference.
+- Landmark extraction.
+- Confidence evaluation.
+- Temporal smoothing.
+- Exercise recognition.
+- Repetition analysis.
+- Movement analysis.
+- Feedback generation.
+- Result persistence.
+
+---
+
+## SECTION 47: REAL-TIME AND POST-RECORDING ANALYSIS
+
+Support two primary analysis modes.
+
+### Real-time analysis
+
+Analyze supported camera frames while the user performs an exercise.
+
+Provide immediate feedback where confidence and latency permit.
+
+### Post-recording analysis
+
+Analyze previously recorded videos.
+
+Allow more detailed processing without requiring immediate results.
+
+Support:
+
+- Imported videos.
+- Recorded exercise videos.
+- Workout recordings.
+- Trainer demonstration recordings.
+- Multi-angle recordings.
+
+Do not claim that every advanced analysis can operate in real time.
+
+Use device capability detection.
+
+---
+
+## SECTION 48: BODY LANDMARK DETECTION
+
+Detect available body landmarks including:
+
+- Head.
+- Nose.
+- Shoulders.
+- Elbows.
+- Wrists.
+- Hands where supported.
+- Hips.
+- Knees.
+- Ankles.
+- Heels.
+- Feet.
+- Relevant torso landmarks.
+
+Preserve:
+
+- Landmark identifier.
+- Normalized coordinates.
+- Available depth estimate.
+- Visibility.
+- Detection confidence.
+- Frame timestamp.
+- Model version.
+
+Distinguish estimated model depth from calibrated real-world three-dimensional measurements.
+
+Do not represent ordinary monocular camera estimates as laboratory-grade motion capture.
+
+---
+
+## SECTION 49: SKELETON VISUALIZATION
+
+Create optional pose visualization overlays.
+
+Support:
+
+- Landmark points.
+- Skeleton connections.
+- Joint-angle indicators.
+- Movement paths.
+- Left-side highlighting.
+- Right-side highlighting.
+- Confidence indicators.
+- Relevant body-part highlighting.
+
+Allow users to:
+
+- Enable overlay.
+- Disable overlay.
+- Adjust opacity.
+- Select display style.
+- Review frame-by-frame results.
+- Export analysis overlays where authorized.
+
+Do not obscure the exercise recording unnecessarily.
+
+---
+
+## SECTION 50: POSE QUALITY VALIDATION
+
+Evaluate analysis quality.
+
+Consider:
+
+- Landmark confidence.
+- Landmark visibility.
+- Camera angle.
+- Lighting.
+- Motion blur.
+- Occlusion.
+- Clothing-related visibility limitations.
+- Frame rate.
+- Distance from camera.
+- Body position.
+- Exercise suitability.
+
+When confidence is insufficient:
+
+- Suspend unsupported analysis.
+- Display a clear limitation.
+- Request better positioning where appropriate.
+- Allow manual logging.
+- Preserve the original recording.
+
+Do not fabricate landmarks.
+
+Do not force feedback when the model cannot reliably evaluate the movement.
+
+---
+
+# PART L: AUTOMATIC EXERCISE RECOGNITION
+
+## SECTION 51: EXERCISE RECOGNITION ENGINE
+
+Develop an extensible exercise recognition infrastructure.
+
+Use appropriate combinations of:
+
+- Body landmarks.
+- Joint angles.
+- Movement sequences.
+- Temporal patterns.
+- Exercise-specific rules.
+- Machine learning classifiers.
+- Available smartphone sensors.
+- Available wearable data.
+
+Map recognized exercises to the existing exercise database.
+
+Support recognition confidence.
+
+Allow multiple candidate exercises when classification is uncertain.
+
+Do not automatically assign an exercise when confidence is insufficient.
+
+---
+
+## SECTION 52: INITIAL SUPPORTED EXERCISES
+
+Prioritize validated recognition and counting for exercises such as:
+
+- Bodyweight squats.
+- Goblet squats.
+- Push-ups.
+- Lunges.
+- Reverse lunges.
+- Jumping jacks.
+- Bicep curls.
+- Shoulder presses.
+- Lateral raises.
+- Front raises.
+- Tricep extensions.
+- Sit-ups.
+- Crunches.
+- Leg raises.
+- Glute bridges.
+- Mountain climbers.
+- Burpees.
+- Calf raises.
+- Step-ups.
+- Planks.
+- Side planks.
+- Bird dogs.
+- Dead bugs.
+- Selected rowing movements.
+- Selected deadlift variations where reliably supported.
+
+Target a useful initial set of supported movements.
+
+Do not claim that every exercise in the exercise database is automatically recognizable.
+
+Maintain a recognition compatibility registry.
+
+---
+
+## SECTION 53: EXERCISE RECOGNITION CONFIDENCE
+
+Every recognition result should contain:
+
+- Predicted exercise identifier.
+- Alternative candidates.
+- Confidence score.
+- Detection start timestamp.
+- Detection end timestamp.
+- Relevant model version.
+- Analysis method.
+- Supported camera angle.
+- Quality limitations.
+- User correction status.
+
+Allow users to:
+
+- Confirm recognized exercise.
+- Reject recognition.
+- Select correct exercise.
+- Mark exercise as unknown.
+- Disable automatic recognition.
+
+Use corrections to improve future behavior only under appropriate consent and data governance.
+
+---
+
+## SECTION 54: AUTOMATIC WORKOUT RECONSTRUCTION
+
+Allow the application to reconstruct supported workout sessions from recorded activity.
+
+Potential reconstruction:
+
+- Exercise performed.
+- Exercise start time.
+- Exercise end time.
+- Number of sets.
+- Repetition count.
+- Rest periods.
+- Exercise sequence.
+- Exercise duration.
+
+Present reconstructed workouts as editable proposals.
+
+Require user confirmation before saving uncertain automatically detected data.
+
+Do not infer lifted weight from video unless a supported, validated measurement or user confirmation exists.
+
+---
+
+# PART M: AUTOMATIC REPETITION AND SET COUNTING
+
+## SECTION 55: REPETITION COUNTING ENGINE
+
+Implement exercise-specific repetition counting.
+
+Use appropriate movement phase detection.
+
+Example squat phases:
+
+- Starting position.
+- Descending phase.
+- Bottom position.
+- Ascending phase.
+- Return to starting position.
+
+Example bicep curl phases:
+
+- Starting position.
+- Flexion.
+- Peak position.
+- Extension.
+- Return to starting position.
+
+Use:
+
+- Joint-angle thresholds.
+- Movement direction.
+- Temporal consistency.
+- Minimum movement duration.
+- Exercise-specific hysteresis.
+- Confidence thresholds.
+
+Prevent duplicate counting caused by landmark jitter.
+
+Do not count incomplete movements as complete repetitions without an appropriate exercise-specific rule.
+
+---
+
+## SECTION 56: AUTOMATIC SET DETECTION
+
+Investigate appropriate set detection methods.
+
+Consider:
+
+- Repetition sequences.
+- Rest periods.
+- Movement inactivity.
+- Exercise transitions.
+- User-defined set targets.
+- Wearable motion data where available.
+
+Support:
+
+- Automatic set start.
+- Automatic set completion.
+- Manual set start.
+- Manual set completion.
+- User correction.
+- Rest timer initiation.
+
+Do not automatically mark an entire planned workout complete based on uncertain detection.
+
+---
+
+## SECTION 57: REPETITION QUALITY AND CONSISTENCY
+
+Where validated, analyze:
+
+- Movement duration.
+- Repetition tempo.
+- Range-of-motion consistency.
+- Movement phase consistency.
+- Pauses.
+- Incomplete repetitions.
+- Left-right differences where observable.
+- Changes across repetitions.
+
+Provide understandable feedback.
+
+Do not classify repetitions as medically safe or unsafe solely from camera observations.
+
+Distinguish measurable movement differences from coaching interpretations.
+
+---
+
+## SECTION 58: REPETITION COUNT CORRECTION
+
+Allow users to:
+
+- Increase detected repetition count.
+- Decrease detected repetition count.
+- Mark false repetitions.
+- Mark missed repetitions.
+- Correct exercise classification.
+- Split incorrectly combined sets.
+- Merge incorrectly separated sets.
+
+Preserve:
+
+- Original detected result.
+- User-corrected result.
+- Correction timestamp.
+- Relevant confidence.
+- Analysis version.
+
+Use the corrected result in the workout history.
+
+Do not silently overwrite the original analysis record.
+
+---
+
+# PART N: ADVANCED BIOMECHANICS
+
+## SECTION 59: JOINT-ANGLE ANALYSIS
+
+Implement supported joint-angle estimation.
+
+Potential measurements:
+
+- Knee flexion.
+- Hip flexion.
+- Elbow flexion.
+- Shoulder flexion.
+- Shoulder abduction.
+- Ankle angle.
+- Torso inclination.
+- Relevant trunk orientation.
+
+Document:
+
+- Landmark definitions.
+- Calculation methods.
+- Coordinate systems.
+- Camera-angle requirements.
+- Measurement limitations.
+- Confidence thresholds.
+
+Distinguish two-dimensional projected angles from validated three-dimensional joint angles.
+
+Do not claim clinical measurement accuracy without appropriate validation.
+
+---
+
+## SECTION 60: RANGE-OF-MOTION ESTIMATION
+
+Analyze supported movement ranges.
+
+Support:
+
+- Minimum observed angle.
+- Maximum observed angle.
+- Estimated angular range.
+- Movement consistency.
+- Repetition comparison.
+- Historical comparison.
+
+Where appropriate, allow users to compare their own recordings over time.
+
+Do not use generalized range-of-motion thresholds to diagnose mobility disorders.
+
+---
+
+## SECTION 61: EXERCISE TEMPO ANALYSIS
+
+Analyze movement phases where reliable.
+
+Support:
+
+- Eccentric phase duration.
+- Concentric phase duration.
+- Isometric pause duration.
+- Total repetition duration.
+- Average repetition tempo.
+- Tempo consistency.
+- Changes across sets.
+
+Allow users and trainers to configure target tempo.
+
+Compare observed movement with the configured target.
+
+Report uncertainty when movement phases cannot be reliably distinguished.
+
+---
+
+## SECTION 62: MOVEMENT SYMMETRY
+
+Investigate supported left-right movement comparison.
+
+Potential observations:
+
+- Relative joint-angle differences.
+- Movement timing differences.
+- Visible range differences.
+- Repetition consistency.
+- Observable positioning differences.
+
+Do not diagnose muscular imbalance, injury or neurological conditions.
+
+Account for camera perspective.
+
+Only report comparisons when the recording provides suitable visibility.
+
+---
+
+## SECTION 63: MOVEMENT TRAJECTORY VISUALIZATION
+
+Allow users to visualize supported movement paths.
+
+Examples:
+
+- Wrist trajectory.
+- Knee trajectory.
+- Hip trajectory.
+- Shoulder trajectory.
+- Barbell trajectory.
+- Foot movement.
+
+Support:
+
+- Motion trails.
+- Path overlays.
+- Frame-by-frame playback.
+- Selected repetition visualization.
+- Comparison between repetitions.
+- Historical movement comparison.
+
+Do not claim physical displacement measurements without appropriate calibration.
+
+---
+
+## SECTION 64: BARBELL TRACKING
+
+Investigate object detection and tracking methods suitable for barbell exercises.
+
+Potential capabilities:
+
+- Detect supported barbell configurations.
+- Track visible barbell position.
+- Display movement trajectory.
+- Compare repetition paths.
+- Estimate vertical displacement with appropriate calibration.
+- Estimate movement velocity under validated conditions.
+
+Support selected exercises such as:
+
+- Bench press.
+- Squat.
+- Deadlift.
+- Overhead press.
+- Other supported barbell movements.
+
+Handle occlusion and camera perspective.
+
+Allow manual tracking correction.
+
+Do not automatically infer barbell weight from appearance.
+
+---
+
+## SECTION 65: VELOCITY-BASED TRAINING
+
+Investigate validated approaches for estimating lifting velocity.
+
+Where technically appropriate, support:
+
+- Mean movement velocity.
+- Peak movement velocity.
+- Concentric velocity.
+- Repetition velocity.
+- Velocity changes across sets.
+- Relative velocity loss.
+
+Require appropriate camera setup and calibration for real-world velocity measurements.
+
+Distinguish:
+
+- Pixel displacement.
+- Relative movement speed.
+- Calibrated physical velocity.
+- Measurements from compatible external devices.
+
+Do not present uncalibrated pixel movement as meters per second.
+
+Prepare integration with the sports science system in Prompt 05.
+
+---
+
+## SECTION 66: FATIGUE-RELATED MOVEMENT INDICATORS
+
+Investigate observable changes such as:
+
+- Reduced repetition speed.
+- Increased repetition duration.
+- Reduced movement consistency.
+- Changes in observed range of motion.
+- Longer pauses.
+- Increased movement variability.
+
+Present these as possible movement-related indicators.
+
+Do not claim the camera directly measures physiological fatigue.
+
+Do not diagnose overtraining or injury risk from these observations alone.
+
+Combine with appropriate user-reported information in future AI coaching systems.
+
+---
+
+# PART O: RUNNING GAIT AND SPORTS MOVEMENT ANALYSIS
+
+## SECTION 67: RUNNING GAIT ANALYSIS
+
+Develop supported video-based running analysis.
+
+Allow users to record:
+
+- Side-view running.
+- Front-view running.
+- Rear-view running.
+- Treadmill running.
+- Outdoor running from an appropriate fixed or supported camera position.
+
+Potential observable metrics:
+
+- Step timing.
+- Cadence estimates.
+- Relative stride characteristics.
+- Torso inclination.
+- Arm movement.
+- Knee movement.
+- Hip movement.
+- Foot positioning.
+- Left-right movement timing.
+
+Do not claim that handheld selfie footage provides reliable full-body gait analysis.
+
+Provide appropriate recording instructions.
+
+---
+
+## SECTION 68: RUNNING STRIDE ANALYSIS
+
+Where recording quality permits, investigate:
+
+- Step frequency.
+- Stride frequency.
+- Relative stride length.
+- Ground-contact timing estimates.
+- Flight timing estimates.
+- Foot movement trajectory.
+- Vertical movement estimates.
+
+Require suitable frame rates and calibration where necessary.
+
+Do not claim laboratory-grade ground-contact measurements from low-frame-rate video.
+
+Clearly label estimated metrics.
+
+---
+
+## SECTION 69: CYCLING MOVEMENT ANALYSIS
+
+Investigate supported stationary cycling analysis.
+
+Potential observations:
+
+- Pedaling movement.
+- Knee-angle estimates.
+- Hip-angle estimates.
+- Torso positioning.
+- Pedaling consistency.
+- Cadence estimates.
+
+Use compatible sensors where available.
+
+Do not claim that video analysis alone establishes a medically or mechanically correct bicycle fit.
+
+Do not encourage unsafe recording while cycling.
+
+---
+
+## SECTION 70: JUMP AND ATHLETIC MOVEMENT ANALYSIS
+
+Investigate supported analysis for:
+
+- Vertical jumps.
+- Broad jumps.
+- Jumping jacks.
+- Plyometric exercises.
+- Athletic movement drills.
+- Agility drills.
+
+Potential measurements:
+
+- Movement duration.
+- Flight time estimates.
+- Repetition count.
+- Landing movement observations.
+- Relative movement consistency.
+
+Physical distance and height measurements require appropriate calibration.
+
+Do not fabricate jump height from uncalibrated footage.
+
+---
+
+# PART P: AI EXERCISE FEEDBACK
+
+## SECTION 71: REAL-TIME COACHING FEEDBACK ENGINE
+
+Create a structured feedback engine.
+
+Potential feedback:
+
+- Move farther from the camera.
+- Improve lighting.
+- Ensure your feet are visible.
+- Slow down to match the selected tempo.
+- Complete the selected movement range.
+- Return to the starting position.
+- Repetition counted.
+- Set completed.
+- Rest period started.
+- Rest period completed.
+
+Use exercise-specific validated rules.
+
+Every feedback event should contain:
+
+- Feedback identifier.
+- Exercise identifier.
+- Timestamp.
+- Feedback category.
+- Confidence.
+- Supporting measurement.
+- Relevant threshold.
+- Model version.
+
+Do not generate arbitrary coaching feedback without supporting observations.
+
+---
+
+## SECTION 72: FEEDBACK DELIVERY MODES
+
+Support:
+
+- On-screen text.
+- Visual indicators.
+- Audio announcements.
+- Vibration.
+- Post-workout summary.
+- Video annotations.
+- Trainer review.
+
+Allow users to configure:
+
+- Feedback frequency.
+- Audio feedback.
+- Visual feedback.
+- Feedback sensitivity.
+- Coaching language.
+- Supported feedback categories.
+
+Avoid overwhelming users with continuous instructions.
+
+Prioritize useful and understandable feedback.
+
+---
+
+## SECTION 73: EXERCISE ANALYSIS REPORT
+
+After a supported exercise recording, generate a structured analysis report.
+
+Include applicable:
+
+- Exercise name.
+- Recording duration.
+- Recognized exercise.
+- Repetition count.
+- Set count.
+- Average repetition duration.
+- Tempo analysis.
+- Observed joint-angle range.
+- Movement consistency.
+- Analysis confidence.
+- Identified recording limitations.
+- Relevant video timestamps.
+- User corrections.
+- Suggested review points.
+
+Do not generate a universal exercise form score unless its calculation and validation are documented.
+
+Do not claim that a high score guarantees correct technique or prevents injury.
+
+---
+
+## SECTION 74: AI COACHING SAFETY BOUNDARIES
+
+The system must not:
+
+- Diagnose injuries.
+- Diagnose medical conditions.
+- Guarantee injury prevention.
+- Claim to replace a qualified healthcare professional.
+- Recommend dangerous intensity increases based on uncertain observations.
+- Present uncertain pose estimates as verified clinical measurements.
+- Infer pain from facial expressions as a medical fact.
+- Automatically classify disability or health conditions from video.
+
+If the user reports pain or concerning symptoms, provide appropriate conservative guidance and recommend qualified professional evaluation where warranted.
+
+---
+
+# PART Q: AI GYM AND EQUIPMENT SCANNER
+
+## SECTION 75: EQUIPMENT RECOGNITION ENGINE
+
+Develop an object recognition system for supported fitness equipment.
+
+Investigate appropriate on-device object detection technologies.
+
+Potential equipment categories:
+
+- Dumbbells.
+- Barbells.
+- Weight plates.
+- Kettlebells.
+- Exercise benches.
+- Resistance bands.
+- Squat racks.
+- Cable machines.
+- Treadmills.
+- Exercise bikes.
+- Rowing machines.
+- Elliptical machines.
+- Pull-up bars.
+- Medicine balls.
+- Stability balls.
+- Foam rollers.
+- Jump ropes.
+- Exercise mats.
+- Selected strength machines.
+
+Maintain an equipment recognition compatibility registry.
+
+Do not claim support for equipment that has not been validated.
+
+---
+
+## SECTION 76: GYM SCANNING WORKFLOW
+
+Allow users to:
+
+1. Open equipment scanner.
+2. Scan selected gym or home workout equipment.
+3. Review detected equipment.
+4. Confirm detected items.
+5. Remove incorrect items.
+6. Add missing items manually.
+7. Save equipment profile.
+8. Generate or select compatible workouts.
+
+Integrate with equipment profiles established during Prompt 01.
+
+Do not create a separate incompatible equipment database.
+
+---
+
+## SECTION 77: EQUIPMENT-AWARE WORKOUT RECOMMENDATIONS
+
+Use confirmed equipment profiles to identify:
+
+- Compatible exercises.
+- Compatible workout templates.
+- Equipment substitutions.
+- Equipment-free alternatives.
+- Relevant training programs.
+
+Prepare future AI-generated workout recommendations for Prompt 05.
+
+Do not generate workouts using equipment that has not been confirmed as available.
+
+---
+
+## SECTION 78: QR AND NFC EQUIPMENT IDENTIFICATION
+
+Investigate optional:
+
+- QR-code scanning.
+- NFC tag reading.
+- Equipment identifier recognition.
+- Gym equipment registration.
+- Exercise instruction retrieval.
+
+Where participating gyms provide appropriate equipment identifiers, allow users to:
+
+- Scan equipment.
+- View instructions.
+- View compatible exercises.
+- View previous personal usage.
+- Add exercise to workout.
+
+Do not claim universal compatibility with gym equipment identifiers.
+
+Prepare integration with the smart gym system in Prompt 07.
+
+---
+
+# PART R: MULTI-CAMERA AND ADVANCED RECORDING
+
+## SECTION 79: SIMULTANEOUS FRONT AND REAR CAMERA
+
+Investigate Android concurrent camera capabilities.
+
+Where supported, allow:
+
+- Front and rear camera preview.
+- Front and rear camera recording.
+- Picture-in-picture recording.
+- Split-screen recording.
+- Independent camera layouts.
+
+Do not assume every Android device supports simultaneous cameras.
+
+Where unsupported, provide:
+
+- Sequential recording.
+- Camera switching between clips.
+- Imported second-angle footage.
+
+Preserve accurate recording status.
+
+---
+
+## SECTION 80: MULTIPLE ANDROID DEVICE RECORDING
+
+Investigate a coordinated recording system using multiple authorized Android devices.
+
+Example:
+
+- Primary phone records front view.
+- Secondary phone records side view.
+- Both recordings reference one exercise session.
+- Recordings are synchronized for later analysis.
+
+Support appropriate:
+
+- Session pairing.
+- Device authorization.
+- Shared recording identifiers.
+- Recording countdown.
+- Timestamp synchronization.
+- Media transfer.
+- Connection status.
+- Recording recovery.
+
+Measure synchronization accuracy.
+
+Do not claim frame-perfect synchronization without verification.
+
+---
+
+## SECTION 81: EXTERNAL CAMERA INTEGRATION
+
+Investigate authorized integration opportunities for:
+
+- Action cameras.
+- Compatible USB cameras.
+- Supported network cameras.
+- Compatible Bluetooth camera controls.
+- Supported wearable camera devices.
+
+Determine actual:
+
+- API availability.
+- SDK availability.
+- Device compatibility.
+- Recording control capabilities.
+- Media transfer capabilities.
+- Licensing restrictions.
+
+Implement only supported integrations.
+
+Do not claim universal GoPro, DJI or Insta360 control without verified support.
+
+---
+
+## SECTION 82: MULTI-ANGLE MOVEMENT ANALYSIS
+
+Allow users to review multiple recordings of the same exercise.
+
+Support:
+
+- Front view.
+- Side view.
+- Rear view.
+- Selected additional angles.
+- Synchronized playback.
+- Independent playback.
+- Frame alignment.
+- Angle-specific measurements.
+- Combined review reports.
+
+Do not claim true three-dimensional reconstruction from multiple uncalibrated videos.
+
+Advanced 3D reconstruction requires appropriate camera calibration, synchronization and validated methods.
+
+---
+
+# PART S: PROFESSIONAL SPORTS VIDEO ANALYSIS TOOLS
+
+## SECTION 83: FRAME-BY-FRAME ANALYSIS
+
+Implement:
+
+- Frame stepping.
+- Slow-motion playback.
+- Variable playback speed.
+- Precise timeline navigation.
+- Frame selection.
+- Frame capture.
+- Repetition navigation.
+- Exercise chapter navigation.
+
+Allow trainers to inspect specific movement phases.
+
+Use actual video timestamps.
+
+---
+
+## SECTION 84: VIDEO ANNOTATION TOOLS
+
+Allow users and trainers to add:
+
+- Lines.
+- Arrows.
+- Circles.
+- Rectangles.
+- Angle indicators.
+- Freehand drawings.
+- Text notes.
+- Highlight regions.
+- Movement paths.
+- Reference points.
+
+Support:
+
+- Frame-specific annotations.
+- Time-range annotations.
+- Persistent annotations.
+- Annotation editing.
+- Annotation deletion.
+- Annotation visibility controls.
+
+Preserve original video.
+
+Store annotations separately unless explicitly rendered into an export.
+
+---
+
+## SECTION 85: SIDE-BY-SIDE VIDEO COMPARISON
+
+Allow comparison between:
+
+- Current exercise and previous exercise.
+- First repetition and final repetition.
+- Current set and previous set.
+- User recording and authorized demonstration.
+- Different recording angles.
+- Trainer demonstration and client recording.
+
+Support:
+
+- Synchronized playback.
+- Independent playback.
+- Adjustable alignment.
+- Slow motion.
+- Frame stepping.
+- Split-screen layouts.
+- Overlay comparison where appropriate.
+
+Do not imply that every user's movement must exactly match one reference demonstration.
+
+---
+
+## SECTION 86: HISTORICAL MOVEMENT PROGRESSION
+
+Allow users to compare exercise recordings across time.
+
+Support:
+
+- Recording date.
+- Exercise type.
+- Repetition count.
+- Recorded weight where available.
+- Observed tempo.
+- Observed range of motion.
+- Relevant joint-angle estimates.
+- Movement consistency.
+- Trainer feedback.
+- User notes.
+
+Only compare compatible recordings.
+
+Identify differences in:
+
+- Camera angle.
+- Recording distance.
+- Frame rate.
+- Analysis model version.
+- Calibration.
+- Exercise variation.
+
+Do not present incomparable measurements as verified improvement.
+
+---
+
+# PART T: PROFESSIONAL TRAINER VIDEO INFRASTRUCTURE
+
+## SECTION 87: TRAINER DEMONSTRATION RECORDING
+
+Allow trainers to create original exercise demonstrations.
+
+Support:
+
+- Exercise selection.
+- Recording angle.
+- Instructional audio.
+- Multiple recording attempts.
+- Front-view demonstration.
+- Side-view demonstration.
+- Slow-motion demonstration.
+- Exercise instructions.
+- Common mistake demonstrations.
+- Exercise modifications.
+- Captions.
+- Branding.
+
+Associate demonstrations with existing exercise records.
+
+Allow trainers to retain private demonstrations or submit authorized content for publication.
+
+Do not automatically publish all trainer recordings.
+
+---
+
+## SECTION 88: CLIENT VIDEO SUBMISSIONS
+
+Prepare a secure client video submission system.
+
+Allow users to:
+
+- Select exercise.
+- Record exercise.
+- Attach recording to assigned workout.
+- Add notes.
+- Select authorized trainer.
+- Submit recording.
+- Review submission status.
+- Receive feedback.
+- Review historical submissions.
+
+Require appropriate trainer-client authorization.
+
+Do not grant unrestricted access to the client's media library.
+
+Complete trainer relationship management will be expanded during Prompt 06.
+
+---
+
+## SECTION 89: TRAINER VIDEO FEEDBACK
+
+Allow authorized trainers to provide:
+
+- Written feedback.
+- Timestamped feedback.
+- Video annotations.
+- Voice feedback.
+- Recorded response video.
+- Exercise correction demonstration.
+- Suggested review points.
+- Appropriate exercise substitutions.
+
+Store feedback separately from the original recording.
+
+Allow clients to review feedback at relevant timestamps.
+
+Preserve trainer identity and feedback date.
+
+---
+
+## SECTION 90: PRACTICAL TRAINER ASSESSMENT CONTRACTS
+
+Prepare infrastructure for future trainer academy assessments.
+
+Support references for:
+
+- Assessment identifier.
+- Student identifier.
+- Exercise identifier.
+- Recording submission.
+- Demonstration requirements.
+- Required camera angle.
+- Evaluation criteria.
+- Analysis results.
+- Instructor feedback.
+- Submission status.
+- Assessment version.
+
+Prompt 06 will implement the full educational assessment engine.
+
+Do not claim that completing a video recording constitutes accredited trainer certification.
+
+---
+
+# PART U: FITNESS PROGRESS MEDIA
+
+## SECTION 91: PRIVATE PROGRESS PHOTOGRAPHY
+
+Allow users to capture optional progress photographs.
+
+Support:
+
+- Front view.
+- Side view.
+- Rear view.
+- Custom view.
+- Date.
+- Private notes.
+- Optional associated measurements.
+- Consistent framing assistance.
+- Historical comparison.
+
+Keep progress media private by default.
+
+Do not automatically upload or publish sensitive photographs.
+
+Avoid appearance-based scoring and unrealistic body standards.
+
+---
+
+## SECTION 92: PROGRESS VIDEO JOURNAL
+
+Allow users to maintain a private video journal.
+
+Support:
+
+- Workout reflections.
+- Training milestones.
+- Exercise progress.
+- Personal fitness notes.
+- Trainer education progress.
+- Fitness goals.
+- User-selected achievements.
+
+Allow date-based organization and search.
+
+Prepare future AI-assisted summaries using authorized content.
+
+---
+
+## SECTION 93: BEFORE-AND-AFTER COMPARISON
+
+Support optional:
+
+- Side-by-side photographs.
+- Side-by-side videos.
+- Date comparison.
+- Exercise performance comparison.
+- Progress timeline.
+
+Allow users to control visibility and sharing.
+
+Do not generate misleading body transformations.
+
+Do not present lighting, camera-angle or clothing differences as verified physical changes.
+
+---
+
+# PART V: MEDIA STORAGE AND SYNCHRONIZATION
+
+## SECTION 94: LOCAL MEDIA STORAGE
+
+Implement appropriate Android media storage.
+
+Support:
+
+- Private application storage.
+- MediaStore where appropriate.
+- Storage Access Framework.
+- Android Photo Picker.
+- User-authorized media import.
+- User-authorized media export.
+
+Manage:
+
+- Original recordings.
+- Temporary recording files.
+- Editing projects.
+- Exported videos.
+- Thumbnails.
+- Analysis results.
+- Downloaded demonstrations.
+- Cached media.
+
+Do not request broad device storage access unnecessarily.
+
+---
+
+## SECTION 95: MEDIA LIBRARY
+
+Create a unified media library.
+
+Support categories:
+
+- Activity recordings.
+- Exercise recordings.
+- Workout recordings.
+- Trainer demonstrations.
+- Progress photographs.
+- Progress videos.
+- Video projects.
+- Exported videos.
+- Analysis recordings.
+- Client submissions.
+- Trainer feedback.
+
+Support:
+
+- Search.
+- Date filtering.
+- Exercise filtering.
+- Activity filtering.
+- Media type filtering.
+- Favorites.
+- Collections.
+- Sorting.
+- Rename.
+- Archive.
+- Delete.
+
+Maintain references to associated fitness activities and workouts.
+
+---
+
+## SECTION 96: MEDIA METADATA
+
+Every media record should contain applicable:
+
+- Media identifier.
+- Owner identifier.
+- Media type.
+- File reference.
+- MIME type.
+- File size.
+- Duration.
+- Resolution.
+- Frame rate.
+- Codec.
+- Audio availability.
+- Orientation.
+- Creation timestamp.
+- Associated exercise.
+- Associated workout.
+- Associated activity.
+- Privacy status.
+- Upload status.
+- Processing status.
+- License information.
+- Original source.
+- Content hash where appropriate.
+
+Do not expose unnecessary sensitive metadata through public media links.
+
+---
+
+## SECTION 97: SECURE CLOUD MEDIA STORAGE
+
+Integrate with existing backend storage where available.
+
+Support:
+
+- Private media buckets or equivalent access controls.
+- Authorized uploads.
+- Resumable uploads.
+- Upload progress.
+- Retry.
+- Download authorization.
+- Expiring signed access where appropriate.
+- Media ownership.
+- Storage quotas.
+- Media deletion.
+- Thumbnail generation.
+- Processing status.
+
+Do not make all uploaded fitness videos publicly accessible.
+
+Do not embed unrestricted cloud storage credentials in the Android application.
+
+---
+
+## SECTION 98: MEDIA SYNCHRONIZATION
+
+Integrate with the existing synchronization infrastructure.
+
+Support:
+
+- Pending uploads.
+- Deferred uploads.
+- Wi-Fi-only uploads.
+- Upload retry.
+- Interrupted upload recovery.
+- Duplicate prevention.
+- Media metadata synchronization.
+- Editing project synchronization where appropriate.
+- Analysis result synchronization.
+
+Large video uploads must not block ordinary workout or activity synchronization.
+
+Allow users to disable automatic media uploads.
+
+---
+
+## SECTION 99: STORAGE MANAGEMENT
+
+Implement:
+
+- Storage usage dashboard.
+- Original recording size.
+- Exported video size.
+- Downloaded content size.
+- Cached media size.
+- Temporary file size.
+- Available device storage.
+- Storage warnings.
+- Cache cleanup.
+- Temporary file cleanup.
+- User-controlled media deletion.
+
+Do not delete original recordings automatically without appropriate authorization.
+
+Prevent orphaned files where practical.
+
+---
+
+# PART W: VIDEO EXPORT ENGINE
+
+## SECTION 100: EXPORT CONFIGURATION
+
+Support appropriate export options:
+
+- Resolution.
+- Frame rate.
+- Aspect ratio.
+- Video bitrate.
+- Audio bitrate.
+- Video codec.
+- Audio codec.
+- Quality preset.
+- File name.
+- Storage destination.
+
+Potential codecs:
+
+- H.264.
+- H.265 where supported.
+- Other appropriate codecs supported by the selected Android implementation.
+
+Prioritize broadly compatible export formats.
+
+Do not expose unsupported encoder configurations.
+
+---
+
+## SECTION 101: EXPORT PROCESSING
+
+Implement:
+
+- Export preparation.
+- Timeline validation.
+- Media availability verification.
+- Rendering.
+- Encoding.
+- Audio processing.
+- Overlay rendering.
+- Progress reporting.
+- Export cancellation.
+- Export completion.
+- Error recovery.
+
+Where appropriate, support background export under permitted Android conditions.
+
+Preserve editing projects after export failure.
+
+Do not report a successful export before verifying the output file.
+
+---
+
+## SECTION 102: EXPORT QUALITY VERIFICATION
+
+Verify:
+
+- Output file exists.
+- Output file can be opened.
+- Video duration is correct within tested tolerance.
+- Audio is synchronized.
+- Video orientation is correct.
+- Selected overlays appear.
+- Overlay timestamps align with activity data.
+- Captions appear correctly.
+- Privacy-protected route information is respected.
+- Output resolution matches configuration where supported.
+
+Test exported videos using representative Android media players.
+
+---
+
+# PART X: OFFLINE AND ON-DEVICE INTELLIGENCE
+
+## SECTION 103: OFFLINE CAMERA REQUIREMENTS
+
+Support offline:
+
+- Camera preview.
+- Video recording.
+- Photography.
+- Exercise recording.
+- GPS-associated recording.
+- Local media storage.
+- Local video playback.
+- Supported video editing.
+- Supported video export.
+- Supported on-device pose estimation.
+- Supported repetition counting.
+- Local exercise analysis.
+
+Do not require internet access for basic camera recording.
+
+Clearly identify cloud-dependent features.
+
+---
+
+## SECTION 104: ON-DEVICE MACHINE LEARNING
+
+Prioritize on-device inference where practical.
+
+Investigate:
+
+- CPU inference.
+- GPU acceleration.
+- Neural processing hardware where supported.
+- Quantized models.
+- Model optimization.
+- Frame sampling.
+- Model warm-up.
+- Adaptive inference frequency.
+
+Measure:
+
+- Inference latency.
+- Memory usage.
+- Battery usage.
+- Thermal behavior.
+- Detection quality.
+
+Do not claim all devices can run advanced computer vision at full camera frame rate.
+
+---
+
+## SECTION 105: MACHINE LEARNING MODEL MANAGEMENT
+
+Maintain a model registry.
+
+Every model should include:
+
+- Model identifier.
+- Model name.
+- Model version.
+- Source.
+- License.
+- Supported tasks.
+- Supported devices.
+- Model size.
+- Input requirements.
+- Output definitions.
+- Validation status.
+- Known limitations.
+- Release date.
+
+Support appropriate model updates.
+
+Verify downloaded model integrity.
+
+Do not execute untrusted model files without appropriate validation.
+
+Preserve analysis provenance when models are updated.
+
+---
+
+## SECTION 106: DATASET AND MODEL VALIDATION
+
+Use appropriately licensed or consented datasets.
+
+Investigate representative variation in:
+
+- Body types.
+- Clothing.
+- Lighting.
+- Camera angles.
+- Backgrounds.
+- Exercise speeds.
+- Fitness experience.
+- Movement variations.
+- Device cameras.
+
+Measure performance across relevant test groups where data permits.
+
+Do not claim universal accuracy from a narrow demonstration dataset.
+
+Do not collect private user recordings for model training without explicit appropriate authorization.
+
+---
+
+# PART Y: FUTURE AVATAR AND IMMERSIVE FITNESS INTEGRATION
+
+## SECTION 107: CAMERA AND AVATAR SHARED WORKOUT EXPERIENCE
+
+Prepare interfaces for Prompt 04.
+
+The future application must support:
+
+- User camera preview.
+- Animated virtual trainer.
+- Animated workout partner.
+- Exercise demonstration.
+- Repetition counter.
+- Rest timer.
+- Pose visualization.
+- Workout progress.
+
+Potential layouts:
+
+- User camera beside avatar.
+- Avatar beside exercise demonstration.
+- Picture-in-picture avatar.
+- Picture-in-picture user camera.
+- Full-screen avatar.
+- Full-screen camera.
+- Virtual group workout with camera analysis.
+
+The camera engine must remain independent of the avatar rendering engine.
+
+---
+
+## SECTION 108: HUMAN MOVEMENT TO AVATAR CONTRACTS
+
+Prepare interfaces allowing future avatar systems to consume supported:
+
+- Body landmarks.
+- Joint-angle estimates.
+- Movement phases.
+- Repetition events.
+- Exercise identifiers.
+- Exercise tempo.
+- Workout timeline.
+- Pose confidence.
+
+Investigate future movement retargeting.
+
+Do not claim accurate full-body avatar motion capture from incomplete landmarks.
+
+Prompt 04 will implement avatar animation and virtual fitness environments.
+
+---
+
+## SECTION 109: AVATAR EXERCISE COMPARISON
+
+Prepare future functionality allowing users to compare their movement with an animated exercise demonstration.
+
+Support contracts for:
+
+- Reference animation identifier.
+- Exercise identifier.
+- Reference movement phase.
+- User movement phase.
+- Comparison timestamp.
+- Relevant joint-angle estimates.
+- Confidence.
+- Comparison limitations.
+
+Do not require the user's body proportions or movement pattern to exactly match a generic avatar.
+
+---
+
+## SECTION 110: AUGMENTED REALITY CAMERA CONTRACTS
+
+Investigate future ARCore integration requirements.
+
+Prepare:
+
+- Camera session coordination.
+- Device capability detection.
+- Spatial tracking contracts.
+- World anchor references.
+- Virtual object references.
+- Camera permission coordination.
+- Resource management.
+
+Do not implement competing camera sessions that cannot coexist.
+
+Full augmented reality functionality belongs to Prompt 04.
+
+---
+
+# PART Z: FUTURE AI COACHING INTEGRATION
+
+## SECTION 111: COMPUTER VISION AGENT CONTRACT
+
+Prepare the specialized Vision Agent for Prompt 05.
+
+The future agent should receive authorized structured information including:
+
+- Exercise identifier.
+- Workout session.
+- Recording reference.
+- Recognized exercise.
+- Repetition count.
+- Set count.
+- Joint-angle estimates.
+- Movement phase information.
+- Tempo.
+- Analysis confidence.
+- Recording quality.
+- User corrections.
+- Relevant limitations.
+
+The agent must not override authoritative recorded data without validation.
+
+Do not require raw video transmission when structured local analysis is sufficient.
+
+---
+
+## SECTION 112: MEDIA AGENT CONTRACT
+
+Prepare the specialized Media Agent.
+
+Potential future responsibilities:
+
+- Fitness video project creation.
+- Highlight suggestions.
+- Caption generation.
+- Video chapter generation.
+- Overlay selection.
+- Recap creation.
+- Trainer content assistance.
+- Media organization.
+- Export preparation.
+
+Expose controlled tools.
+
+Require user approval for external sharing, publishing or sensitive media access.
+
+---
+
+## SECTION 113: SPORTS SCIENCE INTEGRATION
+
+Prepare data contracts for:
+
+- Repetition velocity.
+- Movement duration.
+- Exercise tempo.
+- Movement consistency.
+- Range-of-motion estimates.
+- Gait observations.
+- Barbell trajectory.
+- Fatigue-related movement indicators.
+- Sensor measurements.
+- Historical comparisons.
+
+Every measurement must include provenance and limitations.
+
+Prompt 05 must distinguish camera estimates from directly measured sensor data.
+
+---
+
+# PART AA: DATABASE AND APPLICATION EVENTS
+
+## SECTION 114: REQUIRED DATA ENTITIES
+
+Inspect existing schemas.
+
+Where missing, establish appropriate entities for:
+
+- CameraCapability.
+- CameraConfiguration.
+- RecordingSession.
+- RecordingStateTransition.
+- MediaAsset.
+- VideoClip.
+- AudioClip.
+- Photograph.
+- MediaAttachment.
+- ActivityMediaReference.
+- ExerciseMediaReference.
+- WorkoutMediaReference.
+- VideoProject.
+- VideoTimeline.
+- VideoTrack.
+- AudioTrack.
+- OverlayTrack.
+- CaptionTrack.
+- TimelineClip.
+- VideoEffect.
+- OverlayTemplate.
+- OverlayConfiguration.
+- ExportConfiguration.
+- ExportJob.
+- MediaUpload.
+- MediaSynchronizationRecord.
+- PoseAnalysisSession.
+- PoseFrame.
+- PoseLandmark.
+- ExerciseRecognitionResult.
+- RepetitionDetection.
+- SetDetection.
+- MovementPhase.
+- JointAngleMeasurement.
+- RangeOfMotionMeasurement.
+- TempoMeasurement.
+- MovementTrajectory.
+- VelocityEstimate.
+- GaitAnalysisResult.
+- EquipmentDetection.
+- EquipmentScanSession.
+- VideoAnnotation.
+- VideoComparison.
+- TrainerVideoSubmission.
+- TrainerVideoFeedback.
+- AssessmentMediaReference.
+- ProgressMedia.
+- MachineLearningModel.
+- ModelValidationRecord.
+- MediaConsent.
+- MediaAccessGrant.
+
+Reuse existing equivalent entities.
+
+Do not create duplicate user, exercise, activity or workout tables.
+
+---
+
+## SECTION 115: MEDIA AND ANALYSIS STORAGE OPTIMIZATION
+
+Video and computer vision data may be large.
+
+Implement appropriate:
+
+- Chunked storage.
+- Compressed analysis records.
+- Efficient timestamp indexing.
+- Thumbnail caching.
+- Media metadata indexing.
+- Analysis result summaries.
+- Lazy loading.
+- Retention controls.
+
+Do not load entire high-resolution videos into memory.
+
+Do not persist every camera frame unnecessarily.
+
+Retain detailed pose data only when justified by the analysis feature and user preferences.
+
+---
+
+## SECTION 116: APPLICATION EVENTS
+
+Extend the typed event infrastructure.
+
+Support:
+
+- CameraInitialized.
+- CameraPermissionDenied.
+- RecordingStarted.
+- RecordingPaused.
+- RecordingResumed.
+- RecordingStopped.
+- RecordingInterrupted.
+- RecordingFailed.
+- MediaSaved.
+- MediaAttachedToActivity.
+- MediaAttachedToWorkout.
+- MediaAttachedToExercise.
+- PoseAnalysisStarted.
+- PoseAnalysisCompleted.
+- PoseAnalysisFailed.
+- ExerciseRecognized.
+- RepetitionDetected.
+- RepetitionCorrected.
+- SetDetected.
+- MovementFeedbackGenerated.
+- EquipmentDetected.
+- EquipmentScanCompleted.
+- VideoProjectCreated.
+- VideoProjectUpdated.
+- VideoExportStarted.
+- VideoExportCompleted.
+- VideoExportFailed.
+- MediaUploadCompleted.
+- TrainerVideoSubmitted.
+- TrainerFeedbackReceived.
+
+Avoid unnecessary sensitive data in event payloads.
+
+---
+
+# PART AB: SECURITY, PRIVACY AND CONSENT
+
+## SECTION 117: CAMERA PRIVACY
+
+Implement:
+
+- Clear camera recording indicators.
+- Clear microphone recording indicators.
+- Explicit recording activation.
+- Appropriate permission requests.
+- Recording status visibility.
+- User-controlled recording termination.
+- Private media defaults.
+
+Do not secretly activate the camera.
+
+Do not secretly activate the microphone.
+
+Do not bypass operating-system privacy controls.
+
+---
+
+## SECTION 118: MEDIA ACCESS AUTHORIZATION
+
+Protect:
+
+- Exercise recordings.
+- Workout recordings.
+- Progress photographs.
+- Progress videos.
+- Trainer submissions.
+- Private video projects.
+- AI analysis results.
+- Associated activity locations.
+- Recorded audio.
+
+Implement appropriate:
+
+- User ownership.
+- Role-based access.
+- Media-specific permissions.
+- Expiring access.
+- Revocation.
+- Backend authorization.
+- Access logging where justified.
+
+Do not rely solely on obscure file URLs for privacy.
+
+---
+
+## SECTION 119: TRAINER AND CLIENT CONSENT
+
+Require appropriate consent before:
+
+- Sharing exercise recordings.
+- Sharing progress photographs.
+- Sharing workout videos.
+- Sharing movement analysis.
+- Sharing activity telemetry.
+- Sharing location information.
+- Allowing trainer access.
+
+Allow users to revoke future access.
+
+Clearly explain that previously downloaded copies may not be technically recoverable.
+
+---
+
+## SECTION 120: BYSTANDER PRIVACY
+
+Investigate optional privacy tools including:
+
+- Face blurring.
+- Background blurring.
+- Manual masking.
+- Selected region blurring.
+- Audio muting.
+- Location metadata removal.
+
+Allow users to review privacy processing before export.
+
+Do not claim automatic face detection identifies every person in a recording.
+
+Do not implement facial identification or biometric identity recognition without a separately authorized and justified requirement.
+
+---
+
+## SECTION 121: LOCATION PRIVACY IN FITNESS VIDEOS
+
+Integrate with privacy zones from Prompt 02.
+
+Before sharing videos containing route overlays:
+
+- Apply selected privacy zones.
+- Remove protected coordinates from exported data.
+- Remove unnecessary location metadata.
+- Review map overlays.
+- Review visible start and finish locations.
+- Warn users that actual footage may reveal private locations.
+
+Do not claim route masking removes identifiable locations visible in recorded video.
+
+---
+
+## SECTION 122: AI DATA GOVERNANCE
+
+Document:
+
+- Which data is processed locally.
+- Which data is transmitted externally.
+- Which services receive media.
+- Which services receive structured analysis.
+- Retention policies.
+- User consent.
+- Data deletion.
+- Model training restrictions.
+
+Do not use private fitness recordings for unrelated AI training without explicit appropriate authorization.
+
+Do not expose sensitive media to third-party services unnecessarily.
+
+---
+
+# PART AC: PREMIUM ANDROID USER EXPERIENCE
+
+## SECTION 123: CAMERA WORKSPACE DESIGN
+
+Create a premium camera interface.
+
+Prioritize:
+
+- Large recording controls.
+- Clear recording status.
+- Easy camera mode selection.
+- Minimal distractions.
+- Outdoor readability.
+- Accessible controls.
+- Fast camera startup.
+- Clear storage warnings.
+- Clear battery warnings.
+- Responsive preview.
+
+Follow the existing application design system.
+
+Avoid excessive decorative effects during recording.
+
+---
+
+## SECTION 124: VIDEO EDITOR DESIGN
+
+Create a professional mobile editing interface.
+
+Include:
+
+- Video preview.
+- Editing timeline.
+- Playback controls.
+- Editing toolbar.
+- Overlay controls.
+- Audio controls.
+- Caption controls.
+- Export controls.
+- Undo.
+- Redo.
+- Project status.
+
+Support touch-based editing.
+
+Support tablets and landscape layouts where practical.
+
+Do not make ordinary editing operations unnecessarily complicated.
+
+---
+
+## SECTION 125: MOVEMENT ANALYSIS DASHBOARD
+
+Create a dedicated analysis interface.
+
+Display:
+
+- Exercise recording.
+- Optional skeleton overlay.
+- Recognized exercise.
+- Repetition count.
+- Set count.
+- Analysis confidence.
+- Movement timeline.
+- Relevant joint-angle information.
+- Tempo.
+- Movement observations.
+- Video annotations.
+- Trainer feedback where authorized.
+
+Allow users to switch between:
+
+- Original video.
+- Pose analysis.
+- Movement trajectory.
+- Repetition breakdown.
+- Comparison mode.
+
+Do not overwhelm users with technical metrics they cannot interpret.
+
+---
+
+## SECTION 126: ACCESSIBILITY
+
+Implement appropriate:
+
+- TalkBack support.
+- Accessible camera controls.
+- Accessible editing controls.
+- Dynamic text scaling.
+- High-contrast recording indicators.
+- Captions.
+- Audio cues.
+- Vibration cues.
+- Reduced motion settings.
+- Non-color-only analysis indicators.
+
+Provide alternative manual workout logging when computer vision is inaccessible or unsuitable.
+
+---
+
+# PART AD: PERFORMANCE AND RESOURCE OPTIMIZATION
+
+## SECTION 127: CAMERA PERFORMANCE
+
+Measure:
+
+- Camera startup time.
+- Preview latency.
+- Recording startup latency.
+- Frame stability.
+- Recording duration.
+- Video encoding performance.
+- Audio synchronization.
+- Battery consumption.
+- Thermal behavior.
+- Storage usage.
+
+Test different supported recording configurations.
+
+Do not claim all devices support identical performance.
+
+---
+
+## SECTION 128: SIMULTANEOUS GPS, CAMERA AND SENSOR PERFORMANCE
+
+Test combined workloads:
+
+- GPS recording.
+- Video recording.
+- Audio recording.
+- Bluetooth heart-rate recording.
+- Wear OS synchronization.
+- Live statistics.
+- Map rendering.
+- Pose estimation where supported.
+
+Identify resource conflicts.
+
+Prioritize reliable data persistence.
+
+Use adaptive processing where necessary.
+
+Document unsupported combinations.
+
+---
+
+## SECTION 129: VIDEO EDITING PERFORMANCE
+
+Optimize:
+
+- Timeline scrolling.
+- Video seeking.
+- Thumbnail generation.
+- Preview playback.
+- Overlay rendering.
+- Export processing.
+- Memory usage.
+- Temporary file usage.
+
+Investigate proxy media for large video projects where justified.
+
+Do not require full-resolution processing for every editing preview.
+
+---
+
+## SECTION 130: COMPUTER VISION PERFORMANCE
+
+Measure:
+
+- Model initialization time.
+- Inference latency.
+- Frames analyzed per second.
+- Landmark confidence.
+- Repetition counting accuracy.
+- Exercise recognition accuracy.
+- Memory usage.
+- Battery consumption.
+- Thermal behavior.
+
+Use appropriate test datasets.
+
+Document the actual device and model configuration.
+
+Do not fabricate performance benchmarks.
+
+---
+
+## SECTION 131: OPERATIONAL COST MANAGEMENT
+
+Investigate costs associated with:
+
+- Cloud media storage.
+- Media uploads.
+- Media downloads.
+- Video processing.
+- AI transcription.
+- AI translation.
+- Cloud computer vision.
+- AI video assistance.
+- Content delivery.
+- Model distribution.
+
+Prioritize local processing where practical.
+
+Implement:
+
+- Storage quotas.
+- Upload limits.
+- Appropriate rate limits.
+- Processing queues.
+- Cost monitoring.
+- User-controlled quality settings.
+
+Do not transmit every recorded video to an expensive cloud AI service unnecessarily.
+
+Document verified provider pricing where available.
+
+---
+
+# PART AE: AUTOMATED TESTING
+
+## SECTION 132: CAMERA TESTING
+
+Implement appropriate tests for:
+
+- Camera capability detection.
+- Permission handling.
+- Recording state transitions.
+- Recording initialization.
+- Recording completion.
+- Media persistence.
+- Recording interruption.
+- Recording recovery.
+- Camera switching.
+- Orientation handling.
+- Audio configuration.
+- Storage errors.
+
+Identify physical-device-only scenarios.
+
+Do not claim actual camera recording verification based solely on mocked tests.
+
+---
+
+## SECTION 133: TELEMETRY SYNCHRONIZATION TESTING
+
+Test:
+
+- Video starting with activity.
+- Video starting after activity.
+- Video ending before activity.
+- Multiple video clips.
+- Camera pause.
+- Activity pause.
+- Variable frame rates.
+- Sensor interruption.
+- GPS interruption.
+- Clock differences.
+- Timestamp offsets.
+- Video trimming.
+- Video speed changes.
+- Overlay rendering.
+
+Use known test fixtures.
+
+Define measurable synchronization tolerances.
+
+Verify that editing operations do not alter authoritative activity measurements.
+
+---
+
+## SECTION 134: VIDEO EDITOR TESTING
+
+Test:
+
+- Project creation.
+- Project persistence.
+- Clip trimming.
+- Clip splitting.
+- Clip merging.
+- Clip reordering.
+- Audio editing.
+- Text overlays.
+- Fitness overlays.
+- Caption editing.
+- Undo.
+- Redo.
+- Export configuration.
+- Export cancellation.
+- Export failure recovery.
+- Output file validation.
+
+Verify actual exported media.
+
+---
+
+## SECTION 135: COMPUTER VISION TESTING
+
+Test:
+
+- Landmark detection.
+- Low-confidence handling.
+- Partial body visibility.
+- Exercise recognition.
+- Repetition counting.
+- Set detection.
+- Movement phase detection.
+- Joint-angle calculations.
+- Tempo calculations.
+- Range-of-motion calculations.
+- User corrections.
+- Model versioning.
+- Equipment detection.
+
+Use annotated test recordings with known expected results.
+
+Measure relevant precision, recall, classification accuracy and counting error.
+
+Do not report universal accuracy from a small sample.
+
+---
+
+## SECTION 136: SECURITY AND PRIVACY TESTING
+
+Test:
+
+- Unauthorized media access.
+- Unauthorized trainer access.
+- Expired access links.
+- Revoked access.
+- Private media visibility.
+- Media deletion.
+- Upload authorization.
+- Camera permission revocation.
+- Microphone permission revocation.
+- Location privacy.
+- Metadata removal.
+- Export privacy.
+- External AI authorization.
+
+Correct significant privacy defects before completion.
+
+---
+
+# PART AF: MANDATORY ACCEPTANCE SCENARIOS
+
+## SECTION 137: SCENARIO 01 — RUNNING WITH CAMERA
+
+A user must be able to:
+
+1. Start an outdoor running activity.
+2. Begin front-camera recording.
+3. View live distance and pace.
+4. Continue running.
+5. Stop video recording.
+6. Continue GPS recording.
+7. Begin another video clip.
+8. Finish the activity.
+9. Review the complete route.
+10. Review associated video clips.
+11. Open the video editor.
+12. Add synchronized fitness overlays.
+13. Export a playable video.
+
+Verify actual GPS and camera behavior on compatible hardware.
+
+---
+
+## SECTION 138: SCENARIO 02 — CAMERA FAILURE DURING ACTIVITY
+
+Simulate or test a camera interruption during a recorded activity.
+
+Verify:
+
+- GPS activity remains available.
+- Previously recorded activity data remains intact.
+- Successfully finalized video clips remain accessible.
+- The user receives an appropriate error.
+- The activity can continue.
+- A new recording can begin where supported.
+
+---
+
+## SECTION 139: SCENARIO 03 — GPS INTERRUPTION DURING VIDEO
+
+Verify that:
+
+- Video recording can continue where appropriate.
+- Missing GPS measurements are identified.
+- Invalid telemetry is not fabricated.
+- Existing route data remains intact.
+- GPS recording resumes when suitable data becomes available.
+- Exported overlays handle missing telemetry honestly.
+
+---
+
+## SECTION 140: SCENARIO 04 — MULTIPLE VIDEO CLIPS
+
+A user records several clips during one activity.
+
+Verify:
+
+- All clips reference the same activity.
+- Each clip has correct timestamps.
+- Telemetry aligns with each clip.
+- Clips can be reordered in an editing project.
+- Original activity data remains unchanged.
+
+---
+
+## SECTION 141: SCENARIO 05 — EXERCISE RECORDING
+
+A user must be able to:
+
+1. Select an exercise.
+2. Open the camera.
+3. Configure countdown.
+4. Record the exercise.
+5. Save the recording.
+6. Attach it to an exercise set.
+7. Review the video from workout history.
+
+Verify correct exercise and workout relationships.
+
+---
+
+## SECTION 142: SCENARIO 06 — AUTOMATIC REPETITION COUNTING
+
+A user records a supported exercise.
+
+Verify:
+
+- Relevant landmarks are detected.
+- Repetitions are counted.
+- Confidence is available.
+- Incorrect counts can be corrected.
+- Corrected results integrate with workout history.
+- Original analysis remains available.
+
+Use annotated test footage with known repetition counts.
+
+---
+
+## SECTION 143: SCENARIO 07 — AUTOMATIC EXERCISE RECOGNITION
+
+A user performs a supported exercise.
+
+Verify:
+
+- The system proposes an exercise classification.
+- Confidence is displayed appropriately.
+- Uncertain results are not automatically accepted.
+- The user can confirm or correct the exercise.
+- The selected exercise maps to the existing exercise database.
+
+---
+
+## SECTION 144: SCENARIO 08 — POOR CAMERA POSITIONING
+
+Test:
+
+- Partial body visibility.
+- Insufficient lighting.
+- Incorrect camera angle.
+- Obstructed landmarks.
+
+Verify:
+
+- The system identifies relevant limitations.
+- Unsupported analysis is suspended.
+- Appropriate setup guidance is displayed.
+- Fabricated measurements are not produced.
+
+---
+
+## SECTION 145: SCENARIO 09 — MOVEMENT ANALYSIS
+
+A user records a supported exercise.
+
+Verify:
+
+- Relevant joint-angle estimates are available.
+- Movement phases are identified.
+- Tempo is calculated.
+- Relevant confidence is preserved.
+- Video timestamps correspond to analysis results.
+- Measurement limitations are documented.
+
+---
+
+## SECTION 146: SCENARIO 10 — BARBELL ANALYSIS
+
+Using a suitable recording:
+
+- Track supported barbell movement.
+- Display trajectory.
+- Compare repetitions.
+- Allow tracking correction.
+- Produce calibrated velocity estimates only where justified.
+
+Verify that uncalibrated recordings do not produce misleading physical measurements.
+
+---
+
+## SECTION 147: SCENARIO 11 — EQUIPMENT SCANNING
+
+A user must be able to:
+
+1. Open equipment scanner.
+2. Scan supported equipment.
+3. Review detected items.
+4. Correct inaccurate detections.
+5. Save equipment profile.
+6. Discover compatible exercises.
+7. Select a compatible workout.
+
+Verify integration with the existing equipment database.
+
+---
+
+## SECTION 148: SCENARIO 12 — VIDEO EDITING
+
+A user must be able to:
+
+1. Create a video project.
+2. Import multiple clips.
+3. Trim a clip.
+4. Split a clip.
+5. Reorder clips.
+6. Add text.
+7. Add audio.
+8. Add fitness overlays.
+9. Save the project.
+10. Reopen the project.
+11. Export a playable video.
+
+Verify actual output.
+
+---
+
+## SECTION 149: SCENARIO 13 — AUTOMATIC ACTIVITY RECAP
+
+A user completes an activity containing recorded media.
+
+Verify:
+
+- Available clips are identified.
+- Verified statistics are retrieved.
+- An editable recap is generated.
+- Route privacy is respected.
+- The user can modify the recap.
+- Export succeeds.
+
+---
+
+## SECTION 150: SCENARIO 14 — TRAINER DEMONSTRATION
+
+A trainer must be able to:
+
+1. Select an exercise.
+2. Record a demonstration.
+3. Add instructional audio.
+4. Add captions.
+5. Add branding.
+6. Save the demonstration.
+7. Associate it with the exercise.
+8. Export the video.
+
+Verify content ownership and privacy.
+
+---
+
+## SECTION 151: SCENARIO 15 — VIDEO COMPARISON
+
+A user must be able to:
+
+1. Select two compatible recordings.
+2. Open side-by-side comparison.
+3. Synchronize playback.
+4. Adjust alignment.
+5. Step through frames.
+6. Add annotations.
+7. Save comparison notes.
+
+Verify that original recordings remain unchanged.
+
+---
+
+## SECTION 152: SCENARIO 16 — OFFLINE RECORDING AND ANALYSIS
+
+A user disconnects from the internet.
+
+Verify supported:
+
+- Camera recording.
+- Exercise recording.
+- GPS-associated recording.
+- Local media persistence.
+- Local playback.
+- On-device analysis.
+- Local editing.
+- Local export.
+
+Cloud-dependent features must display their actual availability.
+
+---
+
+## SECTION 153: SCENARIO 17 — LOW STORAGE AND THERMAL LIMITATIONS
+
+Test supported resource-limited scenarios.
+
+Verify:
+
+- Appropriate warnings.
+- Graceful recording termination where necessary.
+- Preservation of finalized clips.
+- Preservation of activity data.
+- Recovery of editing projects.
+- Honest reporting of interrupted recordings.
+
+Do not intentionally damage devices during testing.
+
+---
+
+## SECTION 154: SCENARIO 18 — MEDIA PRIVACY
+
+Verify that:
+
+- Private videos cannot be accessed by unrelated users.
+- Unauthorized trainers cannot access client recordings.
+- Expired links are rejected.
+- Revoked access stops future authorized retrieval.
+- Location privacy settings affect exported route data.
+- Media deletion behaves according to documented retention policies.
+
+---
+
+## SECTION 155: SCENARIO 19 — FUTURE AVATAR READINESS
+
+Verify:
+
+- Camera preview can be embedded in future virtual workout layouts.
+- Workout session identifiers are available.
+- Exercise animation references can be associated with recordings.
+- Pose data can be consumed through documented interfaces.
+- Camera and future avatar resource coordination is documented.
+
+Do not claim avatar functionality is implemented solely because these contracts exist.
+
+---
+
+## SECTION 156: SCENARIO 20 — EXISTING APPLICATION REGRESSION
+
+Verify continued operation of:
+
+- Authentication.
+- Fitness profiles.
+- Exercise library.
+- Workout builder.
+- Workout execution.
+- Training programs.
+- Timers.
+- Workout history.
+- Personal records.
+- GPS tracking.
+- Activity recording.
+- Google Maps.
+- Google Places.
+- Connected sensors.
+- Health Connect.
+- Wear OS.
+- Offline fitness functionality.
+
+Do not allow camera additions to break the existing application.
+
+---
+
+# PART AG: IMPLEMENTATION EXECUTION ORDER
+
+## SECTION 157: MANDATORY DEVELOPMENT STAGES
+
+Execute in controlled stages.
+
+### Stage 01: Repository investigation
+
+- Review previous prompts.
+- Audit existing camera infrastructure.
+- Audit existing media infrastructure.
+- Audit computer vision infrastructure.
+- Establish baseline build.
+- Update feature registry.
+
+### Stage 02: Competitive and technical research
+
+- Research relevant fitness applications.
+- Research camera technologies.
+- Research video editing technologies.
+- Research computer vision models.
+- Verify licensing.
+- Update competitive matrix.
+
+### Stage 03: Native camera foundation
+
+- Implement shared camera engine.
+- Implement capability detection.
+- Implement recording state machine.
+- Implement permissions.
+- Implement recording controls.
+- Implement media persistence.
+
+### Stage 04: GPS and camera integration
+
+- Connect activity engine.
+- Implement independent recording controls.
+- Implement shared session identifiers.
+- Implement synchronized timestamps.
+- Implement multiple video clips.
+- Implement live fitness recording interface.
+
+### Stage 05: Fitness recording modes
+
+- Implement exercise recording.
+- Implement workout recording.
+- Implement trainer demonstration mode.
+- Implement recording countdown.
+- Implement camera positioning guidance.
+- Implement hands-free controls where supported.
+
+### Stage 06: Media infrastructure
+
+- Implement media library.
+- Implement metadata.
+- Implement local storage.
+- Implement secure cloud storage where available.
+- Implement media synchronization.
+
+### Stage 07: Video editor
+
+- Implement editing projects.
+- Implement timeline.
+- Implement core editing tools.
+- Implement audio editing.
+- Implement text and graphics.
+- Implement export engine.
+
+### Stage 08: Fitness overlay system
+
+- Implement telemetry overlays.
+- Implement animated metrics.
+- Implement route graphics.
+- Implement overlay templates.
+- Implement synchronization controls.
+
+### Stage 09: Creator studio
+
+- Implement teleprompter.
+- Implement branding.
+- Implement captions.
+- Implement thumbnails.
+- Implement social export.
+- Implement automatic activity recaps.
+
+### Stage 10: Pose estimation
+
+- Select appropriate models.
+- Implement frame processing.
+- Implement landmark detection.
+- Implement skeleton visualization.
+- Implement quality validation.
+- Implement on-device analysis.
+
+### Stage 11: Automatic exercise intelligence
+
+- Implement exercise recognition.
+- Implement repetition counting.
+- Implement set detection.
+- Implement workout reconstruction.
+- Implement user corrections.
+
+### Stage 12: Biomechanics
+
+- Implement joint-angle estimation.
+- Implement range-of-motion analysis.
+- Implement tempo analysis.
+- Implement movement trajectories.
+- Implement supported barbell tracking.
+- Implement supported velocity estimates.
+
+### Stage 13: Sports movement analysis
+
+- Implement supported running gait analysis.
+- Implement stride observations.
+- Implement cycling movement analysis.
+- Implement supported athletic movement analysis.
+
+### Stage 14: Equipment scanner
+
+- Implement object detection.
+- Implement equipment recognition.
+- Implement equipment confirmation.
+- Integrate equipment profiles.
+- Implement supported QR and NFC functionality.
+
+### Stage 15: Professional video analysis
+
+- Implement frame-by-frame review.
+- Implement video annotations.
+- Implement side-by-side comparison.
+- Implement multi-angle analysis.
+- Implement historical movement comparisons.
+
+### Stage 16: Trainer video infrastructure
+
+- Implement demonstration recording.
+- Implement authorized video submissions.
+- Implement feedback contracts.
+- Implement practical assessment contracts.
+
+### Stage 17: Future system integration
+
+- Prepare avatar integration.
+- Prepare augmented reality contracts.
+- Prepare Vision Agent contracts.
+- Prepare Media Agent contracts.
+- Prepare sports science integration.
+
+### Stage 18: Security and privacy
+
+- Verify media ownership.
+- Verify authorization.
+- Verify camera privacy.
+- Verify location privacy.
+- Verify AI data governance.
+- Verify storage security.
+
+### Stage 19: Testing and optimization
+
+- Execute automated tests.
+- Execute acceptance scenarios.
+- Execute available physical-device tests.
+- Measure performance.
+- Correct defects.
+- Verify existing application regression.
+
+### Stage 20: Final handover
+
+- Update feature registry.
+- Update competitive matrix.
+- Update architecture.
+- Produce completion report.
+- Produce Prompt 04 handover.
+
+Do not postpone known critical defects until Prompt 08.
+
+Where external dependencies block a feature, document the blocker and continue independent work.
+
+---
+
+# PART AH: REQUIRED DOCUMENTATION
+
+## SECTION 158: PERSISTENT PROJECT DOCUMENTATION
+
+Create or update appropriate documentation.
+
+Suggested directory:
+
+docs/fitness/media-vision/
+
+Suggested files:
+
+- 01_CAMERA_MEDIA_AUDIT.md
+- 02_COMPETITIVE_RESEARCH.md
+- 03_CAMERA_ARCHITECTURE.md
+- 04_CAMERA_CAPABILITY_REGISTRY.md
+- 05_RECORDING_STATE_MACHINE.md
+- 06_GPS_CAMERA_INTEGRATION.md
+- 07_TELEMETRY_SYNCHRONIZATION.md
+- 08_FITNESS_RECORDING_MODES.md
+- 09_CAMERA_RESOURCE_MANAGEMENT.md
+- 10_MEDIA_LIBRARY.md
+- 11_MEDIA_STORAGE.md
+- 12_MEDIA_SYNCHRONIZATION.md
+- 13_VIDEO_EDITOR_ARCHITECTURE.md
+- 14_VIDEO_TIMELINE.md
+- 15_VIDEO_EXPORT_ENGINE.md
+- 16_FITNESS_OVERLAY_ENGINE.md
+- 17_ROUTE_VIDEO_VISUALIZATION.md
+- 18_AUTOMATIC_VIDEO_RECAPS.md
+- 19_CREATOR_STUDIO.md
+- 20_CAPTIONS_AND_TRANSCRIPTION.md
+- 21_COMPUTER_VISION_ARCHITECTURE.md
+- 22_POSE_ESTIMATION.md
+- 23_MODEL_REGISTRY.md
+- 24_EXERCISE_RECOGNITION.md
+- 25_REPETITION_COUNTING.md
+- 26_SET_DETECTION.md
+- 27_BIOMECHANICS_ENGINE.md
+- 28_JOINT_ANGLE_ANALYSIS.md
+- 29_MOVEMENT_TEMPO.md
+- 30_BARBELL_TRACKING.md
+- 31_VELOCITY_ESTIMATION.md
+- 32_RUNNING_GAIT_ANALYSIS.md
+- 33_EQUIPMENT_RECOGNITION.md
+- 34_MULTI_CAMERA_INFRASTRUCTURE.md
+- 35_VIDEO_ANNOTATIONS.md
+- 36_VIDEO_COMPARISON.md
+- 37_TRAINER_VIDEO_INFRASTRUCTURE.md
+- 38_MEDIA_PRIVACY_AND_CONSENT.md
+- 39_AI_DATA_GOVERNANCE.md
+- 40_AVATAR_INTEGRATION_CONTRACTS.md
+- 41_AI_AGENT_INTEGRATION_CONTRACTS.md
+- 42_DEVICE_COMPATIBILITY.md
+- 43_PERFORMANCE_BENCHMARKS.md
+- 44_TESTING_AND_ACCEPTANCE.md
+- 45_EXTERNAL_DEPENDENCIES_AND_COSTS.md
+- 46_KNOWN_LIMITATIONS.md
+- 47_PROMPT_03_COMPLETION_REPORT.md
+- 48_PROMPT_04_HANDOVER.md
+
+Reuse equivalent existing documentation.
+
+Do not create unnecessary duplicate files.
+
+Documentation must describe actual implementation.
+
+---
+
+# PART AI: NON-NEGOTIABLE DEVELOPMENT RULES
+
+## SECTION 159: PROHIBITED DEVELOPMENT PRACTICES
+
+Do not:
+
+- Replace the existing application unnecessarily.
+- Duplicate the GPS engine.
+- Duplicate the workout engine.
+- Duplicate the exercise database.
+- Create an unrelated camera application.
+- Create an unrelated video editor.
+- Create fake camera previews.
+- Create fake recordings.
+- Fabricate GPS telemetry.
+- Fabricate heart-rate measurements.
+- Fabricate exercise recognition.
+- Fabricate repetition counts.
+- Fabricate joint angles.
+- Fabricate movement measurements.
+- Fabricate equipment detections.
+- Fabricate trainer feedback.
+- Fabricate AI analysis results.
+- Claim medical-grade accuracy.
+- Claim laboratory-grade biomechanics without validation.
+- Claim unsupported camera capabilities.
+- Claim universal device compatibility.
+- Claim unsupported background recording.
+- Claim simultaneous camera functionality without testing.
+- Claim automatic recognition for unsupported exercises.
+- Present uncalibrated measurements as physical measurements.
+- Secretly record users.
+- Secretly record audio.
+- Publish private videos automatically.
+- Upload sensitive media without appropriate authorization.
+- Train AI models on private recordings without appropriate consent.
+- Copy proprietary video editor code.
+- Copy copyrighted exercise videos.
+- Use restricted machine learning models.
+- Embed unrestricted API credentials.
+- Destroy original recordings during ordinary editing.
+- Delete existing user data.
+- Hide recording failures.
+- Ignore Android camera restrictions.
+- Ignore thermal limitations.
+- Ignore battery consumption.
+- Ignore storage limitations.
+- Disable tests to achieve a successful build.
+- Report unexecuted tests as passed.
+- Claim Prompt 04 functionality is complete when only integration contracts exist.
+
+Every feature must have appropriate functionality, persistence, error handling, privacy controls and verification.
+
+---
+
+# PART AJ: REQUIRED DELIVERABLES
+
+## SECTION 160: FINAL DELIVERY INVENTORY
+
+Provide:
+
+1. Existing camera and media audit.
+2. Updated competitive research.
+3. Updated master feature registry.
+4. Native Android camera engine.
+5. Camera capability registry.
+6. Professional camera controls.
+7. Recording state machine.
+8. Simultaneous GPS and video recording.
+9. Independent GPS and camera controls.
+10. Shared recording identifiers.
+11. Synchronized telemetry timeline.
+12. Live fitness recording interface.
+13. Hands-free recording controls where supported.
+14. Fitness recording modes.
+15. Exercise recording.
+16. Workout recording.
+17. Trainer demonstration recording.
+18. Camera positioning guidance.
+19. Media library.
+20. Media metadata.
+21. Secure local media storage.
+22. Secure cloud media storage where configured.
+23. Media synchronization.
+24. Video editing project infrastructure.
+25. Functional video timeline.
+26. Video trimming.
+27. Video splitting.
+28. Video merging.
+29. Video reordering.
+30. Audio editing.
+31. Text and graphics editing.
+32. Video color adjustments.
+33. Fitness telemetry overlays.
+34. Animated fitness graphics.
+35. Route overlays.
+36. Overlay template library.
+37. Automatic activity recaps.
+38. Workout highlight infrastructure.
+39. Automatic video chapters.
+40. Captions and transcription.
+41. Multilingual content infrastructure where supported.
+42. Fitness creator studio.
+43. Teleprompter.
+44. Trainer branding.
+45. Thumbnail creator.
+46. Social media export.
+47. Video export engine.
+48. Human pose estimation.
+49. Skeleton visualization.
+50. Pose quality validation.
+51. Exercise recognition.
+52. Repetition counting.
+53. Set detection.
+54. User correction infrastructure.
+55. Workout reconstruction.
+56. Joint-angle analysis.
+57. Range-of-motion estimation.
+58. Tempo analysis.
+59. Movement consistency analysis.
+60. Movement trajectories.
+61. Supported barbell tracking.
+62. Supported velocity estimates.
+63. Supported running gait analysis.
+64. Supported cycling movement analysis.
+65. Equipment recognition.
+66. Equipment scanning.
+67. Equipment profile integration.
+68. Supported QR and NFC functionality.
+69. Multi-camera capability infrastructure.
+70. Multi-angle recording and review.
+71. Frame-by-frame analysis.
+72. Video annotations.
+73. Side-by-side video comparison.
+74. Historical movement comparison.
+75. Trainer video submission infrastructure.
+76. Trainer feedback infrastructure.
+77. Practical assessment contracts.
+78. Private progress media.
+79. Offline recording.
+80. Supported offline computer vision.
+81. Supported offline video editing.
+82. Machine learning model registry.
+83. Media security.
+84. Media privacy controls.
+85. Location privacy integration.
+86. Avatar integration contracts.
+87. Augmented reality integration contracts.
+88. Vision Agent contracts.
+89. Media Agent contracts.
+90. Sports science integration contracts.
+91. Database migrations.
+92. Automated test suite.
+93. Acceptance test results.
+94. Physical-device compatibility report.
+95. Performance report.
+96. External dependency inventory.
+97. Licensing inventory.
+98. Operational cost inventory.
+99. Updated build instructions.
+100. Debug APK where supported.
+101. Prompt 03 completion report.
+102. Prompt 04 handover.
+
+Report actual status for every deliverable.
+
+Do not mark blocked or unverified deliverables as fully complete.
+
+---
+
+## SECTION 161: COMPLETION REPORT
+
+Produce a structured report.
+
+### A. Existing functionality
+
+Report:
+
+- Existing camera features.
+- Existing media features.
+- Existing computer vision features.
+- Features preserved.
+- Features repaired.
+- Features improved.
+- Features newly implemented.
+
+### B. Recording capabilities
+
+Report:
+
+- Supported camera modes.
+- Supported resolutions.
+- Supported frame rates.
+- Supported recording configurations.
+- Simultaneous GPS and camera behavior.
+- Multi-camera compatibility.
+- Background recording limitations.
+- Recording recovery behavior.
+
+### C. Video editing capabilities
+
+Report:
+
+- Implemented editing tools.
+- Supported media formats.
+- Supported export configurations.
+- Available overlay templates.
+- Available creator tools.
+- Actual export test results.
+
+### D. Computer vision capabilities
+
+Report:
+
+- Selected models.
+- Model versions.
+- Supported exercises.
+- Recognition accuracy.
+- Repetition counting error.
+- Supported movement measurements.
+- Supported camera angles.
+- Known limitations.
+
+Use actual measured results.
+
+### E. Device compatibility
+
+Report:
+
+- Tested Android devices.
+- Tested Android versions.
+- Tested camera configurations.
+- Tested concurrent recording combinations.
+- Tested sensors.
+- Untested hardware.
+- Known device-specific limitations.
+
+### F. Performance
+
+Report:
+
+- Camera startup time.
+- Recording performance.
+- Video export performance.
+- Inference latency.
+- Memory usage.
+- Battery usage.
+- Thermal behavior.
+- GPS and video synchronization accuracy.
+
+Do not invent measurements.
+
+### G. Security and privacy
+
+Report:
+
+- Camera permission handling.
+- Microphone permission handling.
+- Media access authorization.
+- Trainer access controls.
+- Location privacy.
+- AI processing authorization.
+- Media deletion behavior.
+
+### H. Remaining blockers
+
+Report:
+
+- Missing credentials.
+- Missing hardware.
+- Missing licensed content.
+- Unsupported device capabilities.
+- Unverified models.
+- External service dependencies.
+- Known bugs.
+- Outstanding decisions requiring owner approval.
+
+### I. Prompt 04 readiness
+
+Report:
+
+- Camera integration interfaces.
+- Pose estimation interfaces.
+- Workout session interfaces.
+- Exercise animation contracts.
+- Avatar comparison contracts.
+- Augmented reality contracts.
+- Resource management interfaces.
+- Relevant source files.
+- Required next development steps.
+
+---
+
+## SECTION 162: DEFINITION OF DONE
+
+Prompt 03 is complete only when:
+
+- The actual results of Prompts 01 and 02 have been inspected.
+- Existing working functionality has been preserved.
+- Native camera recording functions on supported devices.
+- Exercise recordings integrate with the workout engine.
+- Simultaneous GPS and video recording is implemented and verified where hardware is available.
+- Camera and GPS sessions can operate independently.
+- Multiple video clips can reference one activity.
+- Video timestamps synchronize with recorded telemetry.
+- Original recordings are preserved during ordinary editing.
+- Core video editing operations function.
+- Fitness statistics overlays use actual recorded data.
+- Exported videos are playable.
+- Route overlays respect applicable privacy controls.
+- Exercise recognition works for documented supported exercises.
+- Repetition counting works within documented tested tolerances.
+- Users can correct detected results.
+- Supported pose analysis produces confidence-aware measurements.
+- Unsupported or uncertain measurements are not fabricated.
+- Equipment recognition integrates with equipment profiles.
+- Media storage and authorization function.
+- Private media remains protected.
+- Offline camera functionality works.
+- Supported on-device analysis works.
+- Existing GPS and core fitness functionality remains operational.
+- Critical automated tests pass.
+- Physical-device testing limitations are documented.
+- External dependencies are accurately classified.
+- Avatar and AI integration contracts are available.
+- Prompt 04 can begin without redesigning the camera, workout or computer vision infrastructure.
+
+Do not declare the implementation fully verified when critical physical-device tests remain outstanding.
+
+---
+
+# FINAL EXECUTION DIRECTIVE
+
+Begin by inspecting the existing Android repository.
+
+Review the actual implementation results of Prompts 01 and 02.
+
+Investigate modern fitness recording applications, professional video editing applications, sports movement analysis systems and current Android computer vision technologies.
+
+Identify what has already been developed.
+
+Preserve working infrastructure.
+
+Repair broken infrastructure.
+
+Implement missing functionality.
+
+Build one reusable professional Android camera operating system.
+
+Implement genuine simultaneous GPS and video recording.
+
+Allow users to record themselves running while distance, pace, speed, route and supported sensor measurements continue recording.
+
+Allow users to start and stop video clips independently of their fitness activities.
+
+Build a professional fitness video editor.
+
+Implement synchronized fitness telemetry overlays.
+
+Implement animated route graphics.
+
+Implement automatic fitness recap videos.
+
+Implement a professional fitness creator studio.
+
+Implement supported human pose estimation.
+
+Implement automatic exercise recognition.
+
+Implement automatic repetition counting.
+
+Implement automatic set detection.
+
+Implement validated movement analysis.
+
+Implement supported joint-angle estimation, tempo analysis, range-of-motion estimation, movement trajectories, barbell tracking and running gait analysis.
+
+Implement intelligent fitness equipment recognition.
+
+Implement professional video annotations, multi-angle review and side-by-side exercise comparison.
+
+Implement secure trainer video submission and feedback infrastructure.
+
+Protect private recordings and sensitive fitness information.
+
+Connect all functionality to the existing exercise database, workout engine, activity engine, fitness profiles, equipment profiles and unified fitness history.
+
+Prepare the camera and computer vision systems for animated virtual trainers, selectable avatars, virtual group workouts, augmented reality and digital fitness twins.
+
+Do not stop after producing a plan.
+
+Do not substitute interface demonstrations for actual functionality.
+
+Do not fabricate measurements.
+
+Do not report unverified results as complete.
+
+Execute the implementation stages.
+
+Run actual tests.
+
+Repair discovered defects.
+
+Document external dependencies.
+
+Produce an evidence-based completion report.
+
+If the available execution session cannot complete the entire scope, persist the exact development checkpoint, completed work, outstanding tasks, test results and continuation instructions.
+
+The final result must be a genuine Android fitness camera, media production and intelligent movement analysis operating system that integrates seamlessly with the existing fitness platform.
+
+END OF IMPLEMENTATION PROMPT 03/08.

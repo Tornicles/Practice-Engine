@@ -1,5 +1,6 @@
 {
   "name": "Forge — AI Personal Trainer",
   "description": "Adaptive home workouts, grocery-photo meal plans, work-aware programming, and run training on one unified plan.",
-  "requestFramePermissions": []
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

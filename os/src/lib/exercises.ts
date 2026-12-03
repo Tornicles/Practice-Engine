@@ -23,6 +23,7 @@ export const EXERCISES: Exercise[] = [
   { id: "squat", name: "Bodyweight squat", muscles: ["legs", "glutes"], pattern: "squat", equipment: ["bodyweight"], level: 1, impact: "low", cues: ["Knees track over toes", "Hips below knees if mobility allows"], progressTo: "jump-squat" },
   { id: "goblet-squat", name: "Goblet squat", muscles: ["legs", "glutes", "core"], pattern: "squat", equipment: ["dumbbells", "kettlebell"], level: 1, impact: "low", cues: ["Weight at chest", "Elbows inside knees at bottom"] },
   { id: "split-squat", name: "Split squat", muscles: ["legs", "glutes"], pattern: "squat", equipment: ["bodyweight"], level: 2, impact: "low", cues: ["Long stance, torso tall", "Back knee toward floor"], regressTo: "squat", progressTo: "bulgarian-split" },
+  { id: "reverse-lunge", name: "Reverse lunge", muscles: ["legs", "glutes"], pattern: "squat", equipment: ["bodyweight"], level: 1, impact: "low", cues: ["Step one foot smoothly behind you", "Keep front shin stacked and torso tall", "Drive through front heel to stand"], regressTo: "squat", progressTo: "split-squat" },
   { id: "bulgarian-split", name: "Bulgarian split squat", muscles: ["legs", "glutes"], pattern: "squat", equipment: ["chair"], level: 3, impact: "low", cues: ["Rear foot on chair", "Front knee stable"], regressTo: "split-squat" },
   { id: "jump-squat", name: "Jump squat", muscles: ["legs", "glutes"], pattern: "squat", equipment: ["bodyweight"], level: 2, impact: "high", cues: ["Soft landing, quiet feet", "Reset each rep"], regressTo: "squat" },
   { id: "glute-bridge", name: "Glute bridge", muscles: ["glutes", "core"], pattern: "hinge", equipment: ["bodyweight"], level: 1, impact: "low", cues: ["Squeeze glutes at top", "No back arch"], progressTo: "single-leg-bridge" },
@@ -79,18 +80,51 @@ export function buildTemplateSession(opts: {
   const muscleMap: Record<string, MuscleGroup[]> = {
     upper: ["chest", "back", "shoulders", "arms"],
     lower: ["legs", "glutes"],
-    full: ["full", "legs", "chest", "back", "core"],
+    full: ["full", "legs", "glutes", "chest", "back", "shoulders", "core"],
     core: ["core"],
     conditioning: ["full", "legs", "core"],
   };
+  const patternOrder: Record<string, Exercise["pattern"][]> = {
+    full: ["squat", "push", "pull", "hinge", "core", "push"],
+    upper: ["push", "pull", "push", "pull", "core"],
+    lower: ["squat", "hinge", "squat", "hinge", "core"],
+    core: ["core"],
+    conditioning: ["cardio", "squat", "core", "push"],
+  };
+
   const pool = filterExercises({
     equipment: opts.equipment,
     level: opts.level,
     impact: opts.lowImpact ? "low" : undefined,
     muscles: muscleMap[opts.focus],
   });
+
+  // Prefer primary / weighted compounds over regression variants like knee-pushup
+  const rank = (e: Exercise) => {
+    let score = 0;
+    if (e.equipment.includes("dumbbells") || e.equipment.includes("kettlebell")) score += 3;
+    if (e.id === "knee-pushup") score -= 3;
+    if (e.pattern === "squat" || e.pattern === "pull" || e.pattern === "hinge") score += 1;
+    return score;
+  };
+  const sortedPool = [...pool].sort((a, b) => rank(b) - rank(a));
+
   const count = opts.minutes <= 15 ? 4 : opts.minutes <= 20 ? 5 : opts.minutes <= 30 ? 6 : 8;
-  const picked = pool.slice(0, Math.max(count, 1));
+  const order = patternOrder[opts.focus] ?? ["squat", "push", "pull", "hinge", "core"];
+  const picked: Exercise[] = [];
+  const used = new Set<string>();
+
+  for (let i = 0; i < count && used.size < sortedPool.length; i++) {
+    const targetPattern = order[i % order.length];
+    const match =
+      sortedPool.find((e) => !used.has(e.id) && e.pattern === targetPattern) ??
+      sortedPool.find((e) => !used.has(e.id));
+    if (match) {
+      picked.push(match);
+      used.add(match.id);
+    }
+  }
+
   const blocks = picked.map((e, i) => {
     const isCore = e.pattern === "core";
     const isCardio = e.pattern === "cardio";

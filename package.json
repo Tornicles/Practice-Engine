@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "license": "MIT",
   "scripts": {
-    "dev": "npm run dev --workspace=practice-engine-os",
+    "dev": "cd os && exec ./node_modules/.bin/vite dev --host 0.0.0.0 --port 3000 --bypass-lock",
     "build": "npm run build --workspace=practice-engine-os",
     "start": "PORT=3000 HOST=0.0.0.0 node os/.output/server/index.mjs",
     "lint": "npm run typecheck --workspace=practice-engine-os",
@@ -14,7 +14,12 @@
     "os"
   ],
   "devDependencies": {
+    "@types/google.maps": "^3.67.0",
     "prettier": "^3.9.6",
     "typescript": "~5.9.3"
+  },
+  "dependencies": {
+    "@google/genai": "^3.6.1",
+    "@vis.gl/react-google-maps": "^1.10.2"
   }
 }

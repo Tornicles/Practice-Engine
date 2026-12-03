@@ -7,7 +7,21 @@ export function downloadExport() {
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
   a.href = url;
-  a.download = `forge-export-${new Date().toISOString().slice(0, 10)}.json`;
+  a.download = `strideforge-export-${new Date().toISOString().slice(0, 10)}.json`;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  URL.revokeObjectURL(url);
+}
+
+/** Portable CSV export of completed workout sets with formula-injection sanitization. */
+export function downloadWorkoutsCsv() {
+  const csv = useForge.getState().exportWorkoutsCsv();
+  const blob = new Blob([csv], { type: "text/csv;charset=utf-8" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = `strideforge-workouts-${new Date().toISOString().slice(0, 10)}.csv`;
   document.body.appendChild(a);
   a.click();
   a.remove();

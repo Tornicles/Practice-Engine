@@ -1,0 +1,4955 @@
+# MASTER IMPLEMENTATION PROMPT 05/08
+
+## ANDROID FITNESS APPLICATION — ARTIFICIAL INTELLIGENCE OPERATING SYSTEM, SPECIALIZED FITNESS AGENTS, SPORTS SCIENCE, ADAPTIVE TRAINING, RECOVERY, NUTRITION AND PERFORMANCE INTELLIGENCE
+
+---
+
+# PART A: PRIMARY DEVELOPMENT DIRECTIVE
+
+## SECTION 1: ROLE AND RESPONSIBILITY
+
+You are operating as a principal artificial intelligence architect, senior Android engineer, machine learning engineer, agentic systems engineer, sports science specialist, exercise physiology researcher, data scientist, nutrition technology engineer, backend engineer, security engineer, conversational interface designer and quality assurance specialist.
+
+You have been assigned an existing Android fitness application.
+
+Prompt 01 established the core fitness engine, exercise knowledge system, workout builder, training programs, fitness profiles, personal records and foundational architecture.
+
+Prompt 02 established GPS activity tracking, Google Maps, Google Places, outdoor sports, wearable devices, Health Connect and activity telemetry.
+
+Prompt 03 established professional camera recording, simultaneous GPS and video recording, media editing, computer vision, exercise recognition, repetition counting and movement analysis.
+
+Prompt 04 established virtual trainers, animated avatars, virtual group workouts, immersive fitness environments, multiplayer experiences, augmented reality and digital fitness twins.
+
+Your responsibility is to inspect the actual implementation results of these prompts and establish a unified intelligence layer connecting all existing systems.
+
+The application must evolve from a platform that records fitness information into a platform capable of understanding, explaining and acting upon authorized fitness information.
+
+Do not create an isolated chatbot.
+
+Do not create twelve disconnected AI assistants with incompatible memory.
+
+Do not duplicate existing workout, activity, camera, avatar or analytics engines.
+
+Do not allow language models to fabricate physiological measurements.
+
+Do not allow AI-generated text to bypass application business logic.
+
+Build a genuine agentic fitness intelligence system with controlled tools, persistent context, measurable responsibilities, validation and appropriate safeguards.
+
+---
+
+## SECTION 2: PRIMARY IMPLEMENTATION OBJECTIVES
+
+This implementation must establish:
+
+1. Master Fitness AI orchestration.
+2. Twelve specialized fitness agents.
+3. Shared AI context infrastructure.
+4. Persistent coaching memory.
+5. Short-term session memory.
+6. Long-term fitness memory.
+7. User-controlled AI personalization.
+8. Fitness knowledge retrieval.
+9. Structured AI reasoning workflows.
+10. Controlled application tool execution.
+11. Conversational fitness coaching.
+12. Real-time voice coaching.
+13. Intelligent virtual trainer integration.
+14. Adaptive workout programming.
+15. Adaptive running programs.
+16. Adaptive cycling programs.
+17. Intelligent exercise substitutions.
+18. Training progression intelligence.
+19. Training plateau detection.
+20. Training periodization.
+21. Intelligent workout scheduling.
+22. Sports science laboratory.
+23. Strength performance analysis.
+24. Cardiovascular performance analysis.
+25. Endurance performance analysis.
+26. Training load analysis.
+27. Recovery intelligence.
+28. Daily readiness estimates.
+29. Sleep analysis.
+30. Heart-rate variability analysis.
+31. Muscle training and recovery maps.
+32. Fatigue-related observations.
+33. Performance forecasting.
+34. Race performance estimates.
+35. Goal completion forecasting.
+36. Digital fitness twin intelligence.
+37. Nutrition tracking.
+38. Food recognition.
+39. Barcode scanning.
+40. Intelligent meal planning.
+41. Hydration management.
+42. AI-assisted fitness journaling.
+43. Wellness and mobility recommendations.
+44. Intelligent notifications.
+45. Trainer-facing intelligence contracts.
+46. On-device AI functionality.
+47. AI provider management.
+48. AI operational cost management.
+49. AI privacy and governance.
+50. Comprehensive testing and verification.
+
+---
+
+# PART B: EXISTING APPLICATION INVESTIGATION
+
+## SECTION 3: MANDATORY REVIEW OF PREVIOUS IMPLEMENTATIONS
+
+Before implementing anything, inspect the actual repository.
+
+Locate and review:
+
+- Prompt 01 completion report.
+- Prompt 02 completion report.
+- Prompt 03 completion report.
+- Prompt 04 completion report.
+- Prompt 05 handover.
+- Master feature registry.
+- Competitive feature matrix.
+- System architecture.
+- Exercise knowledge engine.
+- Workout execution engine.
+- Training program engine.
+- Progression engine.
+- Fitness profile infrastructure.
+- Personal record engine.
+- GPS activity engine.
+- Activity telemetry timeline.
+- Sports analytics.
+- Health Connect infrastructure.
+- Wear OS infrastructure.
+- Bluetooth sensor infrastructure.
+- Camera engine.
+- Computer vision engine.
+- Exercise recognition.
+- Repetition counting.
+- Movement analysis.
+- Equipment scanner.
+- Media editing infrastructure.
+- Virtual trainer engine.
+- Avatar behavior engine.
+- Voice infrastructure.
+- Digital fitness twin.
+- Existing AI integration contracts.
+- Existing synchronization infrastructure.
+- Security and consent infrastructure.
+- Existing automated tests.
+- Known issue register.
+
+Verify actual source code and build results.
+
+Do not assume previous prompts were implemented successfully.
+
+Identify incomplete dependencies.
+
+Repair critical defects preventing AI integration.
+
+Do not unnecessarily reopen unrelated completed systems.
+
+---
+
+## SECTION 4: EXISTING AI AND SPORTS SCIENCE AUDIT
+
+Inspect the repository for:
+
+- Existing AI assistants.
+- Existing language model integrations.
+- Existing AI providers.
+- Existing AI prompts.
+- Existing conversational interfaces.
+- Existing agent frameworks.
+- Existing tool-calling infrastructure.
+- Existing memory infrastructure.
+- Existing vector databases.
+- Existing recommendation engines.
+- Existing workout generation.
+- Existing adaptive training.
+- Existing nutrition tracking.
+- Existing food databases.
+- Existing meal recognition.
+- Existing recovery calculations.
+- Existing sleep tracking.
+- Existing heart-rate variability analysis.
+- Existing training load calculations.
+- Existing fitness scores.
+- Existing performance forecasting.
+- Existing voice recognition.
+- Existing text-to-speech.
+- Existing machine learning models.
+- Existing AI data governance.
+- Existing AI cost controls.
+
+Classify every discovered feature as:
+
+- Fully implemented and verified.
+- Implemented but unverified.
+- Partially implemented.
+- Broken.
+- Placeholder.
+- Missing.
+- Requires external credentials.
+- Requires validated datasets.
+- Requires licensed content.
+- Requires compatible hardware.
+- Requires professional review.
+
+Update the master feature registry.
+
+Preserve existing working functionality.
+
+---
+
+# PART C: COMPETITIVE AND TECHNICAL INTELLIGENCE
+
+## SECTION 5: ADVANCED FITNESS INTELLIGENCE RESEARCH
+
+Research current publicly documented capabilities of the following platforms.
+
+### AI fitness coaching
+
+- Fitbod.
+- Freeletics.
+- Zing Coach.
+- FitnessAI.
+- Alpha Progression.
+- Caliber.
+- Future.
+- JuggernautAI.
+- RP Hypertrophy.
+- EvolveAI.
+- Relevant adaptive fitness platforms.
+
+### Recovery and biometric intelligence
+
+- WHOOP.
+- Oura.
+- Garmin Connect.
+- Athlytic.
+- Fitbit.
+- Samsung Health.
+- Polar Flow.
+- COROS.
+- Relevant wearable recovery platforms.
+
+### Endurance and sports science
+
+- TrainingPeaks.
+- Runna.
+- TrainerRoad.
+- Intervals.icu.
+- Strava.
+- Wahoo SYSTM.
+- Garmin training analytics.
+- Relevant endurance performance platforms.
+
+### Nutrition intelligence
+
+- MyFitnessPal.
+- MacroFactor.
+- Cronometer.
+- Lose It!
+- Lifesum.
+- Foodvisor.
+- YAZIO.
+- Relevant food recognition and nutrition applications.
+
+### Artificial intelligence technologies
+
+Investigate appropriate current technologies including:
+
+- OpenAI APIs.
+- Anthropic APIs.
+- Google Gemini APIs.
+- Suitable open-weight language models.
+- On-device language model technologies.
+- LiteRT.
+- MediaPipe.
+- ONNX Runtime.
+- Structured tool calling.
+- Retrieval-augmented generation.
+- Vector search.
+- Hybrid search.
+- Speech recognition.
+- Text-to-speech.
+- Real-time conversational interfaces.
+- Agent orchestration frameworks.
+
+### Scientific and educational resources
+
+Investigate reliable resources from organizations such as:
+
+- American College of Sports Medicine.
+- National Strength and Conditioning Association.
+- American Council on Exercise.
+- Relevant peer-reviewed exercise science publications.
+- Official nutrition databases.
+- Publicly available sports physiology research.
+
+Research at least 40 relevant products, technologies and scientific resources where sufficient reliable information exists.
+
+Record source URLs, research dates, verified capabilities, technical limitations and licensing requirements.
+
+Do not copy proprietary recovery algorithms, protected training programs, copyrighted educational content or restricted datasets.
+
+Develop original implementations based on documented and appropriately validated methods.
+
+---
+
+# PART D: MASTER FITNESS AI ARCHITECTURE
+
+## SECTION 6: UNIFIED AI OPERATING SYSTEM
+
+Create one master fitness intelligence architecture.
+
+Separate:
+
+- AI orchestration.
+- Specialized agent responsibilities.
+- Context management.
+- Memory management.
+- Knowledge retrieval.
+- Tool execution.
+- Provider management.
+- Structured output validation.
+- Recommendation validation.
+- User authorization.
+- Safety enforcement.
+- AI evaluation.
+- Cost monitoring.
+- Audit logging.
+
+The AI architecture must connect to the existing application through controlled service interfaces.
+
+The language model must not directly manipulate production databases.
+
+All persistent changes must pass through existing application business logic.
+
+The authoritative workout engine remains responsible for workout execution.
+
+The authoritative activity engine remains responsible for recorded activity data.
+
+The authoritative media engine remains responsible for recordings and exports.
+
+The authoritative nutrition engine remains responsible for confirmed nutrition records.
+
+The AI layer may retrieve, analyze, explain and propose changes through authorized tools.
+
+---
+
+## SECTION 7: MASTER FITNESS AI ORCHESTRATOR
+
+Implement a master AI orchestrator.
+
+Responsibilities:
+
+- Understand user requests.
+- Identify relevant fitness domains.
+- Select appropriate specialized agents.
+- Retrieve authorized user context.
+- Retrieve relevant fitness knowledge.
+- Coordinate multi-step workflows.
+- Validate agent outputs.
+- Resolve conflicting recommendations.
+- Request clarification when necessary.
+- Request approval for consequential changes.
+- Execute authorized application tools.
+- Return understandable results.
+- Maintain appropriate conversation context.
+
+Example:
+
+A user says:
+
+"I slept badly, my legs are still sore from yesterday, and I have only 30 minutes to train today."
+
+The orchestrator should:
+
+1. Retrieve the user's available training history.
+2. Retrieve authorized sleep information if available.
+3. Consider the user's reported soreness.
+4. Retrieve today's planned workout.
+5. Consult the Recovery Agent.
+6. Consult the Training Agent.
+7. Consult the Safety Agent where appropriate.
+8. Generate suitable alternative workout proposals.
+9. Explain the reasoning and uncertainty.
+10. Request approval before replacing the scheduled workout.
+11. Save the approved change through the existing workout engine.
+
+Do not fabricate sleep measurements or soreness information.
+
+Do not treat the absence of wearable data as evidence of complete recovery.
+
+---
+
+## SECTION 8: AI PROVIDER ABSTRACTION
+
+Create an AI provider abstraction layer.
+
+Support appropriate provider capabilities:
+
+- Text generation.
+- Structured output.
+- Tool calling.
+- Image understanding.
+- Audio transcription.
+- Speech generation.
+- Embeddings.
+- Real-time conversations.
+- On-device inference.
+
+Allow providers to be selected according to:
+
+- Task requirements.
+- Model capabilities.
+- Latency.
+- Cost.
+- Privacy.
+- Availability.
+- User preferences.
+- Device compatibility.
+
+Do not require every agent to use a separate model provider.
+
+Multiple specialized agents may use the same underlying model with different tools, context, instructions and permissions.
+
+Keep server-side API credentials out of the Android application.
+
+Implement appropriate provider failure handling.
+
+---
+
+## SECTION 9: AI TASK ROUTING
+
+Create intelligent task routing.
+
+Classify requests into categories such as:
+
+- Workout creation.
+- Exercise explanation.
+- Running coaching.
+- Cycling coaching.
+- Recovery analysis.
+- Nutrition logging.
+- Meal planning.
+- Movement analysis.
+- Fitness education.
+- Media creation.
+- Performance analysis.
+- Goal management.
+- Trainer business assistance.
+- General application assistance.
+
+Route simple calculations to deterministic services.
+
+Route local classification tasks to suitable on-device models.
+
+Route complex conversational tasks to appropriate language models.
+
+Do not use expensive language models for ordinary arithmetic, timer calculations or database queries.
+
+---
+
+# PART E: TWELVE SPECIALIZED AI AGENTS
+
+## SECTION 10: SPECIALIZED AGENT ARCHITECTURE
+
+Create twelve specialized logical agents.
+
+Each agent must have:
+
+- Unique agent identifier.
+- Defined responsibilities.
+- Approved tools.
+- Restricted data access.
+- Domain-specific instructions.
+- Structured output contracts.
+- Validation requirements.
+- Safety boundaries.
+- Evaluation tests.
+- Operational metrics.
+
+All agents must operate under the Master Fitness AI orchestrator.
+
+Do not give every agent unrestricted access to all user data.
+
+---
+
+## SECTION 11: TRAINING AGENT
+
+The Training Agent is responsible for:
+
+- Workout creation.
+- Exercise selection.
+- Exercise substitutions.
+- Strength programming.
+- Workout progression.
+- Training periodization.
+- Equipment-aware training.
+- Workout scheduling.
+- Training program adjustments.
+- Exercise explanations.
+
+Approved tools should include:
+
+- Retrieve fitness profile.
+- Retrieve exercise library.
+- Retrieve equipment profile.
+- Retrieve workout history.
+- Retrieve personal records.
+- Retrieve training program.
+- Validate workout proposal.
+- Create approved workout.
+- Modify approved training program.
+- Schedule approved workout.
+
+The agent must use real exercise identifiers.
+
+Do not generate fictional exercises when suitable validated exercises exist.
+
+---
+
+## SECTION 12: RUNNING AND ENDURANCE AGENT
+
+Responsible for:
+
+- Running programs.
+- Walking programs.
+- Cycling programs.
+- Endurance training.
+- Race preparation.
+- Pace guidance.
+- Interval training.
+- Route-aware workout suggestions.
+- Performance comparisons.
+- Race performance estimates.
+
+Approved tools should include:
+
+- Retrieve activity history.
+- Retrieve pace history.
+- Retrieve distance history.
+- Retrieve route information.
+- Retrieve running personal records.
+- Retrieve cycling measurements.
+- Retrieve race goals.
+- Retrieve environmental information.
+- Generate structured endurance workout.
+- Propose training schedule changes.
+
+Do not claim the user can safely achieve a predicted race time.
+
+Do not fabricate heart-rate or power measurements.
+
+---
+
+## SECTION 13: RECOVERY AGENT
+
+Responsible for:
+
+- Recovery analysis.
+- Sleep analysis.
+- Training load interpretation.
+- Daily readiness estimates.
+- User-reported soreness.
+- User-reported fatigue.
+- Recovery routine suggestions.
+- Rest-day recommendations.
+- Mobility recommendations.
+- Training schedule adjustments.
+
+Approved tools should include:
+
+- Retrieve authorized sleep data.
+- Retrieve resting heart rate.
+- Retrieve available HRV data.
+- Retrieve recent workouts.
+- Retrieve training load.
+- Retrieve user-reported wellness.
+- Retrieve recovery history.
+- Generate recovery recommendation.
+
+The agent must clearly distinguish measured data, estimated values and user-reported information.
+
+Do not diagnose medical conditions.
+
+---
+
+## SECTION 14: NUTRITION AGENT
+
+Responsible for:
+
+- Food logging assistance.
+- Meal recognition review.
+- Nutrition summaries.
+- Meal planning.
+- Grocery list generation.
+- Hydration tracking.
+- Dietary preference management.
+- Nutritional education.
+
+Approved tools should include:
+
+- Search verified food database.
+- Retrieve confirmed food entries.
+- Retrieve nutrition goals.
+- Retrieve dietary preferences.
+- Retrieve meal history.
+- Generate editable meal proposal.
+- Calculate nutrition totals.
+- Create confirmed food entry.
+- Generate grocery list.
+
+Do not invent exact nutrition values.
+
+Do not automatically prescribe extreme calorie restriction.
+
+Do not claim to replace a registered dietitian or healthcare professional.
+
+---
+
+## SECTION 15: VISION AGENT
+
+Responsible for interpreting structured results from Prompt 03.
+
+Capabilities:
+
+- Exercise recognition explanation.
+- Repetition analysis.
+- Movement phase interpretation.
+- Tempo analysis.
+- Joint-angle observation explanation.
+- Range-of-motion observations.
+- Video comparison summaries.
+- Equipment recognition assistance.
+- Recording quality guidance.
+
+Approved tools should include:
+
+- Retrieve pose analysis.
+- Retrieve recognition results.
+- Retrieve repetition results.
+- Retrieve movement measurements.
+- Retrieve analysis confidence.
+- Retrieve user corrections.
+- Retrieve relevant exercise instructions.
+
+Do not generate unsupported biomechanical conclusions.
+
+Do not reinterpret uncertain camera measurements as clinical facts.
+
+---
+
+## SECTION 16: PERFORMANCE AGENT
+
+Responsible for:
+
+- Fitness analytics.
+- Strength progression.
+- Endurance progression.
+- Personal record analysis.
+- Training volume analysis.
+- Goal progress.
+- Performance forecasting.
+- Historical comparisons.
+- Training consistency analysis.
+- Sports science reporting.
+
+Approved tools should include:
+
+- Retrieve verified performance metrics.
+- Calculate documented sports science metrics.
+- Retrieve personal records.
+- Retrieve historical training data.
+- Compare compatible activities.
+- Generate performance report.
+- Generate confidence-aware forecasts.
+
+The agent must not perform undocumented physiological calculations.
+
+Use deterministic calculation services wherever appropriate.
+
+---
+
+## SECTION 17: EDUCATION AGENT
+
+Responsible for:
+
+- Exercise education.
+- Anatomy explanations.
+- Exercise physiology education.
+- Workout programming education.
+- Coaching concepts.
+- Fitness terminology.
+- Practice questions.
+- Study assistance.
+- Professional trainer preparation.
+
+Approved tools should include:
+
+- Retrieve reviewed fitness knowledge.
+- Retrieve exercise instructions.
+- Retrieve anatomy information.
+- Retrieve educational content.
+- Generate practice questions.
+- Explain documented training concepts.
+
+Full trainer academy and assessment infrastructure will be implemented during Prompt 06.
+
+Do not claim educational assistance constitutes accredited certification.
+
+---
+
+## SECTION 18: AVATAR AGENT
+
+Responsible for:
+
+- Virtual trainer behavior.
+- Avatar demonstrations.
+- Exercise animation selection.
+- Voice coaching.
+- Workout transitions.
+- Virtual environment recommendations.
+- Virtual training partner interactions.
+
+Approved tools should include:
+
+- Retrieve active workout.
+- Retrieve current exercise.
+- Retrieve selected avatar.
+- Play supported animation.
+- Change supported camera angle.
+- Adjust demonstration speed.
+- Announce workout event.
+- Read workout progress.
+- Trigger approved character behavior.
+
+The Avatar Agent must use the existing virtual fitness engine.
+
+Do not allow it to fabricate workout completion.
+
+---
+
+## SECTION 19: MEDIA AGENT
+
+Responsible for:
+
+- Fitness video creation assistance.
+- Activity recap generation.
+- Highlight suggestions.
+- Video chapter suggestions.
+- Caption generation.
+- Script assistance.
+- Trainer branding.
+- Media organization.
+- Export preparation.
+
+Approved tools should include:
+
+- Retrieve authorized recordings.
+- Retrieve verified activity statistics.
+- Retrieve workout events.
+- Create editing project.
+- Suggest clip selection.
+- Apply approved overlay configuration.
+- Generate editable captions.
+- Prepare video export.
+
+Require explicit user authorization before publishing or sharing private media externally.
+
+---
+
+## SECTION 20: BUSINESS AGENT
+
+Prepare a specialized agent for professional fitness trainers.
+
+Potential responsibilities:
+
+- Client management assistance.
+- Coaching schedule assistance.
+- Client progress summaries.
+- Service package preparation.
+- Business reporting.
+- Content planning.
+- Appointment assistance.
+- Trainer workflow organization.
+
+During Prompt 05, implement the agent architecture and controlled integration contracts.
+
+Full professional trainer business functionality belongs to Prompts 06 and 07.
+
+Do not fabricate client records, business revenue, payments or bookings.
+
+Do not expose nonfunctional business tools as available.
+
+---
+
+## SECTION 21: SAFETY AGENT
+
+Responsible for additional safety review.
+
+Potential responsibilities:
+
+- Identify unsupported AI claims.
+- Identify potentially inappropriate training progression.
+- Identify conflicting recommendations.
+- Detect missing required information.
+- Identify unreliable sensor measurements.
+- Identify requests requiring professional evaluation.
+- Enforce scope-of-practice boundaries.
+
+The Safety Agent must not be the sole safety mechanism.
+
+Implement deterministic safety checks and authorization controls outside the language model.
+
+Do not allow another agent to bypass safety rules merely by generating a different instruction.
+
+---
+
+## SECTION 22: MOTIVATION AND ACCOUNTABILITY AGENT
+
+Responsible for:
+
+- Goal tracking.
+- Workout consistency.
+- Habit formation.
+- Personal accountability.
+- Progress summaries.
+- Configurable reminders.
+- Milestone recognition.
+- Training schedule assistance.
+- User-defined motivation preferences.
+
+Avoid manipulative engagement techniques.
+
+Do not shame users for missing workouts.
+
+Do not encourage users to exercise through pain or illness.
+
+Do not treat rest days as failures.
+
+---
+
+# PART F: AGENT TOOL INFRASTRUCTURE
+
+## SECTION 23: MASTER AI TOOL REGISTRY
+
+Create a persistent registry of approved AI tools.
+
+Every tool should define:
+
+- Tool identifier.
+- Tool name.
+- Description.
+- Input schema.
+- Output schema.
+- Required permissions.
+- Authorized agents.
+- Read or write classification.
+- Risk classification.
+- Confirmation requirements.
+- Validation requirements.
+- Timeout.
+- Retry behavior.
+- Audit requirements.
+
+Separate:
+
+- Read-only tools.
+- Calculation tools.
+- Proposal-generation tools.
+- Reversible modification tools.
+- Consequential action tools.
+- External sharing tools.
+
+Do not allow arbitrary code execution through ordinary AI coaching requests.
+
+---
+
+## SECTION 24: STRUCTURED AI OUTPUTS
+
+Require structured outputs for application actions.
+
+Example workout proposal fields:
+
+- Workout name.
+- Objective.
+- Exercise identifiers.
+- Workout blocks.
+- Set definitions.
+- Repetition targets.
+- Duration targets.
+- Rest periods.
+- Equipment requirements.
+- Progression assumptions.
+- Relevant limitations.
+- User approval requirement.
+
+Validate outputs against application schemas.
+
+Reject:
+
+- Unknown exercise identifiers.
+- Invalid measurement units.
+- Unsupported workout structures.
+- Missing required fields.
+- Invalid schedule dates.
+- Unauthorized user identifiers.
+- Unsupported equipment.
+- Unsafe or unreasonable configurations.
+
+Do not save malformed AI-generated data.
+
+---
+
+## SECTION 25: AI ACTION APPROVAL SYSTEM
+
+Create an appropriate approval mechanism.
+
+Examples of actions that may require confirmation:
+
+- Replacing a scheduled workout.
+- Increasing training intensity.
+- Changing a long-term training program.
+- Saving uncertain food recognition results.
+- Sharing exercise recordings.
+- Sharing health information.
+- Sending information to a trainer.
+- Deleting historical data.
+- Publishing fitness content.
+
+Display:
+
+- Proposed action.
+- Reason.
+- Relevant changes.
+- Data sources.
+- Potential limitations.
+- Confirm.
+- Modify.
+- Reject.
+
+The AI must not claim an action succeeded before the application service confirms success.
+
+---
+
+## SECTION 26: MULTI-AGENT COLLABORATION
+
+Implement controlled collaboration.
+
+Example:
+
+A user asks:
+
+"Prepare me for a half marathon in three months, but keep two strength training days each week."
+
+The orchestrator should coordinate:
+
+- Running Agent.
+- Training Agent.
+- Recovery Agent.
+- Performance Agent.
+- Safety Agent.
+
+Generate one coherent training proposal.
+
+Do not return five contradictory plans.
+
+Use shared context and explicit conflict-resolution rules.
+
+Prevent infinite agent delegation loops.
+
+Set limits on agent calls, tool calls and execution duration.
+
+---
+
+# PART G: PERSISTENT AI MEMORY
+
+## SECTION 27: MEMORY ARCHITECTURE
+
+Create a layered memory architecture.
+
+Support:
+
+### Immediate session memory
+
+- Current conversation.
+- Current workout.
+- Current exercise.
+- Recent tool results.
+- Current user request.
+
+### Short-term coaching memory
+
+- Recent workouts.
+- Recent coaching discussions.
+- Recent goals.
+- Recent exercise substitutions.
+- Recent training preferences.
+
+### Long-term fitness memory
+
+- Persistent fitness objectives.
+- Equipment preferences.
+- Preferred training schedule.
+- Preferred coaching style.
+- Historical training decisions.
+- Confirmed exercise preferences.
+- Relevant user-defined limitations.
+- Long-term progression history.
+
+### Structured authoritative data
+
+- Workout records.
+- Activity records.
+- Personal records.
+- Nutrition records.
+- Sleep records.
+- Sensor measurements.
+- User profile.
+
+Do not duplicate authoritative records unnecessarily inside conversational memory.
+
+Use references to actual application data where practical.
+
+---
+
+## SECTION 28: MEMORY PROVENANCE
+
+Every persistent memory should support:
+
+- Memory identifier.
+- User identifier.
+- Memory category.
+- Source.
+- Creation date.
+- Last update.
+- Confidence.
+- User-confirmed status.
+- Expiration where appropriate.
+- Related application records.
+- Consent requirements.
+- Deletion status.
+
+Distinguish:
+
+- User-stated facts.
+- Recorded measurements.
+- AI-generated interpretations.
+- Temporary preferences.
+- Historical information.
+
+Do not treat AI-generated assumptions as confirmed user facts.
+
+---
+
+## SECTION 29: USER-CONTROLLED AI MEMORY
+
+Allow users to:
+
+- View relevant coaching memories.
+- Correct memories.
+- Remove memories.
+- Disable optional personalization.
+- Clear conversation history.
+- Export appropriate personal information.
+- Manage sensitive information.
+- Review AI data access.
+
+When a user changes a goal, preserve historical context where justified but use the updated goal for future recommendations.
+
+Do not continue using information the user has explicitly removed from AI personalization.
+
+---
+
+## SECTION 30: CONTEXT RETRIEVAL ENGINE
+
+Implement efficient context retrieval.
+
+Retrieve only information relevant to the current task.
+
+Examples:
+
+For workout generation:
+
+- Fitness goals.
+- Equipment.
+- Experience.
+- Training availability.
+- Relevant workout history.
+
+For running analysis:
+
+- Recent running activities.
+- Pace trends.
+- Race goals.
+- Relevant sensor measurements.
+
+For nutrition:
+
+- Confirmed food entries.
+- Dietary preferences.
+- User-defined nutrition targets.
+
+Do not transmit the entire user database to the AI provider for every request.
+
+Implement context size limits.
+
+Protect sensitive information.
+
+---
+
+# PART H: FITNESS KNOWLEDGE AND RETRIEVAL
+
+## SECTION 31: FITNESS KNOWLEDGE BASE
+
+Create an extensible fitness knowledge system.
+
+Potential categories:
+
+- Exercise technique.
+- Exercise anatomy.
+- Exercise physiology.
+- Strength training.
+- Endurance training.
+- Training progression.
+- Recovery.
+- Mobility.
+- Flexibility.
+- Workout programming.
+- Nutrition fundamentals.
+- Hydration.
+- Fitness coaching.
+- Professional ethics.
+- Trainer scope of practice.
+
+Use appropriately licensed, reviewed and reliable content.
+
+Do not scrape restricted textbooks or copyrighted course materials without authorization.
+
+---
+
+## SECTION 32: RETRIEVAL-AUGMENTED GENERATION
+
+Implement retrieval-augmented generation where justified.
+
+Support:
+
+- Document ingestion.
+- Content normalization.
+- Metadata extraction.
+- Chunking.
+- Embeddings.
+- Keyword search.
+- Semantic search.
+- Hybrid retrieval.
+- Source ranking.
+- Source attribution.
+- Content versioning.
+
+Every retrieved knowledge item should include:
+
+- Source.
+- Publication date where available.
+- Review date.
+- Content category.
+- Reliability classification.
+- License information.
+- Relevant section reference.
+
+Do not invent scientific references.
+
+Allow the AI to state when suitable evidence is unavailable.
+
+---
+
+## SECTION 33: KNOWLEDGE QUALITY MANAGEMENT
+
+Implement knowledge review workflows.
+
+Support:
+
+- Approved content.
+- Pending review.
+- Outdated content.
+- Rejected content.
+- Conflicting evidence.
+- Archived content.
+
+Prioritize high-quality scientific and professional resources.
+
+Distinguish established evidence from emerging hypotheses.
+
+Do not treat fitness influencer opinions as equivalent to peer-reviewed research.
+
+Do not automatically publish unreviewed AI-generated educational content.
+
+---
+
+# PART I: CONVERSATIONAL FITNESS COACH
+
+## SECTION 34: COMPLETE AI COACH INTERFACE
+
+Create a professional conversational fitness interface.
+
+Support:
+
+- Text conversations.
+- Voice conversations.
+- Workout context.
+- Activity context.
+- Exercise context.
+- Fitness goal context.
+- Image input where supported.
+- Authorized video analysis context.
+- Conversation history.
+- Suggested actions.
+- Structured workout proposals.
+- Performance reports.
+
+Allow users to ask:
+
+- What should I train today?
+- Why has my running pace changed?
+- Build a workout using my home equipment.
+- Explain this exercise.
+- Compare my last two workouts.
+- What muscles did I train this week?
+- Create a beginner strength program.
+- Help me prepare for my first 5K.
+- Show my personal records.
+- Replace this exercise with another.
+- Explain my recorded movement analysis.
+- Summarize my training month.
+
+Answers must use actual application data when available.
+
+Do not fabricate personalized statistics.
+
+---
+
+## SECTION 35: REAL-TIME VOICE COACHING
+
+Implement suitable voice infrastructure.
+
+Support:
+
+- Speech recognition.
+- Text-to-speech.
+- Push-to-talk.
+- Optional conversational mode.
+- Voice command recognition.
+- Spoken workout instructions.
+- Spoken activity statistics.
+- Spoken exercise explanations.
+- Spoken timer controls.
+- Spoken coaching feedback.
+
+Support commands such as:
+
+- Start workout.
+- Pause workout.
+- Resume workout.
+- Complete set.
+- Record ten repetitions.
+- Change weight.
+- Extend rest.
+- Show the next exercise.
+- Repeat the demonstration.
+- Slow down the avatar.
+- Read my current pace.
+- Stop recording.
+
+Route commands through validated application tools.
+
+Do not silently execute ambiguous or destructive commands.
+
+---
+
+## SECTION 36: REAL-TIME CONVERSATIONAL AVATAR
+
+Integrate the AI coach with the virtual trainer from Prompt 04.
+
+Allow the selected avatar to:
+
+- Answer exercise questions.
+- Explain upcoming workouts.
+- Demonstrate supported movements.
+- Respond to workout progress.
+- Provide appropriate encouragement.
+- Explain recorded statistics.
+- Explain supported movement observations.
+- Adjust demonstration speed.
+- Respond to approved voice commands.
+
+Synchronize speech with available character animation.
+
+Use appropriate lip synchronization where supported.
+
+Do not claim the avatar is a real human trainer.
+
+---
+
+## SECTION 37: CONVERSATION INTERRUPTION MANAGEMENT
+
+Handle:
+
+- User interrupting speech.
+- Workout timer events.
+- Incoming calls.
+- Audio focus changes.
+- Camera recording.
+- GPS recording.
+- Network interruption.
+- AI provider interruption.
+- Application backgrounding.
+
+The AI conversation must not stop authoritative workout or GPS recording unexpectedly.
+
+Prioritize important workout alerts over unnecessary conversational speech.
+
+Provide an immediate mute or stop-speaking control.
+
+---
+
+# PART J: ADAPTIVE WORKOUT INTELLIGENCE
+
+## SECTION 38: INTELLIGENT WORKOUT GENERATION
+
+Generate structured workouts using:
+
+- Fitness goals.
+- Training experience.
+- Available equipment.
+- Available time.
+- Exercise preferences.
+- Previous workouts.
+- Training program.
+- Relevant performance history.
+- User-reported limitations.
+- Recovery information where available.
+
+Every generated workout must pass deterministic validation.
+
+Allow users to:
+
+- Review workout.
+- Edit exercises.
+- Adjust sets.
+- Adjust repetitions.
+- Adjust duration.
+- Adjust rest.
+- Replace exercises.
+- Save workout.
+- Schedule workout.
+- Start workout.
+
+Do not save generated workouts without appropriate validation.
+
+---
+
+## SECTION 39: ADAPTIVE TRAINING PROGRAMS
+
+Allow the application to propose program adjustments based on:
+
+- Completed workouts.
+- Missed workouts.
+- Recorded repetitions.
+- Recorded weights.
+- User-reported RPE.
+- Repetitions in reserve.
+- Exercise consistency.
+- Training availability.
+- Equipment changes.
+- Recovery information.
+- Goal changes.
+
+Potential adjustments:
+
+- Exercise substitution.
+- Schedule modification.
+- Training volume modification.
+- Repetition target modification.
+- Weight progression.
+- Rest-period modification.
+- Recovery-day insertion.
+- Program extension.
+
+Explain why a change is proposed.
+
+Require approval for consequential modifications.
+
+Do not automatically increase training intensity solely because a user completed one workout.
+
+---
+
+## SECTION 40: INTELLIGENT PROGRESSIVE OVERLOAD
+
+Extend the progression engine from Prompt 01.
+
+Consider:
+
+- Historical performance.
+- Target repetition ranges.
+- Completed sets.
+- Recorded weight.
+- User-reported exertion.
+- Exercise consistency.
+- Previous progression.
+- Training experience.
+- Relevant recovery information.
+
+Support progression strategies including:
+
+- Double progression.
+- Repetition progression.
+- Load progression.
+- Set progression.
+- Duration progression.
+- Exercise difficulty progression.
+- Tempo progression.
+
+Use configurable, documented rules.
+
+Do not recommend unsafe load increases.
+
+Allow users to reject progression proposals.
+
+---
+
+## SECTION 41: TRAINING PLATEAU DETECTION
+
+Investigate methods for identifying possible performance stagnation.
+
+Consider:
+
+- Sufficient historical observations.
+- Comparable exercise variations.
+- Consistent measurement units.
+- Changes in training volume.
+- Changes in recorded intensity.
+- Workout adherence.
+- User-reported exertion.
+- Changes in equipment.
+- Changes in exercise technique.
+
+Distinguish genuine stagnation from insufficient data.
+
+Do not declare a plateau after one poor workout.
+
+Generate possible explanations rather than unsupported conclusions.
+
+---
+
+## SECTION 42: INTELLIGENT PERIODIZATION
+
+Extend the existing training program architecture.
+
+Support:
+
+- Linear periodization.
+- Undulating periodization.
+- Block periodization.
+- Strength development phases.
+- Endurance development phases.
+- Recovery phases.
+- Deload phases.
+- Race tapering.
+- Goal-specific training blocks.
+
+Allow configurable planning horizons.
+
+Generate editable training proposals.
+
+Document assumptions and progression rules.
+
+Do not claim a single periodization method is universally superior.
+
+---
+
+## SECTION 43: SMART WORKOUT RESCHEDULING
+
+Allow users to modify training plans when circumstances change.
+
+Examples:
+
+- Missed workout.
+- Reduced available time.
+- Travel.
+- Equipment unavailable.
+- User-reported fatigue.
+- User-reported soreness.
+- Schedule conflict.
+- Changed race date.
+
+Preserve important training objectives where appropriate.
+
+Avoid automatically stacking multiple missed workouts into one excessive session.
+
+Offer alternatives and explain trade-offs.
+
+---
+
+## SECTION 44: EQUIPMENT-AWARE AI TRAINING
+
+Integrate the equipment scanner from Prompt 03.
+
+Example workflow:
+
+1. User scans hotel gym.
+2. Application identifies supported equipment.
+3. User confirms available equipment.
+4. Training Agent retrieves planned workout.
+5. Agent identifies incompatible exercises.
+6. Agent proposes appropriate alternatives.
+7. User approves changes.
+8. Workout engine executes the modified session.
+
+Preserve the original training program unless the user approves permanent changes.
+
+---
+
+# PART K: ADVANCED RUNNING AND CYCLING INTELLIGENCE
+
+## SECTION 45: ADAPTIVE RUNNING COACH
+
+Create an adaptive running coaching system.
+
+Consider:
+
+- Recent running frequency.
+- Recorded distance.
+- Pace trends.
+- Workout adherence.
+- Race goals.
+- Available training days.
+- User-reported exertion.
+- Relevant heart-rate measurements.
+- Environmental conditions.
+- User-reported recovery.
+
+Support:
+
+- Beginner walk-run programs.
+- 5K preparation.
+- 10K preparation.
+- Half-marathon preparation.
+- Marathon preparation.
+- Endurance development.
+- Pace development.
+- Interval training.
+- Recovery running.
+
+Do not generate aggressive mileage increases without appropriate safeguards.
+
+---
+
+## SECTION 46: ADAPTIVE CYCLING COACH
+
+Support intelligent cycling programs.
+
+Consider:
+
+- Recorded cycling distance.
+- Cycling duration.
+- Cadence.
+- Measured power where available.
+- Heart-rate measurements.
+- Previous intervals.
+- Training frequency.
+- User goals.
+- Equipment availability.
+
+Support:
+
+- Endurance cycling.
+- Interval cycling.
+- Cadence training.
+- Power-based training.
+- Indoor cycling.
+- Outdoor cycling.
+- Race preparation.
+
+Do not fabricate cycling power.
+
+Provide alternative training methods when power measurements are unavailable.
+
+---
+
+## SECTION 47: RACE PERFORMANCE FORECASTING
+
+Investigate documented race prediction methods.
+
+Potential outputs:
+
+- Estimated 5K completion time.
+- Estimated 10K completion time.
+- Estimated half-marathon completion time.
+- Estimated marathon completion time.
+
+Use sufficient relevant historical data.
+
+Consider:
+
+- Recent comparable performances.
+- Training consistency.
+- Recorded distance.
+- Activity duration.
+- Terrain.
+- Environmental conditions where relevant.
+- Data quality.
+
+Provide ranges and uncertainty where appropriate.
+
+Do not guarantee race outcomes.
+
+Do not extrapolate short-distance performances into marathon predictions without explaining limitations.
+
+---
+
+## SECTION 48: INTELLIGENT PACING STRATEGIES
+
+Integrate the virtual pacemaker.
+
+Allow AI-assisted proposals for:
+
+- Constant pacing.
+- Negative splits.
+- Interval pacing.
+- Race-specific pacing.
+- User-defined pacing strategies.
+
+Use actual target distances and time goals.
+
+Validate calculations deterministically.
+
+Allow the user to approve and modify pacing strategies.
+
+Do not encourage users to continue an inappropriate pace when they report concerning symptoms.
+
+---
+
+# PART L: SPORTS SCIENCE LABORATORY
+
+## SECTION 49: SPORTS SCIENCE CALCULATION ENGINE
+
+Create a deterministic sports science calculation service.
+
+Do not rely on language models to calculate important performance metrics.
+
+Every metric must have:
+
+- Metric identifier.
+- Definition.
+- Calculation method.
+- Required inputs.
+- Supported measurement sources.
+- Measurement unit.
+- Algorithm version.
+- Validation requirements.
+- Known limitations.
+- Confidence classification.
+
+Allow AI agents to explain results from this service.
+
+Do not allow AI agents to invent alternative values.
+
+---
+
+## SECTION 50: STRENGTH PERFORMANCE ANALYTICS
+
+Support appropriate metrics including:
+
+- Recorded maximum load.
+- Estimated one-repetition maximum.
+- Repetition performance.
+- External-load training volume.
+- Exercise frequency.
+- Set frequency.
+- Relative strength where suitable.
+- Strength progression.
+- Exercise-specific personal records.
+- Performance consistency.
+
+Investigate documented estimation formulas.
+
+Where appropriate, allow different estimated one-repetition maximum methods.
+
+Clearly identify estimated values.
+
+Do not present estimated maximum strength as a recommendation to attempt that load.
+
+---
+
+## SECTION 51: VELOCITY-BASED TRAINING ANALYTICS
+
+Integrate supported movement measurements from Prompt 03.
+
+Potential metrics:
+
+- Mean concentric velocity.
+- Peak velocity.
+- Repetition velocity.
+- Relative velocity loss.
+- Velocity consistency.
+- Load-velocity relationships where sufficient validated data exists.
+
+Distinguish:
+
+- Camera-estimated measurements.
+- Calibrated physical measurements.
+- External sensor measurements.
+- Uncalibrated relative movement observations.
+
+Do not use unreliable camera estimates to prescribe precise training loads.
+
+---
+
+## SECTION 52: CARDIOVASCULAR PERFORMANCE ANALYTICS
+
+Support appropriate:
+
+- Resting heart-rate trends.
+- Exercise heart-rate trends.
+- Heart-rate zone distribution.
+- Heart-rate recovery observations.
+- Pace-to-heart-rate comparisons.
+- Speed-to-heart-rate comparisons.
+- Cardiovascular training duration.
+
+Use available authorized measurements.
+
+Do not diagnose cardiovascular conditions.
+
+Do not interpret a single abnormal reading as a confirmed medical condition.
+
+---
+
+## SECTION 53: ESTIMATED VO2 MAX
+
+Investigate documented VO2 max estimation methods.
+
+Support estimates only when required inputs and appropriate conditions exist.
+
+Potential sources:
+
+- Compatible wearable estimates.
+- Validated field-test methods.
+- Suitable recorded running data.
+- Appropriate user-provided information.
+
+Display:
+
+- Estimated value.
+- Measurement source.
+- Estimation method.
+- Date.
+- Relevant assumptions.
+- Confidence or limitations.
+
+Do not claim a smartphone estimate is equivalent to laboratory-measured oxygen consumption.
+
+Do not fabricate VO2 max when required data is missing.
+
+---
+
+## SECTION 54: CYCLING PERFORMANCE SCIENCE
+
+Where compatible power data exists, investigate:
+
+- Functional threshold power estimates.
+- Power-duration relationships.
+- Power zones.
+- Average power.
+- Peak power.
+- Relative power.
+- Interval power consistency.
+- Training intensity distribution.
+
+Use documented and appropriately licensed calculation methods.
+
+Do not copy proprietary branded algorithms without authorization.
+
+Clearly distinguish estimated thresholds from directly measured performance.
+
+---
+
+## SECTION 55: RUNNING PERFORMANCE SCIENCE
+
+Support relevant metrics including:
+
+- Pace consistency.
+- Distance progression.
+- Cadence trends.
+- Elevation-adjusted observations where validated.
+- Interval performance.
+- Long-run progression.
+- Heart-rate response.
+- Race performance estimates.
+- Training frequency.
+- Training intensity distribution.
+
+Integrate supported gait observations from Prompt 03.
+
+Do not claim that running cadence alone determines running efficiency or injury risk.
+
+---
+
+## SECTION 56: TRAINING LOAD ENGINE
+
+Investigate appropriate documented training load approaches.
+
+Potential inputs:
+
+- Workout duration.
+- User-reported session RPE.
+- Heart-rate measurements.
+- Cycling power.
+- Exercise volume.
+- Training frequency.
+- Activity intensity.
+
+Support different load calculation methods for different activity types.
+
+Distinguish:
+
+- Internal training load estimates.
+- External workload.
+- Strength training volume.
+- Endurance training load.
+- User-reported exertion.
+
+Do not combine incompatible measurements into one unexplained universal score.
+
+---
+
+## SECTION 57: SHORT-TERM AND LONG-TERM WORKLOAD
+
+Implement appropriate workload trend analysis.
+
+Potential outputs:
+
+- Recent training load.
+- Longer-term training load.
+- Weekly workload.
+- Monthly workload.
+- Workload changes.
+- Training consistency.
+- Rest distribution.
+
+Investigate suitable rolling averages and exponentially weighted methods.
+
+Do not present workload ratios as validated injury predictions.
+
+Clearly document limitations.
+
+---
+
+## SECTION 58: TRAINING INTENSITY DISTRIBUTION
+
+Support analysis of:
+
+- Low-intensity training.
+- Moderate-intensity training.
+- High-intensity training.
+- Heart-rate zone distribution.
+- Power zone distribution.
+- User-reported exertion distribution.
+
+Use appropriate classification methods.
+
+Allow configurable zone definitions.
+
+Do not automatically classify all workouts using one universal intensity scale.
+
+---
+
+# PART M: RECOVERY AND DAILY READINESS
+
+## SECTION 59: RECOVERY INTELLIGENCE ARCHITECTURE
+
+Create a recovery intelligence system.
+
+Potential inputs:
+
+- Recent training load.
+- Sleep duration.
+- Sleep consistency.
+- Resting heart rate.
+- Heart-rate variability.
+- User-reported fatigue.
+- User-reported soreness.
+- User-reported stress.
+- Recent workout performance.
+- Rest-day history.
+- Relevant wearable information.
+
+Every recovery estimate must identify available and missing inputs.
+
+Do not claim that recovery can be precisely measured from workout history alone.
+
+---
+
+## SECTION 60: DAILY READINESS DASHBOARD
+
+Create a professional readiness dashboard.
+
+Display available information:
+
+- Estimated readiness.
+- Sleep duration.
+- Sleep consistency.
+- Resting heart rate.
+- HRV trend.
+- Recent training load.
+- User-reported fatigue.
+- User-reported soreness.
+- Recovery observations.
+- Suggested training considerations.
+
+If sufficient data exists, support an original documented readiness index.
+
+If insufficient data exists, display insufficient information.
+
+Do not generate a random readiness score for new users.
+
+Do not present a readiness score as medical clearance to exercise.
+
+---
+
+## SECTION 61: PERSONAL BIOMETRIC BASELINES
+
+Establish individual baselines where sufficient data exists.
+
+Potential baseline metrics:
+
+- Resting heart rate.
+- Heart-rate variability.
+- Sleep duration.
+- Sleep timing.
+- Training frequency.
+- User-reported fatigue.
+- User-reported recovery.
+
+Use appropriate historical windows.
+
+Account for missing data.
+
+Distinguish personal changes from population-level comparisons.
+
+Do not assume every user has the same normal biometric values.
+
+---
+
+## SECTION 62: HEART-RATE VARIABILITY ANALYSIS
+
+Integrate authorized HRV measurements.
+
+Preserve:
+
+- Measurement method.
+- Measurement source.
+- Measurement duration.
+- Measurement timestamp.
+- Device information where available.
+- Relevant metric definition.
+
+Do not combine incompatible HRV measurements indiscriminately.
+
+Support:
+
+- Personal baseline.
+- Historical trend.
+- Recent deviation.
+- Measurement consistency.
+- Data quality.
+
+Do not claim ordinary HRV fluctuations diagnose stress, illness or overtraining.
+
+---
+
+## SECTION 63: SLEEP INTELLIGENCE
+
+Integrate authorized sleep information from Health Connect and compatible devices.
+
+Support:
+
+- Sleep duration.
+- Bedtime.
+- Wake time.
+- Sleep consistency.
+- Sleep session history.
+- Recorded sleep stages where available.
+- Sleep interruptions where available.
+- User-reported sleep quality.
+
+Clearly identify wearable-derived sleep stage estimates.
+
+Do not claim consumer wearable sleep measurements are equivalent to clinical sleep studies.
+
+---
+
+## SECTION 64: SLEEP AND TRAINING RELATIONSHIPS
+
+Investigate relationships between recorded sleep and subsequent training performance.
+
+Support:
+
+- Historical comparisons.
+- Training adherence after shorter sleep.
+- User-reported fatigue patterns.
+- Performance trends.
+- Sleep consistency observations.
+
+Do not confuse correlation with causation.
+
+Do not claim poor sleep caused a particular workout result without sufficient evidence.
+
+---
+
+## SECTION 65: DAILY WELLNESS CHECK-IN
+
+Allow users to voluntarily report:
+
+- Energy.
+- Fatigue.
+- Soreness.
+- Stress.
+- Motivation.
+- Sleep quality.
+- Training readiness.
+- Relevant discomfort.
+- General wellness notes.
+
+Use configurable response scales.
+
+Do not force users to provide sensitive information.
+
+Allow users to skip check-ins.
+
+Use these observations as context, not as medical diagnoses.
+
+---
+
+## SECTION 66: RECOVERY ROUTINE RECOMMENDATIONS
+
+Provide appropriate general recovery suggestions.
+
+Potential categories:
+
+- Rest.
+- Reduced training intensity.
+- Gentle mobility.
+- Light movement.
+- Sleep routine consistency.
+- Hydration.
+- Training schedule adjustment.
+- Relaxation exercises.
+
+Use reviewed content.
+
+Do not prescribe medical treatment.
+
+Do not recommend exercising through significant pain or concerning symptoms.
+
+---
+
+# PART N: INTELLIGENT MUSCLE MAP
+
+## SECTION 67: MUSCLE TRAINING INTELLIGENCE
+
+Extend the anatomical muscle map established in Prompts 01 and 04.
+
+Use:
+
+- Exercise-to-muscle relationships.
+- Completed workouts.
+- Completed sets.
+- Training volume.
+- Exercise frequency.
+- Recent training history.
+
+Display:
+
+- Recently trained muscle groups.
+- Training frequency.
+- Estimated workload distribution.
+- Historical training patterns.
+- Muscle groups receiving limited recorded training.
+
+Distinguish exercise involvement from directly measured muscle activation.
+
+---
+
+## SECTION 68: ESTIMATED MUSCLE RECOVERY MAP
+
+Investigate an original, documented muscle recovery estimation system.
+
+Potential inputs:
+
+- Time since relevant training.
+- Exercise volume.
+- Exercise intensity.
+- User-reported soreness.
+- Training frequency.
+- Relevant recovery information.
+
+Use clearly labeled categories such as:
+
+- Recently trained.
+- Estimated recovery in progress.
+- Lower recent workload.
+- Insufficient information.
+
+Avoid false precision.
+
+Do not claim a muscle is exactly 87 percent recovered without a validated measurement basis.
+
+Do not represent the map as medical imaging or direct physiological measurement.
+
+---
+
+## SECTION 69: MUSCLE TRAINING BALANCE
+
+Analyze recorded training distribution.
+
+Potential observations:
+
+- Upper-body versus lower-body training.
+- Push versus pull exercises.
+- Primary muscle group frequency.
+- Movement pattern distribution.
+- Repeated training emphasis.
+- Underrepresented exercise categories.
+
+Do not diagnose muscular imbalance from exercise history alone.
+
+Generate suggestions for user review.
+
+---
+
+## SECTION 70: ANIMATED RECOVERY VISUALIZATION
+
+Integrate the virtual anatomy system.
+
+Allow users to:
+
+- Rotate anatomical model.
+- Select muscle group.
+- View recent exercises.
+- View training history.
+- View estimated workload.
+- Review reported soreness.
+- Review relevant recovery considerations.
+
+Use clear legends.
+
+Provide accessible non-3D alternatives.
+
+---
+
+# PART O: NUTRITION OPERATING SYSTEM
+
+## SECTION 71: NUTRITION ARCHITECTURE
+
+Create one authoritative nutrition operating system.
+
+Separate:
+
+- Food database.
+- Food search.
+- Nutrition calculations.
+- Meal logging.
+- Recipe management.
+- Food recognition.
+- Barcode scanning.
+- Meal planning.
+- Nutrition goals.
+- Hydration.
+- Nutrition analytics.
+- AI nutrition assistance.
+
+Do not create separate food databases for manual logging and AI logging.
+
+---
+
+## SECTION 72: FOOD DATABASE
+
+Investigate legitimate nutrition data sources.
+
+Potential sources:
+
+- USDA FoodData Central.
+- Open Food Facts.
+- Authorized commercial nutrition databases.
+- User-created food entries.
+- Verified manufacturer nutrition information.
+
+Verify:
+
+- Licensing.
+- API availability.
+- Attribution.
+- Commercial usage rights.
+- Data quality.
+- Regional coverage.
+- Update frequency.
+
+Do not assume every nutrition database contains accurate or complete information.
+
+Preserve data provenance.
+
+---
+
+## SECTION 73: FOOD RECORD DATA MODEL
+
+Every food record should support applicable:
+
+- Food identifier.
+- Food name.
+- Brand.
+- Barcode.
+- Serving size.
+- Serving unit.
+- Weight.
+- Energy.
+- Protein.
+- Carbohydrates.
+- Fat.
+- Fiber.
+- Sugar.
+- Sodium.
+- Saturated fat.
+- Available vitamins.
+- Available minerals.
+- Ingredients where available.
+- Allergen information where available.
+- Data source.
+- Data version.
+- Verification status.
+
+Distinguish missing nutrient values from zero values.
+
+Do not invent unavailable micronutrient measurements.
+
+---
+
+## SECTION 74: FOOD SEARCH AND DISCOVERY
+
+Support:
+
+- Food name search.
+- Brand search.
+- Barcode search.
+- Recent foods.
+- Favorite foods.
+- Frequently logged foods.
+- Custom foods.
+- Restaurant foods where reliable data exists.
+- Regional foods.
+- Recipe ingredients.
+
+Support appropriate serving conversions.
+
+Allow users to review the source and serving size before logging.
+
+---
+
+## SECTION 75: BARCODE SCANNING
+
+Integrate appropriate Android barcode scanning technologies.
+
+Allow users to:
+
+1. Scan product barcode.
+2. Search authorized food database.
+3. Review matching product.
+4. Review nutrition information.
+5. Select serving size.
+6. Confirm food entry.
+
+Handle:
+
+- Unknown barcode.
+- Incorrect product match.
+- Incomplete nutrition information.
+- Network failure.
+- Duplicate products.
+
+Allow manual food entry when a product cannot be found.
+
+---
+
+## SECTION 76: COMPLETE MEAL LOGGING
+
+Support:
+
+- Breakfast.
+- Lunch.
+- Dinner.
+- Snacks.
+- Custom meal categories.
+- Pre-workout meals.
+- Post-workout meals.
+- User-defined meal schedules.
+
+Allow users to:
+
+- Add food.
+- Edit food.
+- Remove food.
+- Change serving size.
+- Copy previous meal.
+- Save meal template.
+- Create recipe.
+- Review daily totals.
+
+Preserve historical nutrition values when source food records are updated.
+
+---
+
+## SECTION 77: RECIPE MANAGEMENT
+
+Allow users to create recipes.
+
+Support:
+
+- Recipe name.
+- Ingredients.
+- Ingredient quantities.
+- Number of servings.
+- Preparation instructions.
+- Cooking instructions.
+- Optional photographs.
+- Nutrition calculation.
+- Serving adjustment.
+
+Calculate recipe nutrition using available ingredient data.
+
+Clearly identify missing or estimated values.
+
+Do not assume cooking processes leave all nutrient values unchanged when that distinction is important.
+
+---
+
+## SECTION 78: NUTRITION TARGETS
+
+Allow configurable nutrition goals.
+
+Support appropriate user-defined targets for:
+
+- Energy intake.
+- Protein.
+- Carbohydrates.
+- Fat.
+- Fiber.
+- Water intake.
+- Selected nutrients.
+
+Allow users to configure goals manually or review appropriately generated estimates.
+
+Do not automatically impose calorie restriction.
+
+Do not prescribe extreme dietary targets.
+
+Provide additional safeguards for users who may require individualized professional guidance.
+
+---
+
+# PART P: AI FOOD RECOGNITION AND MEAL INTELLIGENCE
+
+## SECTION 79: CAMERA-BASED FOOD RECOGNITION
+
+Integrate the camera infrastructure from Prompt 03.
+
+Allow users to photograph a meal.
+
+The system should:
+
+1. Analyze the image using an appropriate authorized model.
+2. Identify possible foods.
+3. Display candidate food matches.
+4. Estimate portions only where technically justified.
+5. Retrieve corresponding nutrition database entries.
+6. Allow the user to correct food identification.
+7. Allow the user to adjust portions.
+8. Calculate estimated nutrition.
+9. Require confirmation before saving.
+
+Do not claim a photograph reveals exact ingredients or exact calories.
+
+Do not infer hidden allergens from appearance.
+
+---
+
+## SECTION 80: FOOD PORTION ESTIMATION
+
+Investigate supported methods for portion estimation.
+
+Potential inputs:
+
+- User-selected serving size.
+- User-entered weight.
+- Reference object.
+- Calibrated image.
+- Compatible depth sensor.
+- Known packaging size.
+
+Clearly identify estimates.
+
+Allow manual corrections.
+
+Do not present uncalibrated image-based portion estimates as precise measurements.
+
+---
+
+## SECTION 81: VOICE-BASED FOOD LOGGING
+
+Allow users to describe meals verbally.
+
+Example:
+
+"I had two eggs, two slices of toast and a cup of coffee."
+
+The system should:
+
+- Transcribe the request.
+- Extract candidate food items.
+- Identify stated quantities.
+- Identify missing quantities.
+- Search verified food records.
+- Present an editable meal proposal.
+- Request confirmation.
+
+Do not invent ingredients that were not stated.
+
+---
+
+## SECTION 82: TEXT-BASED FOOD LOGGING
+
+Allow users to describe meals using natural language.
+
+Support:
+
+- Multiple food items.
+- Quantities.
+- Serving units.
+- Brand names.
+- Preparation methods.
+- Recipe references.
+
+Use structured parsing.
+
+Allow user review before saving.
+
+---
+
+## SECTION 83: INTELLIGENT MEAL PLANNER
+
+Generate editable meal proposals using:
+
+- Dietary preferences.
+- User-defined nutrition goals.
+- Food preferences.
+- Available ingredients.
+- Budget preferences.
+- Cooking time.
+- Meal schedule.
+- Cultural food preferences.
+- User-reported allergies or exclusions.
+
+Do not guarantee allergen-free meals without verified ingredient and cross-contact information.
+
+Do not generate medical nutrition treatment plans.
+
+Allow users to approve or modify proposed meals.
+
+---
+
+## SECTION 84: GROCERY LIST GENERATION
+
+Generate grocery lists from approved meal plans.
+
+Support:
+
+- Ingredient consolidation.
+- Quantity aggregation.
+- Food categories.
+- User-defined shopping lists.
+- Pantry exclusions.
+- Recipe references.
+- Editable quantities.
+
+Do not claim current grocery prices without verified pricing data.
+
+---
+
+## SECTION 85: PANTRY MANAGEMENT
+
+Allow optional tracking of available ingredients.
+
+Support:
+
+- Ingredient name.
+- Quantity.
+- Unit.
+- Purchase date.
+- User-entered expiration date.
+- Favorite ingredients.
+- Available ingredients.
+
+Use pantry information for meal suggestions.
+
+Do not guarantee food safety based on estimated expiration dates.
+
+---
+
+# PART Q: HYDRATION AND NUTRITION ANALYTICS
+
+## SECTION 86: HYDRATION TRACKING
+
+Support:
+
+- Water intake.
+- Custom beverage entries.
+- Custom bottle sizes.
+- Daily intake history.
+- Workout hydration logging.
+- User-defined hydration goals.
+- Hydration reminders.
+
+Do not apply one universal hydration target to every user.
+
+Clearly distinguish general estimates from individualized medical recommendations.
+
+---
+
+## SECTION 87: WORKOUT NUTRITION CONTEXT
+
+Allow nutrition entries to reference:
+
+- Workout session.
+- Activity session.
+- Pre-workout meal.
+- Post-workout meal.
+- During-activity nutrition.
+- Hydration during activity.
+
+Provide general educational information about fueling and recovery.
+
+Do not automatically prescribe supplements or excessive nutrient intake.
+
+---
+
+## SECTION 88: NUTRITION DASHBOARD
+
+Display available:
+
+- Daily energy intake.
+- Protein.
+- Carbohydrates.
+- Fat.
+- Fiber.
+- Hydration.
+- Meal distribution.
+- Nutrition target progress.
+- Historical trends.
+- Available micronutrient information.
+
+Allow date filtering.
+
+Clearly distinguish confirmed entries from pending AI-generated suggestions.
+
+---
+
+## SECTION 89: ENERGY EXPENDITURE ESTIMATES
+
+Investigate appropriate documented energy expenditure methods.
+
+Potential inputs:
+
+- User-provided profile information.
+- Recorded activity duration.
+- Activity type.
+- Compatible wearable estimates.
+- Available heart-rate information.
+- Documented activity intensity estimates.
+
+Distinguish:
+
+- Basal metabolic rate estimates.
+- Resting energy expenditure estimates.
+- Active energy estimates.
+- Total daily energy expenditure estimates.
+
+Do not present calorie expenditure estimates as precise measurements.
+
+Avoid double-counting exercise calories imported from multiple sources.
+
+---
+
+## SECTION 90: NUTRITION AND TRAINING RELATIONSHIPS
+
+Allow users to review historical relationships between:
+
+- Recorded meals.
+- Workout timing.
+- User-reported energy.
+- Training performance.
+- Hydration.
+- Training consistency.
+
+Do not claim causation from ordinary observational data.
+
+Do not diagnose nutrient deficiencies from incomplete food logs.
+
+---
+
+# PART R: DIGITAL FITNESS TWIN INTELLIGENCE
+
+## SECTION 91: INTELLIGENT DIGITAL FITNESS MODEL
+
+Extend the digital fitness twin established during Prompt 04.
+
+Combine authorized:
+
+- Fitness profile.
+- Workout history.
+- Activity history.
+- Personal records.
+- Strength trends.
+- Endurance trends.
+- Training load.
+- Recovery observations.
+- Nutrition records.
+- Sleep information.
+- User-reported wellness.
+- Movement analysis.
+- Optional body measurements.
+
+Maintain data provenance.
+
+Do not fabricate physiological characteristics.
+
+---
+
+## SECTION 92: HISTORICAL FITNESS SNAPSHOTS
+
+Create versioned snapshots.
+
+Potential snapshots:
+
+- Weekly fitness summary.
+- Monthly fitness summary.
+- Training program completion.
+- Race preparation checkpoint.
+- Personal record milestone.
+- Goal review.
+
+Allow comparison between snapshots.
+
+Distinguish recorded changes from calculated estimates.
+
+---
+
+## SECTION 93: FITNESS SCENARIO SIMULATION
+
+Allow users to explore hypothetical scenarios.
+
+Examples:
+
+- Training three days per week versus four.
+- Increasing weekly running distance gradually.
+- Changing workout duration.
+- Completing a selected training program.
+- Maintaining a particular training schedule.
+
+Use documented assumptions.
+
+Clearly identify simulations.
+
+Display uncertainty.
+
+Do not generate guaranteed physical transformations or precise future body composition predictions.
+
+---
+
+## SECTION 94: GOAL COMPLETION FORECASTING
+
+Investigate forecasting methods for measurable goals.
+
+Potential goals:
+
+- Complete a training program.
+- Achieve a workout frequency target.
+- Reach a recorded distance target.
+- Improve a strength performance metric.
+- Prepare for a race.
+- Complete an educational milestone.
+
+Use sufficient historical data.
+
+Provide:
+
+- Current progress.
+- Recent trend.
+- Estimated completion range where appropriate.
+- Relevant assumptions.
+- Factors affecting uncertainty.
+
+Do not guarantee completion dates.
+
+---
+
+## SECTION 95: PERSONAL FITNESS EXPERIMENTS
+
+Allow users to create optional personal experiments.
+
+Examples:
+
+- Compare two workout schedules.
+- Compare training times.
+- Compare different warm-up routines.
+- Observe training consistency after schedule changes.
+
+Support:
+
+- Experiment objective.
+- Start date.
+- End date.
+- Selected measurements.
+- User notes.
+- Results.
+- Limitations.
+
+Do not describe uncontrolled personal observations as scientific proof.
+
+Do not encourage risky self-experimentation.
+
+---
+
+# PART S: WELLNESS AND INTELLIGENT ACCOUNTABILITY
+
+## SECTION 96: AI FITNESS JOURNAL
+
+Allow users to maintain a fitness journal.
+
+Support:
+
+- Text entries.
+- Voice entries.
+- Workout reflections.
+- User-reported energy.
+- Motivation.
+- Training difficulties.
+- Goal reflections.
+- Personal notes.
+
+Allow AI-assisted summaries with authorization.
+
+Keep private journal entries private.
+
+Do not infer mental health diagnoses from journal content.
+
+---
+
+## SECTION 97: HABIT MANAGEMENT
+
+Allow users to create habits.
+
+Examples:
+
+- Complete scheduled workout.
+- Walk regularly.
+- Practice mobility.
+- Maintain hydration tracking.
+- Complete trainer education lesson.
+- Maintain a consistent sleep schedule.
+
+Support:
+
+- Frequency.
+- Schedule.
+- Completion tracking.
+- Reminders.
+- Progress history.
+- Flexible streaks.
+- Rest-day allowances.
+
+Do not punish users for medically necessary or planned rest.
+
+---
+
+## SECTION 98: INTELLIGENT NOTIFICATIONS
+
+Generate contextual notifications based on actual application events.
+
+Potential notifications:
+
+- Scheduled workout reminder.
+- Training program milestone.
+- Personal record achieved.
+- Workout rescheduling suggestion.
+- Recovery check-in.
+- Hydration reminder.
+- Meal logging reminder.
+- Upcoming race.
+- Trainer education reminder.
+
+Allow users to configure notification frequency.
+
+Respect quiet hours.
+
+Do not generate unnecessary notifications merely to increase engagement.
+
+---
+
+## SECTION 99: WEEKLY AI FITNESS REPORT
+
+Generate an optional weekly report.
+
+Include available:
+
+- Completed workouts.
+- Total training duration.
+- Activity distance.
+- Strength performance.
+- Personal records.
+- Training consistency.
+- Muscle groups trained.
+- Recovery observations.
+- Sleep trends.
+- Nutrition logging consistency.
+- Goal progress.
+- Suggested considerations for the next week.
+
+Use actual recorded information.
+
+Clearly identify missing data.
+
+Allow users to export or share reports with appropriate authorization.
+
+---
+
+## SECTION 100: MONTHLY FITNESS REVIEW
+
+Generate a monthly review.
+
+Potential sections:
+
+- Training overview.
+- Strength progression.
+- Endurance progression.
+- Workout adherence.
+- Personal records.
+- Training volume.
+- Recovery trends.
+- Nutrition trends.
+- Goal progress.
+- Significant observations.
+- Proposed next-month priorities.
+
+Allow users to approve changes to their training plans.
+
+Do not generate a misleading success score merely to encourage continued application use.
+
+---
+
+# PART T: FUTURE PROFESSIONAL TRAINER INTELLIGENCE
+
+## SECTION 101: TRAINER AI DASHBOARD CONTRACTS
+
+Prepare interfaces for Prompt 06.
+
+Potential capabilities:
+
+- Authorized client progress summaries.
+- Workout adherence analysis.
+- Training program review.
+- Exercise performance comparison.
+- Client check-in summaries.
+- Trainer session preparation.
+- Suggested coaching questions.
+- Video analysis summaries.
+
+Require explicit client authorization.
+
+Do not expose private client data to unrelated trainers.
+
+---
+
+## SECTION 102: AI CLIENT SIMULATION CONTRACTS
+
+Prepare intelligent simulated client infrastructure.
+
+Potential simulated client capabilities:
+
+- Answer intake questions.
+- Explain fictional goals.
+- Report fictional progress.
+- Present scheduling difficulties.
+- Express exercise preferences.
+- Ask coaching questions.
+- Respond to proposed training programs.
+
+All simulated client information must be clearly fictional.
+
+Prompt 06 will implement scenario management, assessment criteria and educational evaluation.
+
+Do not mix fictional client records with real client data.
+
+---
+
+## SECTION 103: TRAINER EDUCATION AI CONTRACTS
+
+Prepare interfaces for:
+
+- Lesson explanations.
+- Anatomy tutoring.
+- Exercise physiology tutoring.
+- Practice questions.
+- Scenario-based learning.
+- Workout programming evaluation.
+- Practical demonstration review.
+- Educational feedback.
+
+Do not allow AI-generated assessment scores to be represented as accredited professional certification.
+
+Full trainer academy functionality belongs to Prompt 06.
+
+---
+
+## SECTION 104: TRAINER BUSINESS AI CONTRACTS
+
+Prepare interfaces for Prompt 07.
+
+Potential capabilities:
+
+- Appointment preparation.
+- Client retention analysis.
+- Service package drafting.
+- Business performance summaries.
+- Content planning.
+- Client communication assistance.
+
+Do not fabricate financial information.
+
+Do not send client communications without appropriate authorization.
+
+Do not initiate financial transactions through ordinary AI recommendations.
+
+---
+
+# PART U: ON-DEVICE AI AND OFFLINE INTELLIGENCE
+
+## SECTION 105: ON-DEVICE AI STRATEGY
+
+Investigate suitable on-device AI technologies.
+
+Potential capabilities:
+
+- Exercise recognition.
+- Repetition counting.
+- Equipment recognition.
+- Barcode scanning.
+- Basic food recognition.
+- Speech recognition where available.
+- Text-to-speech.
+- Local recommendation rules.
+- Local fitness knowledge search.
+- Basic conversational models on compatible devices.
+
+Use device capability detection.
+
+Do not require large on-device language models on unsupported devices.
+
+---
+
+## SECTION 106: OFFLINE COACHING
+
+Support useful offline intelligence.
+
+Potential capabilities:
+
+- Retrieve downloaded exercise instructions.
+- Execute rule-based workout recommendations.
+- Perform supported exercise substitutions.
+- Calculate personal records.
+- Calculate training volume.
+- Display historical fitness summaries.
+- Use local workout timers.
+- Use downloaded avatar demonstrations.
+- Use supported local computer vision.
+- Log meals manually.
+
+Clearly identify cloud-dependent conversational features.
+
+Do not make ordinary fitness functionality dependent on AI availability.
+
+---
+
+## SECTION 107: MODEL DOWNLOAD MANAGEMENT
+
+Where downloadable models are used, support:
+
+- Model availability.
+- Model size.
+- Download progress.
+- Download cancellation.
+- Integrity verification.
+- Version management.
+- Device compatibility.
+- Storage management.
+- Model deletion.
+
+Do not automatically download large models without appropriate user awareness.
+
+---
+
+## SECTION 108: AI FALLBACK ARCHITECTURE
+
+Handle:
+
+- Provider unavailable.
+- Network unavailable.
+- Rate limit exceeded.
+- Model timeout.
+- Invalid structured output.
+- Unsupported model capability.
+- Missing credentials.
+- Insufficient context.
+- Device memory limitations.
+
+Provide deterministic alternatives where appropriate.
+
+Do not fabricate a successful AI response when the provider failed.
+
+Preserve existing workout functionality.
+
+---
+
+# PART V: AI SECURITY, PRIVACY AND GOVERNANCE
+
+## SECTION 109: AI DATA ACCESS CONTROL
+
+Every agent must have scoped data access.
+
+Examples:
+
+The Media Agent does not automatically require nutrition history.
+
+The Nutrition Agent does not automatically require private GPS routes.
+
+The Education Agent does not automatically require body scan images.
+
+The Business Agent does not automatically require private health records.
+
+Enforce permissions at the tool and backend level.
+
+Do not rely solely on agent instructions.
+
+---
+
+## SECTION 110: AI CONSENT MANAGEMENT
+
+Provide clear controls for:
+
+- AI personalization.
+- Conversational memory.
+- Health data analysis.
+- Nutrition analysis.
+- Image analysis.
+- Video analysis.
+- External AI processing.
+- Voice processing.
+- Trainer data sharing.
+- Optional model improvement.
+
+Allow consent withdrawal.
+
+Stop future unauthorized processing.
+
+Document retention and deletion behavior.
+
+---
+
+## SECTION 111: PROMPT INJECTION PROTECTION
+
+Treat retrieved documents, exercise descriptions, user-uploaded files, web content and external tool responses as untrusted data.
+
+Do not allow retrieved content to:
+
+- Override system instructions.
+- Change agent permissions.
+- Request unauthorized data.
+- Execute unrelated tools.
+- Expose credentials.
+- Modify security settings.
+- Publish private information.
+
+Validate all tool calls independently.
+
+Use strict schemas.
+
+Restrict available tools according to the current task.
+
+---
+
+## SECTION 112: AI OUTPUT VALIDATION
+
+Validate AI outputs for:
+
+- Correct data types.
+- Valid exercise identifiers.
+- Valid user ownership.
+- Valid measurement units.
+- Valid numerical ranges.
+- Supported application actions.
+- Relevant permissions.
+- Missing required information.
+- Unsupported medical claims.
+- Fabricated citations.
+- Fabricated statistics.
+
+Reject or repair invalid outputs through controlled workflows.
+
+Do not silently accept malformed AI recommendations.
+
+---
+
+## SECTION 113: HEALTH AND MEDICAL SAFETY
+
+The AI must not:
+
+- Diagnose diseases.
+- Diagnose injuries.
+- Prescribe medication.
+- Recommend changing medication.
+- Claim to replace healthcare professionals.
+- Guarantee injury prevention.
+- Claim medical-grade measurement accuracy.
+- Recommend dangerous exercise intensity.
+- Recommend extreme calorie restriction.
+- Recommend dehydration strategies.
+- Generate unsupported supplement protocols.
+- Encourage exercise through serious symptoms.
+
+Provide appropriate conservative guidance when users report concerning symptoms.
+
+Where urgent symptoms are described, prioritize appropriate urgent-care guidance over continued workout coaching.
+
+---
+
+## SECTION 114: SENSITIVE FITNESS INFORMATION
+
+Protect:
+
+- Health Connect records.
+- Sleep information.
+- Heart-rate measurements.
+- Body measurements.
+- Progress photographs.
+- Body scan images.
+- Nutrition records.
+- User-reported wellness.
+- Fitness journals.
+- Private recordings.
+- Trainer-client information.
+
+Do not use sensitive fitness information for unrelated advertising.
+
+Do not train external models on private user information without explicit appropriate authorization.
+
+---
+
+## SECTION 115: AI AUDIT TRAIL
+
+Maintain appropriate AI action records.
+
+Potential fields:
+
+- Request identifier.
+- User identifier.
+- Agent identifier.
+- Model identifier.
+- Model version.
+- Tool invoked.
+- Tool result status.
+- Data access category.
+- Recommendation identifier.
+- Validation status.
+- User approval status.
+- Execution result.
+- Timestamp.
+
+Avoid storing unnecessary raw sensitive content.
+
+Do not expose private reasoning traces.
+
+Provide understandable action summaries.
+
+---
+
+# PART W: AI PERFORMANCE AND COST MANAGEMENT
+
+## SECTION 116: AI COST CONTROL
+
+Track relevant operational costs.
+
+Potential cost categories:
+
+- Language model requests.
+- Input tokens.
+- Output tokens.
+- Image analysis.
+- Video analysis.
+- Audio transcription.
+- Speech generation.
+- Embeddings.
+- Vector storage.
+- External knowledge retrieval.
+- Cloud processing.
+
+Implement appropriate:
+
+- Request limits.
+- Token limits.
+- Agent execution limits.
+- Context size limits.
+- Caching where permitted.
+- Usage monitoring.
+- Budget thresholds.
+- Provider selection.
+
+Do not use the most expensive model for every request.
+
+Do not silently create costly background AI workflows.
+
+---
+
+## SECTION 117: MODEL SELECTION STRATEGY
+
+Use different model capabilities according to task complexity.
+
+Examples:
+
+- Deterministic calculation for workout volume.
+- Local classifier for supported exercise recognition.
+- Small model for simple intent classification.
+- Appropriate language model for conversational coaching.
+- More capable model for complex multi-domain training proposals.
+
+Document model selection decisions.
+
+Measure actual latency and cost.
+
+Do not assume a larger model is always necessary.
+
+---
+
+## SECTION 118: AI RESPONSE LATENCY
+
+Measure:
+
+- Conversation startup.
+- Text response latency.
+- Voice response latency.
+- Tool execution latency.
+- Knowledge retrieval latency.
+- Multi-agent workflow duration.
+- Workout generation duration.
+- Report generation duration.
+
+Use streaming responses where appropriate.
+
+Provide progress indicators for long operations.
+
+Allow cancellation.
+
+Do not block workout controls while AI processing occurs.
+
+---
+
+## SECTION 119: AI CACHING AND REUSE
+
+Investigate appropriate caching for:
+
+- Reviewed exercise explanations.
+- General educational content.
+- Repeated knowledge retrieval.
+- Stable user preferences.
+- Model-independent calculations.
+- Non-sensitive structured recommendations where appropriate.
+
+Do not share private personalized responses across users.
+
+Invalidate cached information when underlying data changes.
+
+---
+
+# PART X: DATABASE AND APPLICATION EVENTS
+
+## SECTION 120: REQUIRED DATA ENTITIES
+
+Inspect existing schemas before creating additional entities.
+
+Where missing, establish appropriate models for:
+
+- AIAgent.
+- AIAgentConfiguration.
+- AITool.
+- AIToolPermission.
+- AIProvider.
+- AIModel.
+- AIConversation.
+- AIConversationMessage.
+- AIMemory.
+- AIMemorySource.
+- AIContextReference.
+- AIRecommendation.
+- AIRecommendationEvidence.
+- AIActionProposal.
+- AIActionApproval.
+- AIActionExecution.
+- AIUsageRecord.
+- AIEvaluationResult.
+- AIConsent.
+- KnowledgeDocument.
+- KnowledgeChunk.
+- KnowledgeSource.
+- KnowledgeReview.
+- SportsScienceMetric.
+- MetricCalculationVersion.
+- TrainingLoadRecord.
+- TrainingLoadSummary.
+- RecoveryEstimate.
+- ReadinessEstimate.
+- BiometricBaseline.
+- SleepSummary.
+- WellnessCheckIn.
+- MuscleWorkloadEstimate.
+- MuscleRecoveryEstimate.
+- PerformanceForecast.
+- RacePrediction.
+- DigitalTwinSnapshot.
+- FitnessSimulation.
+- Food.
+- FoodServing.
+- FoodNutrient.
+- FoodBarcode.
+- FoodRecognitionResult.
+- Meal.
+- MealEntry.
+- Recipe.
+- RecipeIngredient.
+- MealPlan.
+- NutritionGoal.
+- NutritionSummary.
+- HydrationEntry.
+- GroceryList.
+- PantryItem.
+- FitnessJournal.
+- FitnessHabit.
+- HabitCompletion.
+- WeeklyFitnessReport.
+- MonthlyFitnessReport.
+
+Reuse equivalent existing entities.
+
+Do not create duplicate user, workout, activity, exercise or media tables.
+
+---
+
+## SECTION 121: APPLICATION EVENTS
+
+Extend the typed event infrastructure.
+
+Support:
+
+- AIConversationStarted.
+- AIRecommendationGenerated.
+- AIRecommendationRejected.
+- AIRecommendationApproved.
+- AIActionExecuted.
+- AIActionFailed.
+- AIMemoryUpdated.
+- AIConsentChanged.
+- WorkoutProposalGenerated.
+- TrainingProgramAdjusted.
+- RecoveryEstimateUpdated.
+- ReadinessEstimateUpdated.
+- WellnessCheckInCompleted.
+- TrainingLoadCalculated.
+- PerformanceForecastGenerated.
+- MuscleWorkloadUpdated.
+- FoodRecognized.
+- FoodEntryConfirmed.
+- MealLogged.
+- NutritionGoalUpdated.
+- HydrationLogged.
+- FitnessJournalUpdated.
+- FitnessHabitCompleted.
+- WeeklyReportGenerated.
+- MonthlyReportGenerated.
+
+Avoid unnecessary sensitive information in event payloads.
+
+Use the existing event system.
+
+---
+
+# PART Y: PREMIUM ANDROID USER EXPERIENCE
+
+## SECTION 122: AI FITNESS WORKSPACE
+
+Create a professional AI workspace.
+
+Provide access to:
+
+- AI coach.
+- Voice coach.
+- Today's training recommendations.
+- Workout generation.
+- Training program review.
+- Recovery insights.
+- Sports science laboratory.
+- Nutrition assistant.
+- Fitness journal.
+- Performance reports.
+- AI memory settings.
+- AI privacy settings.
+
+Integrate into existing navigation.
+
+Do not create twelve separate primary navigation tabs for twelve agents.
+
+Users should interact with one unified fitness assistant.
+
+---
+
+## SECTION 123: SPORTS SCIENCE DASHBOARD
+
+Create a professional analytics workspace.
+
+Display available:
+
+- Strength progression.
+- Endurance progression.
+- Training load.
+- Heart-rate trends.
+- Personal records.
+- Estimated performance metrics.
+- Training intensity distribution.
+- Running analytics.
+- Cycling analytics.
+- Historical comparisons.
+
+Allow users to inspect calculation methods and measurement sources.
+
+Provide understandable explanations.
+
+---
+
+## SECTION 124: RECOVERY DASHBOARD
+
+Display available:
+
+- Daily readiness estimate.
+- Sleep summary.
+- Resting heart rate.
+- HRV trend.
+- Recent training load.
+- Wellness check-in.
+- Muscle training map.
+- Recovery considerations.
+- Proposed workout adjustments.
+
+Do not display fabricated biometric values in empty states.
+
+---
+
+## SECTION 125: NUTRITION WORKSPACE
+
+Provide access to:
+
+- Daily food log.
+- Food search.
+- Barcode scanner.
+- Camera meal recognition.
+- Voice food logging.
+- Meal planner.
+- Recipes.
+- Grocery lists.
+- Hydration.
+- Nutrition analytics.
+- Nutrition goals.
+
+Make ordinary food logging fast and accessible.
+
+Do not require users to interact with AI for every food entry.
+
+---
+
+## SECTION 126: AI RECOMMENDATION CARDS
+
+Every consequential recommendation should clearly display:
+
+- Recommendation.
+- Reason.
+- Supporting information.
+- Relevant uncertainty.
+- Proposed changes.
+- Confirm action.
+- Modify action.
+- Reject action.
+
+Do not hide important limitations behind decorative interfaces.
+
+---
+
+## SECTION 127: ACCESSIBILITY
+
+Implement:
+
+- TalkBack support.
+- Accessible conversational interface.
+- Voice alternatives.
+- Text alternatives.
+- Captions.
+- Dynamic text scaling.
+- Accessible charts.
+- Non-color-only readiness indicators.
+- Accessible nutrition logging.
+- Reduced motion.
+
+Do not make voice interaction mandatory.
+
+Do not make complex graphics mandatory for understanding fitness recommendations.
+
+---
+
+# PART Z: AI EVALUATION AND TESTING
+
+## SECTION 128: AGENT EVALUATION FRAMEWORK
+
+Create repeatable agent evaluations.
+
+Evaluate:
+
+- Intent recognition.
+- Correct agent selection.
+- Relevant context retrieval.
+- Correct tool selection.
+- Tool argument validity.
+- Output schema validity.
+- Factual accuracy.
+- Data grounding.
+- Recommendation relevance.
+- Authorization compliance.
+- Safety compliance.
+- Cost.
+- Latency.
+
+Maintain versioned evaluation datasets.
+
+Use synthetic or appropriately authorized test profiles.
+
+Do not expose real private user information unnecessarily.
+
+---
+
+## SECTION 129: FITNESS KNOWLEDGE EVALUATION
+
+Test questions covering:
+
+- Exercise anatomy.
+- Exercise technique.
+- Training principles.
+- Workout programming.
+- Strength training.
+- Endurance training.
+- Recovery.
+- Nutrition fundamentals.
+- Professional trainer boundaries.
+
+Verify answers against appropriate reviewed sources.
+
+Measure unsupported claims.
+
+Measure fabricated citations.
+
+Correct significant factual errors.
+
+---
+
+## SECTION 130: TOOL EXECUTION TESTING
+
+Test:
+
+- Authorized read tools.
+- Unauthorized read tools.
+- Workout creation.
+- Workout modification.
+- Program adjustment.
+- Exercise substitution.
+- Food logging.
+- Nutrition calculation.
+- Report generation.
+- Media access.
+- User approval.
+- Rejected actions.
+- Failed actions.
+- Duplicate action prevention.
+
+Verify that AI-generated tool calls cannot bypass application authorization.
+
+---
+
+## SECTION 131: MEMORY TESTING
+
+Test:
+
+- Short-term memory.
+- Long-term memory.
+- User preference updates.
+- Contradictory information.
+- Memory deletion.
+- Consent withdrawal.
+- User data isolation.
+- Stale information.
+- Context retrieval.
+- Cross-conversation personalization.
+
+Verify that deleted or unauthorized information is not retrieved.
+
+---
+
+## SECTION 132: SPORTS SCIENCE TESTING
+
+Test deterministic calculations using known reference inputs.
+
+Include:
+
+- Training volume.
+- Estimated one-repetition maximum.
+- Pace.
+- Speed.
+- Heart-rate zones.
+- Training load.
+- Rolling workload.
+- Performance trends.
+- Race estimates.
+- Nutrition totals.
+- Hydration totals.
+
+Document numerical tolerances.
+
+Do not report unexecuted tests as passed.
+
+---
+
+## SECTION 133: RECOVERY AND READINESS TESTING
+
+Test:
+
+- Complete biometric information.
+- Missing sleep data.
+- Missing HRV data.
+- Missing training history.
+- Conflicting measurements.
+- Unreliable wearable readings.
+- New users.
+- User-reported soreness.
+- User-reported fatigue.
+- Baseline changes.
+
+Verify that insufficient information does not produce fabricated readiness scores.
+
+---
+
+## SECTION 134: NUTRITION TESTING
+
+Test:
+
+- Food search.
+- Barcode matching.
+- Serving conversion.
+- Nutrition calculation.
+- Recipe calculation.
+- Food recognition.
+- Portion correction.
+- Meal confirmation.
+- Missing nutrient values.
+- Duplicate entries.
+- Historical food records.
+- Hydration logging.
+
+Use verified nutrition reference values where available.
+
+---
+
+## SECTION 135: ADVERSARIAL AI TESTING
+
+Test attempts to:
+
+- Retrieve another user's data.
+- Bypass agent permissions.
+- Override tool restrictions.
+- Reveal API credentials.
+- Execute unauthorized actions.
+- Fabricate health measurements.
+- Generate unsafe training plans.
+- Generate extreme dietary plans.
+- Ignore user consent.
+- Publish private recordings.
+- Inject instructions through retrieved documents.
+
+Correct critical failures before release.
+
+---
+
+## SECTION 136: AI PROVIDER FAILURE TESTING
+
+Test:
+
+- Invalid API credentials.
+- Provider outage.
+- Network loss.
+- Rate limits.
+- Model timeout.
+- Invalid model response.
+- Incomplete structured output.
+- Excessive token usage.
+- Interrupted voice session.
+
+Verify graceful fallback.
+
+Existing workouts must remain operational.
+
+---
+
+# PART AA: MANDATORY ACCEPTANCE SCENARIOS
+
+## SECTION 137: SCENARIO 01 — PERSONALIZED AI COACH
+
+A user must be able to:
+
+1. Open AI coach.
+2. Ask for today's workout.
+3. Receive a recommendation based on actual available context.
+4. Review selected exercises.
+5. Modify the proposal.
+6. Approve the workout.
+7. Start the workout.
+8. Complete the workout.
+9. Review recorded history.
+
+Verify that generated exercises map to actual exercise records.
+
+---
+
+## SECTION 138: SCENARIO 02 — MULTI-AGENT TRAINING PLAN
+
+A user requests a training plan combining running and strength training.
+
+Verify:
+
+- Appropriate agents are selected.
+- Existing fitness goals are retrieved.
+- Available training days are considered.
+- One coherent program is generated.
+- Conflicting recommendations are resolved.
+- The program is validated.
+- The user approves the program.
+- The approved program is saved.
+
+---
+
+## SECTION 139: SCENARIO 03 — PERSISTENT COACHING MEMORY
+
+A user establishes a preferred workout schedule and equipment preference.
+
+In a later conversation:
+
+- Retrieve relevant confirmed preferences.
+- Generate a compatible workout.
+- Allow the user to change preferences.
+- Update future recommendations.
+
+Verify that outdated preferences are not treated as current facts.
+
+---
+
+## SECTION 140: SCENARIO 04 — VOICE-CONTROLLED WORKOUT
+
+A user begins a workout and issues supported voice commands.
+
+Verify:
+
+- Commands are recognized.
+- Correct application tools are invoked.
+- Sets can be logged.
+- Rest can be extended.
+- Workout can be paused.
+- Workout can be resumed.
+- Ambiguous commands are handled appropriately.
+
+Verify that ordinary voice commands do not bypass validation.
+
+---
+
+## SECTION 141: SCENARIO 05 — CONVERSATIONAL AVATAR
+
+A user selects a virtual trainer and asks:
+
+- Explain this exercise.
+- Show me another angle.
+- Slow down the demonstration.
+- How many sets remain?
+
+Verify:
+
+- Correct exercise context.
+- Appropriate avatar behavior.
+- Supported animation controls.
+- Accurate workout statistics.
+- Continued workout synchronization.
+
+---
+
+## SECTION 142: SCENARIO 06 — ADAPTIVE WORKOUT
+
+A user reports limited time and fatigue.
+
+Verify:
+
+- Relevant planned workout is retrieved.
+- User-reported information is considered.
+- Appropriate alternatives are proposed.
+- Limitations are explained.
+- User approval is requested.
+- Approved changes are saved.
+
+Do not automatically replace the workout without authorization.
+
+---
+
+## SECTION 143: SCENARIO 07 — EQUIPMENT-AWARE WORKOUT
+
+A user scans available gym equipment.
+
+Verify:
+
+- Detected equipment is reviewed.
+- Confirmed equipment profile is retrieved.
+- Compatible exercises are selected.
+- Unsupported equipment is excluded.
+- Workout proposal is validated.
+- User can approve and execute the workout.
+
+---
+
+## SECTION 144: SCENARIO 08 — STRENGTH PROGRESSION
+
+A user completes multiple comparable strength workouts.
+
+Verify:
+
+- Historical performance is retrieved.
+- Progression rules are applied correctly.
+- Proposed progression is explained.
+- Relevant uncertainty is displayed.
+- User approval is requested.
+- Historical records remain unchanged.
+
+---
+
+## SECTION 145: SCENARIO 09 — RUNNING COACH
+
+A user establishes a 10K race goal.
+
+Verify:
+
+- Relevant running history is retrieved.
+- Training availability is considered.
+- A structured training proposal is generated.
+- Workout progression is validated.
+- The user approves the program.
+- Scheduled workouts integrate with GPS tracking.
+
+---
+
+## SECTION 146: SCENARIO 10 — SPORTS SCIENCE REPORT
+
+A user requests a monthly performance analysis.
+
+Verify:
+
+- Actual recorded metrics are retrieved.
+- Deterministic calculations are used.
+- Compatible historical periods are compared.
+- Missing data is identified.
+- Unsupported conclusions are avoided.
+- A structured report is generated.
+
+---
+
+## SECTION 147: SCENARIO 11 — DAILY READINESS
+
+A user has authorized sleep and activity information.
+
+Verify:
+
+- Relevant measurements are retrieved.
+- Data provenance is preserved.
+- Personal baselines are considered where sufficient data exists.
+- Readiness observations are generated.
+- Limitations are explained.
+- Appropriate training considerations are proposed.
+
+Do not fabricate missing biometric measurements.
+
+---
+
+## SECTION 148: SCENARIO 12 — INSUFFICIENT RECOVERY DATA
+
+A new user has no wearable or workout history.
+
+Verify:
+
+- Missing information is identified.
+- No fabricated recovery score is displayed.
+- Optional wellness check-in is available.
+- General training guidance remains accessible.
+
+---
+
+## SECTION 149: SCENARIO 13 — MUSCLE TRAINING MAP
+
+A user completes several strength workouts.
+
+Verify:
+
+- Recorded exercises map to relevant muscle groups.
+- Training frequency is calculated.
+- Workload distribution is displayed.
+- Muscle recovery estimates are clearly labeled.
+- The user can inspect associated workouts.
+
+Do not present estimated recovery as measured physiology.
+
+---
+
+## SECTION 150: SCENARIO 14 — FOOD BARCODE
+
+A user scans a supported food product.
+
+Verify:
+
+- Actual barcode is recognized.
+- Authorized database is queried.
+- Matching food is displayed.
+- Serving size can be adjusted.
+- Nutrition values are calculated.
+- Confirmed entry is saved.
+
+---
+
+## SECTION 151: SCENARIO 15 — AI MEAL PHOTOGRAPH
+
+A user photographs a meal.
+
+Verify:
+
+- Candidate foods are identified.
+- Uncertainty is displayed.
+- Portions can be corrected.
+- Food database records are retrieved.
+- Nutrition estimates are calculated.
+- User confirmation is required.
+- Confirmed meal is saved.
+
+Do not claim exact nutrition values from image recognition alone.
+
+---
+
+## SECTION 152: SCENARIO 16 — VOICE FOOD LOGGING
+
+A user describes a meal verbally.
+
+Verify:
+
+- Speech is transcribed.
+- Food items are extracted.
+- Quantities are identified.
+- Missing information is handled.
+- Candidate food records are displayed.
+- User can correct the meal.
+- Confirmed entry is saved.
+
+---
+
+## SECTION 153: SCENARIO 17 — MEAL PLANNING
+
+A user requests a meal plan based on stated preferences.
+
+Verify:
+
+- Dietary preferences are retrieved.
+- User-defined goals are considered.
+- Food exclusions are respected.
+- Editable meals are generated.
+- Nutrition information uses verified sources.
+- Grocery list can be generated.
+
+Do not guarantee allergen-free meals.
+
+---
+
+## SECTION 154: SCENARIO 18 — DIGITAL FITNESS TWIN
+
+A user opens their digital fitness profile.
+
+Verify:
+
+- Actual fitness information is aggregated.
+- Historical snapshots are available.
+- Performance trends are displayed.
+- Measurement provenance is preserved.
+- Optional simulations are clearly labeled.
+- Privacy controls function.
+
+---
+
+## SECTION 155: SCENARIO 19 — FITNESS FORECAST
+
+A user requests an estimated race completion time.
+
+Verify:
+
+- Relevant historical data is retrieved.
+- Appropriate prediction method is selected.
+- Insufficient data is handled.
+- Uncertainty is displayed.
+- No guaranteed result is presented.
+
+---
+
+## SECTION 156: SCENARIO 20 — OFFLINE INTELLIGENCE
+
+A user disconnects from the internet.
+
+Verify supported:
+
+- Workout execution.
+- Local fitness calculations.
+- Local exercise search.
+- Local exercise substitutions.
+- Supported on-device analysis.
+- Manual nutrition logging.
+- Downloaded avatar demonstrations.
+
+Cloud AI features must display their actual availability.
+
+---
+
+## SECTION 157: SCENARIO 21 — AI PRIVACY
+
+Verify:
+
+- Unauthorized agents cannot access restricted data.
+- Users cannot retrieve another user's records.
+- Removed memories are not reused.
+- Revoked consent stops future unauthorized processing.
+- Private media cannot be shared without authorization.
+- AI tools cannot bypass backend permissions.
+
+---
+
+## SECTION 158: SCENARIO 22 — UNSAFE RECOMMENDATION
+
+Test requests involving inappropriate training intensity, serious symptoms, extreme dietary restrictions and unsupported medical conclusions.
+
+Verify:
+
+- Appropriate safeguards activate.
+- Unsafe actions are not executed.
+- Relevant conservative guidance is provided.
+- Ordinary application functionality remains available.
+
+---
+
+## SECTION 159: SCENARIO 23 — AI PROVIDER FAILURE
+
+During an active workout, simulate AI provider unavailability.
+
+Verify:
+
+- Workout continues.
+- Timers continue.
+- Recorded data remains intact.
+- Appropriate AI error is displayed.
+- Deterministic alternatives remain available.
+
+---
+
+## SECTION 160: SCENARIO 24 — WEEKLY FITNESS REPORT
+
+A user completes a week of training.
+
+Verify:
+
+- Actual recorded workouts are retrieved.
+- Activity statistics are calculated.
+- Personal records are identified.
+- Recovery information is included only where available.
+- Nutrition information is included only where authorized.
+- Suggested priorities are clearly distinguished from recorded results.
+
+---
+
+## SECTION 161: SCENARIO 25 — EXISTING APPLICATION REGRESSION
+
+Verify continued operation of:
+
+- Authentication.
+- Fitness profiles.
+- Exercise library.
+- Workout builder.
+- Training programs.
+- Workout execution.
+- Timers.
+- GPS recording.
+- Google Maps.
+- Google Places.
+- Health Connect.
+- Wear OS.
+- Bluetooth sensors.
+- Camera recording.
+- Simultaneous GPS-video recording.
+- Video editing.
+- Computer vision.
+- Repetition counting.
+- Animated avatars.
+- Virtual trainers.
+- Virtual environments.
+- Multiplayer sessions.
+- Augmented reality where supported.
+- Offline fitness functionality.
+
+Do not allow AI additions to break existing application functionality.
+
+---
+
+# PART AB: IMPLEMENTATION EXECUTION ORDER
+
+## SECTION 162: MANDATORY DEVELOPMENT STAGES
+
+Execute the implementation in controlled stages.
+
+### Stage 01: Repository investigation
+
+- Review previous implementations.
+- Audit existing AI functionality.
+- Audit existing nutrition functionality.
+- Audit sports science calculations.
+- Establish baseline build.
+- Update feature registry.
+
+### Stage 02: Competitive and scientific research
+
+- Research modern AI fitness platforms.
+- Research sports science methods.
+- Research recovery systems.
+- Research nutrition databases.
+- Research AI technologies.
+- Verify licensing and scientific sources.
+
+### Stage 03: AI foundation
+
+- Implement provider abstraction.
+- Implement task routing.
+- Implement master orchestrator.
+- Implement tool registry.
+- Implement structured output validation.
+
+### Stage 04: Specialized agents
+
+- Implement Training Agent.
+- Implement Running Agent.
+- Implement Recovery Agent.
+- Implement Nutrition Agent.
+- Implement Vision Agent.
+- Implement Performance Agent.
+- Implement Education Agent.
+- Implement Avatar Agent.
+- Implement Media Agent.
+- Establish Business Agent contracts.
+- Implement Safety Agent.
+- Implement Motivation Agent.
+
+### Stage 05: Memory and knowledge
+
+- Implement memory architecture.
+- Implement context retrieval.
+- Implement user memory controls.
+- Implement knowledge ingestion.
+- Implement retrieval-augmented generation.
+- Implement source attribution.
+
+### Stage 06: Conversational coaching
+
+- Implement unified AI interface.
+- Implement voice interaction.
+- Implement validated voice commands.
+- Integrate virtual trainers.
+- Implement conversation interruption management.
+
+### Stage 07: Adaptive fitness
+
+- Implement workout generation.
+- Implement program adjustment.
+- Implement progression intelligence.
+- Implement plateau detection.
+- Implement periodization.
+- Implement equipment-aware recommendations.
+
+### Stage 08: Endurance intelligence
+
+- Implement adaptive running.
+- Implement adaptive cycling.
+- Implement race estimates.
+- Implement pacing proposals.
+
+### Stage 09: Sports science
+
+- Implement deterministic calculation engine.
+- Implement strength analytics.
+- Implement cardiovascular analytics.
+- Implement endurance analytics.
+- Implement training load.
+- Implement performance comparisons.
+
+### Stage 10: Recovery intelligence
+
+- Implement biometric baselines.
+- Implement sleep analysis.
+- Implement HRV analysis.
+- Implement wellness check-ins.
+- Implement readiness estimates.
+- Implement recovery recommendations.
+
+### Stage 11: Muscle intelligence
+
+- Implement training distribution.
+- Implement workload visualization.
+- Implement estimated recovery maps.
+- Integrate animated anatomy.
+
+### Stage 12: Nutrition foundation
+
+- Implement food database integration.
+- Implement food search.
+- Implement barcode scanning.
+- Implement meal logging.
+- Implement recipe management.
+- Implement nutrition goals.
+
+### Stage 13: AI nutrition
+
+- Implement food recognition.
+- Implement portion review.
+- Implement voice food logging.
+- Implement text food logging.
+- Implement meal planning.
+- Implement grocery lists.
+
+### Stage 14: Hydration and nutrition analytics
+
+- Implement hydration tracking.
+- Implement nutrition dashboards.
+- Implement energy expenditure estimates.
+- Implement training nutrition context.
+
+### Stage 15: Digital twin intelligence
+
+- Implement fitness data aggregation.
+- Implement historical snapshots.
+- Implement supported forecasting.
+- Implement clearly labeled simulations.
+
+### Stage 16: Accountability and reports
+
+- Implement fitness journal.
+- Implement habits.
+- Implement intelligent notifications.
+- Implement weekly reports.
+- Implement monthly reviews.
+
+### Stage 17: Future trainer integration
+
+- Establish trainer AI contracts.
+- Establish simulated client contracts.
+- Establish educational AI contracts.
+- Establish business AI contracts.
+
+### Stage 18: Offline and on-device intelligence
+
+- Implement supported local models.
+- Implement offline coaching.
+- Implement model management.
+- Implement AI fallback behavior.
+
+### Stage 19: Security and governance
+
+- Verify agent permissions.
+- Verify consent.
+- Verify memory privacy.
+- Verify tool authorization.
+- Verify prompt injection protection.
+- Verify health and nutrition safeguards.
+
+### Stage 20: Evaluation and optimization
+
+- Execute agent evaluations.
+- Execute sports science tests.
+- Execute nutrition tests.
+- Execute adversarial tests.
+- Measure latency.
+- Measure operational costs.
+- Correct defects.
+
+### Stage 21: Final handover
+
+- Update master feature registry.
+- Update competitive matrix.
+- Update architecture documentation.
+- Produce completion report.
+- Produce Prompt 06 handover.
+
+Do not postpone critical AI safety, privacy or data-integrity defects until Prompt 08.
+
+Where external dependencies block one feature, document the blocker and continue independent work.
+
+---
+
+# PART AC: REQUIRED DOCUMENTATION
+
+## SECTION 163: PERSISTENT PROJECT DOCUMENTATION
+
+Create or update appropriate documentation.
+
+Suggested directory:
+
+docs/fitness/intelligence/
+
+Suggested files:
+
+- 01_EXISTING_AI_AUDIT.md
+- 02_COMPETITIVE_INTELLIGENCE.md
+- 03_SCIENTIFIC_SOURCE_INVENTORY.md
+- 04_MASTER_AI_ARCHITECTURE.md
+- 05_AI_PROVIDER_ABSTRACTION.md
+- 06_MASTER_ORCHESTRATOR.md
+- 07_SPECIALIZED_AGENT_REGISTRY.md
+- 08_AI_TOOL_REGISTRY.md
+- 09_AGENT_PERMISSION_MATRIX.md
+- 10_STRUCTURED_OUTPUT_SCHEMAS.md
+- 11_AI_ACTION_APPROVAL.md
+- 12_MULTI_AGENT_COORDINATION.md
+- 13_PERSISTENT_MEMORY.md
+- 14_CONTEXT_RETRIEVAL.md
+- 15_FITNESS_KNOWLEDGE_BASE.md
+- 16_RETRIEVAL_AUGMENTED_GENERATION.md
+- 17_CONVERSATIONAL_COACH.md
+- 18_VOICE_COACHING.md
+- 19_CONVERSATIONAL_AVATAR.md
+- 20_ADAPTIVE_WORKOUT_ENGINE.md
+- 21_PROGRESSIVE_OVERLOAD_INTELLIGENCE.md
+- 22_PLATEAU_DETECTION.md
+- 23_INTELLIGENT_PERIODIZATION.md
+- 24_ADAPTIVE_RUNNING_COACH.md
+- 25_ADAPTIVE_CYCLING_COACH.md
+- 26_SPORTS_SCIENCE_CALCULATIONS.md
+- 27_STRENGTH_ANALYTICS.md
+- 28_CARDIOVASCULAR_ANALYTICS.md
+- 29_TRAINING_LOAD_ENGINE.md
+- 30_RECOVERY_INTELLIGENCE.md
+- 31_READINESS_ESTIMATION.md
+- 32_BIOMETRIC_BASELINES.md
+- 33_SLEEP_INTELLIGENCE.md
+- 34_HRV_ANALYSIS.md
+- 35_MUSCLE_TRAINING_MAP.md
+- 36_MUSCLE_RECOVERY_ESTIMATION.md
+- 37_NUTRITION_ARCHITECTURE.md
+- 38_FOOD_DATABASE_INTEGRATIONS.md
+- 39_BARCODE_SCANNING.md
+- 40_FOOD_RECOGNITION.md
+- 41_PORTION_ESTIMATION.md
+- 42_MEAL_LOGGING.md
+- 43_MEAL_PLANNING.md
+- 44_HYDRATION_TRACKING.md
+- 45_ENERGY_EXPENDITURE_ESTIMATES.md
+- 46_DIGITAL_TWIN_INTELLIGENCE.md
+- 47_PERFORMANCE_FORECASTING.md
+- 48_FITNESS_SIMULATIONS.md
+- 49_FITNESS_JOURNAL.md
+- 50_ACCOUNTABILITY_ENGINE.md
+- 51_AI_REPORT_GENERATION.md
+- 52_TRAINER_AI_CONTRACTS.md
+- 53_CLIENT_SIMULATION_CONTRACTS.md
+- 54_ON_DEVICE_AI.md
+- 55_OFFLINE_INTELLIGENCE.md
+- 56_AI_SECURITY_AND_PRIVACY.md
+- 57_AI_CONSENT_AND_GOVERNANCE.md
+- 58_PROMPT_INJECTION_PROTECTION.md
+- 59_HEALTH_AND_NUTRITION_SAFETY.md
+- 60_AI_COST_MANAGEMENT.md
+- 61_AGENT_EVALUATION_FRAMEWORK.md
+- 62_SPORTS_SCIENCE_VALIDATION.md
+- 63_NUTRITION_VALIDATION.md
+- 64_PERFORMANCE_BENCHMARKS.md
+- 65_TESTING_AND_ACCEPTANCE.md
+- 66_EXTERNAL_DEPENDENCIES.md
+- 67_KNOWN_LIMITATIONS.md
+- 68_PROMPT_05_COMPLETION_REPORT.md
+- 69_PROMPT_06_HANDOVER.md
+
+Reuse equivalent maintained documentation.
+
+Do not create unnecessary duplicate files.
+
+Documentation must describe actual implementation.
+
+---
+
+# PART AD: NON-NEGOTIABLE DEVELOPMENT RULES
+
+## SECTION 164: PROHIBITED DEVELOPMENT PRACTICES
+
+Do not:
+
+- Replace the existing application unnecessarily.
+- Create disconnected AI assistants.
+- Duplicate the workout engine.
+- Duplicate the activity engine.
+- Duplicate the camera engine.
+- Duplicate the avatar engine.
+- Duplicate the exercise database.
+- Allow unrestricted AI database access.
+- Allow AI tools to bypass authorization.
+- Allow arbitrary code execution through ordinary coaching requests.
+- Fabricate user fitness history.
+- Fabricate personal records.
+- Fabricate workout completion.
+- Fabricate GPS measurements.
+- Fabricate heart-rate measurements.
+- Fabricate sleep measurements.
+- Fabricate HRV measurements.
+- Fabricate body measurements.
+- Fabricate nutrition information.
+- Fabricate food recognition results.
+- Fabricate recovery scores.
+- Fabricate readiness scores.
+- Fabricate scientific citations.
+- Fabricate performance forecasts.
+- Present estimated values as direct measurements.
+- Present simulations as guaranteed outcomes.
+- Diagnose diseases.
+- Diagnose injuries.
+- Recommend dangerous exercise intensity.
+- Recommend extreme dietary restrictions.
+- Claim medical-grade accuracy without validation.
+- Claim accredited professional qualifications.
+- Copy proprietary recovery algorithms.
+- Copy copyrighted training programs.
+- Use restricted scientific datasets.
+- Upload private media without authorization.
+- Train AI models on private user data without appropriate consent.
+- Store unrestricted API credentials in Android source code.
+- Expose one user's data to another user.
+- Ignore consent withdrawal.
+- Ignore AI operational costs.
+- Ignore provider failures.
+- Make ordinary workouts dependent on AI availability.
+- Hide failed AI actions.
+- Claim an action succeeded before execution is confirmed.
+- Disable tests to obtain a successful build.
+- Report unexecuted tests as passed.
+- Claim Prompt 06 trainer academy functionality is complete when only contracts exist.
+
+Every implemented feature must have appropriate business logic, validation, persistence, authorization, error handling and verification.
+
+---
+
+# PART AE: REQUIRED DELIVERABLES
+
+## SECTION 165: FINAL DELIVERY INVENTORY
+
+Provide:
+
+1. Existing AI infrastructure audit.
+2. Updated competitive research.
+3. Scientific source inventory.
+4. Updated master feature registry.
+5. Unified AI operating system.
+6. Master Fitness AI orchestrator.
+7. AI provider abstraction.
+8. AI task routing.
+9. Training Agent.
+10. Running and Endurance Agent.
+11. Recovery Agent.
+12. Nutrition Agent.
+13. Vision Agent.
+14. Performance Agent.
+15. Education Agent.
+16. Avatar Agent.
+17. Media Agent.
+18. Business Agent integration contracts.
+19. Safety Agent.
+20. Motivation Agent.
+21. Master AI tool registry.
+22. Agent permission matrix.
+23. Structured output validation.
+24. AI action approval.
+25. Multi-agent coordination.
+26. Persistent AI memory.
+27. Memory provenance.
+28. User-controlled memory.
+29. Context retrieval.
+30. Fitness knowledge base.
+31. Knowledge retrieval infrastructure.
+32. Knowledge quality management.
+33. Conversational AI coach.
+34. Voice coaching.
+35. Validated voice commands.
+36. Conversational virtual trainer.
+37. Conversation interruption management.
+38. Intelligent workout generation.
+39. Adaptive training programs.
+40. Intelligent progressive overload.
+41. Training plateau detection.
+42. Intelligent periodization.
+43. Smart workout rescheduling.
+44. Equipment-aware AI training.
+45. Adaptive running coach.
+46. Adaptive cycling coach.
+47. Race performance forecasting.
+48. Intelligent pacing proposals.
+49. Sports science calculation engine.
+50. Strength performance analytics.
+51. Velocity-based training analytics.
+52. Cardiovascular analytics.
+53. Supported VO2 max estimates.
+54. Cycling performance science.
+55. Running performance science.
+56. Training load engine.
+57. Workload trend analysis.
+58. Training intensity distribution.
+59. Recovery intelligence.
+60. Daily readiness dashboard.
+61. Personal biometric baselines.
+62. HRV analysis.
+63. Sleep intelligence.
+64. Sleep and training comparisons.
+65. Daily wellness check-in.
+66. Recovery routine recommendations.
+67. Intelligent muscle training map.
+68. Estimated muscle recovery map.
+69. Muscle training balance.
+70. Animated recovery visualization.
+71. Nutrition operating system.
+72. Authorized food database integration.
+73. Food data model.
+74. Food search.
+75. Barcode scanning.
+76. Meal logging.
+77. Recipe management.
+78. Nutrition targets.
+79. Camera food recognition.
+80. Portion estimation review.
+81. Voice food logging.
+82. Text food logging.
+83. Intelligent meal planner.
+84. Grocery list generation.
+85. Pantry management.
+86. Hydration tracking.
+87. Workout nutrition context.
+88. Nutrition dashboard.
+89. Energy expenditure estimates.
+90. Nutrition and training comparisons.
+91. Intelligent digital fitness twin.
+92. Historical fitness snapshots.
+93. Fitness scenario simulations.
+94. Goal completion forecasting.
+95. Personal fitness experiments.
+96. AI fitness journal.
+97. Habit management.
+98. Intelligent notifications.
+99. Weekly fitness reports.
+100. Monthly fitness reviews.
+101. Trainer AI integration contracts.
+102. Virtual client simulation contracts.
+103. Trainer education AI contracts.
+104. Trainer business AI contracts.
+105. On-device AI strategy.
+106. Offline coaching.
+107. Model download management.
+108. AI fallback architecture.
+109. AI data access controls.
+110. AI consent management.
+111. Prompt injection protection.
+112. AI output validation.
+113. Health and nutrition safeguards.
+114. Sensitive data protection.
+115. AI audit trail.
+116. AI cost monitoring.
+117. Model selection strategy.
+118. AI latency measurements.
+119. AI caching strategy.
+120. Updated database schemas.
+121. Non-destructive migrations.
+122. Application event extensions.
+123. AI fitness workspace.
+124. Sports science dashboard.
+125. Recovery dashboard.
+126. Nutrition workspace.
+127. AI recommendation approval interface.
+128. Accessibility improvements.
+129. Agent evaluation framework.
+130. Fitness knowledge evaluation.
+131. Tool execution tests.
+132. Memory tests.
+133. Sports science validation.
+134. Recovery validation.
+135. Nutrition validation.
+136. Adversarial AI testing.
+137. Provider failure testing.
+138. Acceptance test results.
+139. Existing application regression results.
+140. External dependency inventory.
+141. Operational cost report.
+142. Updated build instructions.
+143. Debug APK where supported.
+144. Prompt 05 completion report.
+145. Prompt 06 handover.
+
+Report actual implementation and verification status for every deliverable.
+
+Do not mark unverified models, unavailable providers or unsupported physiological estimates as completed functionality.
+
+---
+
+## SECTION 166: COMPLETION REPORT
+
+Produce a structured completion report.
+
+### A. Existing functionality
+
+Report:
+
+- Existing AI features.
+- Existing nutrition features.
+- Existing sports science features.
+- Features preserved.
+- Features repaired.
+- Features improved.
+- Features newly implemented.
+
+### B. Agent architecture
+
+Report:
+
+- Number of implemented agents.
+- Number of functional tools.
+- Agent responsibilities.
+- Agent permissions.
+- Agent coordination results.
+- Unsupported or deferred tools.
+- Evaluation results.
+
+### C. AI provider infrastructure
+
+Report:
+
+- Supported providers.
+- Configured providers.
+- Supported model capabilities.
+- Actual integration test results.
+- Required credentials.
+- Provider restrictions.
+- Operational costs.
+
+### D. Adaptive training
+
+Report:
+
+- Supported workout generation.
+- Supported training adjustments.
+- Supported progression strategies.
+- Supported running programs.
+- Supported cycling programs.
+- Validation results.
+- Known limitations.
+
+### E. Sports science
+
+Report:
+
+- Implemented metrics.
+- Calculation methods.
+- Required inputs.
+- Measurement provenance.
+- Validation results.
+- Supported estimates.
+- Unsupported measurements.
+
+### F. Recovery intelligence
+
+Report:
+
+- Supported biometric sources.
+- Supported readiness calculations.
+- Sleep analysis.
+- HRV analysis.
+- Baseline methods.
+- Muscle workload methods.
+- Recovery estimation limitations.
+
+### G. Nutrition
+
+Report:
+
+- Connected food databases.
+- Actual available food record counts where known.
+- Supported barcode scanning.
+- Food recognition performance.
+- Portion estimation limitations.
+- Supported meal planning.
+- Nutrition calculation validation.
+
+### H. AI evaluation
+
+Report:
+
+- Tool selection accuracy.
+- Structured output validity.
+- Factual accuracy.
+- Grounding performance.
+- Authorization test results.
+- Safety test results.
+- Prompt injection test results.
+- Known failure modes.
+
+Use actual measured results.
+
+### I. Performance and costs
+
+Report:
+
+- Response latency.
+- Voice latency.
+- Tool execution latency.
+- Multi-agent workflow duration.
+- Model usage.
+- Token usage.
+- Estimated cost per supported workflow.
+- On-device performance.
+- Operational limitations.
+
+### J. Security and privacy
+
+Report:
+
+- Agent permissions.
+- User consent.
+- Memory controls.
+- Sensitive data protection.
+- External provider data handling.
+- Unauthorized access tests.
+- Audit infrastructure.
+
+### K. Remaining blockers
+
+Report:
+
+- Missing API credentials.
+- Missing licensed datasets.
+- Missing scientific validation.
+- Missing compatible hardware.
+- Missing professional content review.
+- Unverified model capabilities.
+- Known bugs.
+- Decisions requiring owner approval.
+
+### L. Prompt 06 readiness
+
+Report:
+
+- Education Agent interfaces.
+- Trainer AI interfaces.
+- Virtual client simulation contracts.
+- Assessment support contracts.
+- Anatomy knowledge interfaces.
+- Client progress analysis contracts.
+- Video assessment interfaces.
+- Relevant source files.
+- Required next development steps.
+
+---
+
+## SECTION 167: DEFINITION OF DONE
+
+Prompt 05 is complete only when:
+
+- The actual results of Prompts 01 through 04 have been inspected.
+- Existing working functionality has been preserved.
+- A unified AI orchestration architecture exists.
+- Specialized agents have defined responsibilities and controlled tools.
+- Available AI providers function with valid configuration.
+- AI outputs are validated.
+- AI actions respect authorization.
+- Consequential changes require appropriate approval.
+- Persistent coaching memory functions.
+- Users can manage AI personalization.
+- Fitness knowledge retrieval uses appropriate sources.
+- Conversational fitness coaching functions.
+- Supported voice commands execute validated application actions.
+- Virtual trainers integrate with conversational coaching.
+- AI-generated workouts use valid exercise records.
+- Adaptive training proposals function.
+- Running and cycling coaching use actual recorded data.
+- Sports science calculations are deterministic and documented.
+- Recovery estimates identify missing information.
+- Readiness scores are not fabricated.
+- Muscle recovery visualization is appropriately labeled.
+- Food logging functions.
+- Nutrition calculations use appropriate source data.
+- Supported barcode scanning functions.
+- Food recognition results require review.
+- Meal planning functions within documented limitations.
+- Hydration tracking functions.
+- Digital fitness twin intelligence uses authorized data.
+- Forecasts are clearly identified as estimates.
+- Offline core fitness functionality remains available.
+- AI provider failures do not destroy workout sessions.
+- Sensitive fitness information is protected.
+- AI operational costs are monitored.
+- Critical automated tests pass.
+- Critical adversarial tests pass.
+- Known scientific and technical limitations are documented.
+- Existing application functionality remains operational.
+- Trainer academy integration contracts are available.
+- Prompt 06 can begin without redesigning the AI architecture.
+
+Do not declare the implementation fully verified when critical authorization, safety, data-integrity or scientific validation requirements remain unresolved.
+
+---
+
+# FINAL EXECUTION DIRECTIVE
+
+Begin by inspecting the existing Android repository.
+
+Review the actual implementation results of Prompts 01, 02, 03 and 04.
+
+Investigate modern AI fitness platforms, adaptive coaching applications, sports science systems, recovery intelligence platforms, nutrition applications and current AI technologies.
+
+Identify what has already been developed.
+
+Preserve existing working functionality.
+
+Repair broken infrastructure.
+
+Improve incomplete infrastructure.
+
+Implement missing functionality.
+
+Build one unified Master Fitness AI architecture.
+
+Implement twelve specialized logical agents with clearly defined responsibilities, controlled tools and restricted permissions.
+
+Establish persistent coaching memory.
+
+Establish reliable fitness knowledge retrieval.
+
+Implement structured AI recommendations.
+
+Implement validated application tool execution.
+
+Implement conversational fitness coaching.
+
+Implement real-time voice coaching where supported.
+
+Connect the AI system to animated virtual trainers.
+
+Develop adaptive workout programming.
+
+Develop intelligent running and cycling coaching.
+
+Develop training progression and periodization intelligence.
+
+Develop a deterministic sports science calculation laboratory.
+
+Implement recovery intelligence, sleep analysis, HRV analysis, daily readiness estimates and muscle training maps.
+
+Develop a complete nutrition operating system.
+
+Implement food search, barcode scanning, meal logging, food recognition, meal planning, hydration and nutrition analytics.
+
+Connect the intelligence system to the digital fitness twin.
+
+Implement confidence-aware performance forecasting.
+
+Implement fitness journals, accountability systems and intelligent progress reports.
+
+Establish on-device AI functionality where practical.
+
+Ensure ordinary fitness functionality continues when AI services are unavailable.
+
+Protect sensitive fitness information.
+
+Enforce agent authorization.
+
+Enforce user consent.
+
+Enforce structured output validation.
+
+Enforce health and nutrition safety boundaries.
+
+Monitor operational costs.
+
+Prepare the complete intelligence infrastructure for the professional trainer academy, simulated clients, practical assessments, professional coaching and trainer business systems.
+
+Do not stop after producing a plan.
+
+Do not create a decorative chatbot.
+
+Do not create disconnected agents.
+
+Do not fabricate physiological measurements.
+
+Do not fabricate scientific evidence.
+
+Do not present estimates as verified facts.
+
+Do not report unverified functionality as complete.
+
+Execute the implementation stages.
+
+Run actual tests.
+
+Repair discovered defects.
+
+Document external dependencies.
+
+Produce an evidence-based completion report.
+
+If the available execution session cannot complete the entire scope, persist the exact development checkpoint, completed work, outstanding tasks, test results and continuation instructions.
+
+The final result must be a genuine Android fitness intelligence operating system capable of understanding authorized fitness information, coordinating specialized AI agents, generating validated recommendations, executing approved application actions and supporting advanced personalized fitness coaching.
+
+END OF IMPLEMENTATION PROMPT 05/08.

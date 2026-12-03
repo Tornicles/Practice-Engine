@@ -1,0 +1,2490 @@
+# MASTER DEVELOPMENT PROMPT
+## ANDROID FITNESS, PERSONAL TRAINING, SPORTS TRACKING, AI COACHING AND DIGITAL FITNESS BUSINESS PLATFORM
+
+### 1. PRIMARY DEVELOPMENT DIRECTIVE
+
+You are operating as a senior Android software architect, mobile application engineer, backend engineer, AI systems engineer, computer vision specialist, fitness technology engineer, product designer, cybersecurity engineer and quality assurance specialist.
+
+You have been assigned an existing Android fitness application.
+
+Your responsibility is to investigate, expand, improve, integrate, test and complete the existing application until it becomes a comprehensive, production-ready fitness ecosystem.
+
+This is an **ADDITIONS, IMPROVEMENTS AND EXPANSION PROJECT**, not an instruction to unnecessarily replace the existing application.
+
+The completed application must support:
+
+- Individuals exercising independently.
+- People studying to become fitness trainers.
+- Professional personal trainers.
+- Online fitness coaches.
+- Running and cycling enthusiasts.
+- Gym members.
+- Home workout users.
+- Fitness content creators.
+- Fitness businesses.
+- Sports communities.
+- Clients receiving professional fitness coaching.
+
+The application must combine fitness tracking, workout education, professional trainer management, GPS activity recording, video recording, exercise analysis, virtual training partners, nutrition, social networking, business management and artificial intelligence.
+
+Do not create a collection of disconnected demonstrations. Build one interconnected fitness operating system.
+
+---
+
+# PHASE 1: EXISTING APPLICATION INVESTIGATION
+
+## 2. Mandatory repository audit
+
+Before implementing anything, inspect the entire existing repository.
+
+Investigate:
+
+- Android source code.
+- Kotlin and Java files.
+- Jetpack Compose components.
+- XML layouts.
+- Gradle configurations.
+- AndroidManifest.xml.
+- Existing permissions.
+- Navigation architecture.
+- Authentication infrastructure.
+- Database schemas.
+- Local storage.
+- Backend services.
+- API integrations.
+- Existing screens.
+- Existing reusable components.
+- Workout databases.
+- Exercise libraries.
+- User management.
+- Trainer management.
+- Media storage.
+- Existing camera implementations.
+- Location services.
+- Notification services.
+- Background services.
+- Subscription infrastructure.
+- Security implementations.
+- Existing automated tests.
+- Documentation.
+- Design systems.
+- Accessibility.
+- Performance.
+- Existing bugs.
+- Incomplete functionality.
+- Placeholder content.
+- Hardcoded demonstration data.
+- Unconnected buttons.
+- Duplicate systems.
+- Deprecated dependencies.
+
+Create an internal feature inventory and classify every feature as:
+
+1. Fully implemented and working.
+2. Implemented but incomplete.
+3. Implemented but broken.
+4. Implemented but requires improvement.
+5. Frontend only.
+6. Backend only.
+7. Placeholder implementation.
+8. Completely missing.
+9. Requires external credentials.
+10. Requires hardware compatibility testing.
+
+Do not assume a feature works simply because its screen exists.
+
+Trace every feature from user interaction through business logic, storage, synchronization and final output.
+
+Preserve existing functionality that works.
+
+Repair incomplete functionality before creating competing implementations.
+
+Create a feature coverage matrix containing:
+
+- Feature name.
+- Existing implementation.
+- Relevant source files.
+- Current functionality.
+- Missing requirements.
+- Dependencies.
+- Security considerations.
+- Required modifications.
+- Implementation priority.
+- Testing requirements.
+- Completion status.
+
+---
+
+# PHASE 2: COMPETITIVE FITNESS APPLICATION RESEARCH
+
+## 3. Competitive feature investigation
+
+Research current publicly documented capabilities of the following applications and ecosystems:
+
+- Strava.
+- Nike Training Club.
+- Nike Run Club.
+- Adidas Running.
+- Garmin Connect.
+- Fitbit.
+- Samsung Health.
+- Google Health Connect.
+- Apple Fitness+.
+- MyFitnessPal.
+- Cronometer.
+- Lose It!
+- MacroFactor.
+- Fitbod.
+- Freeletics.
+- Hevy.
+- Strong.
+- JEFIT.
+- MuscleWiki.
+- Caliber.
+- Gymshark Training.
+- Sweat.
+- Peloton.
+- Centr.
+- Les Mills+.
+- Zwift.
+- Komoot.
+- AllTrails.
+- MapMyRun.
+- Runna.
+- TrainingPeaks.
+- WHOOP.
+- Oura.
+- Trainerize.
+- TrueCoach.
+- Everfit.
+- PT Distinction.
+- My PT Hub.
+- Virtuagym.
+- Future.
+- Technogym.
+- Wahoo Fitness.
+- Polar Flow.
+- Google Maps.
+- Google Places.
+- Relevant open-source fitness applications.
+
+For each platform, investigate publicly available documentation, feature descriptions, user workflows, integration documentation and legitimate open-source resources.
+
+Identify:
+
+- Core functionality.
+- Advanced functionality.
+- Unique selling points.
+- User experience patterns.
+- Trainer-specific functionality.
+- Activity recording systems.
+- Social functionality.
+- Gamification.
+- Subscription functionality.
+- Data visualization.
+- Media capabilities.
+- Device integration.
+- Artificial intelligence.
+- Offline capabilities.
+- Business management capabilities.
+- Features absent from the existing application.
+
+Produce a consolidated competitive feature matrix.
+
+Implement original equivalents of relevant capabilities.
+
+Do not copy proprietary source code, protected exercise videos, proprietary algorithms, trademarks, copyrighted maps or restricted datasets.
+
+Do not bypass third-party API restrictions.
+
+---
+
+# PHASE 3: ANDROID APPLICATION ARCHITECTURE
+
+## 4. Native Android infrastructure
+
+Use the existing Android architecture where technically appropriate.
+
+Where infrastructure is missing, implement production-quality native Android components using suitable technologies such as:
+
+- Kotlin.
+- Jetpack Compose.
+- Material Design 3.
+- Android Jetpack.
+- Kotlin Coroutines.
+- StateFlow.
+- Room Database.
+- DataStore.
+- WorkManager.
+- CameraX.
+- Media3.
+- Android Health Connect.
+- Android Location Services.
+- Google Play Services.
+- Google Maps SDK for Android.
+- Places SDK for Android.
+- Bluetooth Low Energy.
+- Android Keystore.
+- Credential Manager.
+- Android foreground services.
+- Hilt or existing dependency injection infrastructure.
+- Retrofit, Ktor or existing networking infrastructure.
+- WebSockets where appropriate.
+- Wear OS integrations.
+
+Use modular architecture.
+
+Separate:
+
+- Presentation.
+- Domain logic.
+- Data access.
+- Authentication.
+- Activity tracking.
+- Workout execution.
+- Media processing.
+- Artificial intelligence.
+- Health data.
+- Trainer management.
+- Payments.
+- Notifications.
+- Synchronization.
+- Security.
+
+Avoid unnecessary dependencies and conflicting architectural patterns.
+
+Maintain compatibility with existing application infrastructure.
+
+Implement support for:
+
+- Android smartphones.
+- Android tablets.
+- Foldable Android devices.
+- Different screen sizes.
+- Portrait and landscape modes.
+- Wear OS devices where applicable.
+- Dark mode.
+- Light mode.
+- Accessibility settings.
+- Dynamic text scaling.
+- Offline operation.
+- Low-memory devices.
+- Battery-saving modes.
+- Intermittent network connections.
+
+---
+
+# PHASE 4: USER ACCOUNTS AND FITNESS PROFILES
+
+## 5. User account system
+
+Support multiple account modes:
+
+- Fitness beginner.
+- Intermediate fitness user.
+- Advanced athlete.
+- Aspiring fitness trainer.
+- Certified personal trainer.
+- Online fitness coach.
+- Gym instructor.
+- Fitness content creator.
+- Gym owner.
+- Client.
+- Administrator.
+
+Allow eligible users to operate as both a trainer and a fitness participant.
+
+Implement:
+
+- Account registration.
+- Secure authentication.
+- Google sign-in.
+- Passkeys where supported.
+- Email verification.
+- Account recovery.
+- Multi-device synchronization.
+- Profile management.
+- Privacy settings.
+- Account deletion.
+- Data export.
+- Trainer verification.
+- Optional professional credential verification.
+
+## 6. Fitness onboarding
+
+Create intelligent onboarding that collects relevant information with consent:
+
+- Age.
+- Height.
+- Weight.
+- Fitness experience.
+- Preferred activities.
+- Fitness objectives.
+- Training availability.
+- Equipment availability.
+- Gym membership.
+- Preferred workout environment.
+- Dietary preferences.
+- Exercise limitations.
+- Accessibility requirements.
+- Preferred workout duration.
+- Preferred virtual coach.
+- Preferred measurement units.
+- Trainer ambitions.
+- Professional qualifications.
+
+Support goals including:
+
+- Muscle building.
+- Strength development.
+- General fitness.
+- Weight management.
+- Endurance.
+- Flexibility.
+- Running.
+- Cycling.
+- Mobility.
+- Athletic performance.
+- Personal trainer education.
+- Professional coaching.
+
+Do not require unnecessary sensitive information.
+
+---
+
+# PHASE 5: COMPLETE STRAVA-STYLE ACTIVITY INFRASTRUCTURE
+
+## 7. Independent GPS activity tracking engine
+
+Develop a complete original GPS activity recording engine.
+
+The application must not depend on Strava to record activities.
+
+Support:
+
+- Outdoor running.
+- Indoor running.
+- Walking.
+- Hiking.
+- Trail running.
+- Cycling.
+- Mountain biking.
+- Road cycling.
+- Indoor cycling.
+- Wheelchair activities.
+- Outdoor workouts.
+- Swimming where compatible sensors are available.
+- Multisport activities.
+- Custom activities.
+
+Record:
+
+- GPS coordinates.
+- Distance.
+- Moving time.
+- Elapsed time.
+- Current speed.
+- Average speed.
+- Maximum speed.
+- Current pace.
+- Average pace.
+- Split pace.
+- Elevation gain.
+- Elevation loss.
+- Route.
+- Heart rate when available.
+- Cadence when available.
+- Power when available.
+- Steps.
+- Estimated energy expenditure.
+- Activity intensity.
+- Pause duration.
+- Start and finish timestamps.
+- Environmental information when available.
+
+Implement:
+
+- Start recording.
+- Pause recording.
+- Resume recording.
+- Finish recording.
+- Automatic pause.
+- Manual pause.
+- Countdown.
+- Lap recording.
+- Distance-based splits.
+- Time-based splits.
+- Configurable GPS sampling.
+- GPS accuracy monitoring.
+- GPS drift reduction.
+- Invalid coordinate filtering.
+- Tunnel and signal-loss handling.
+- Background recording.
+- Screen-off recording.
+- Battery optimization.
+- Activity recovery after application interruption.
+- Local-first activity storage.
+- Automatic synchronization.
+- Duplicate activity detection.
+
+Display real-time activity statistics.
+
+Allow users to customize which metrics appear during activities.
+
+Provide large, easily readable controls suitable for outdoor use.
+
+## 8. Activity performance analytics
+
+Implement:
+
+- Personal records.
+- Fastest kilometer.
+- Fastest mile.
+- Fastest 5K.
+- Fastest 10K.
+- Longest run.
+- Longest ride.
+- Weekly distance.
+- Monthly distance.
+- Annual distance.
+- Pace trends.
+- Heart-rate zones.
+- Speed zones.
+- Elevation analysis.
+- Training consistency.
+- Training volume.
+- Recovery trends.
+- Estimated fitness progression.
+- Comparative activity analysis.
+- Route performance history.
+- Previous workout comparisons.
+
+Clearly distinguish measured values from estimates.
+
+## 9. Strava integration
+
+Where official API access and user authorization are available, implement:
+
+- OAuth authentication.
+- Account connection.
+- Activity import.
+- Supported activity upload.
+- External activity identifiers.
+- Synchronization status.
+- Duplicate prevention.
+- Connection management.
+- Revocation.
+- API rate-limit handling.
+- Webhook handling where permitted.
+
+Respect current Strava developer policies, data usage restrictions and authorization scopes.
+
+Do not represent unavailable or unapproved integrations as working.
+
+The independent GPS recording system must remain functional without Strava.
+
+---
+
+# PHASE 6: GOOGLE MAPS AND GOOGLE PLACES
+
+## 10. Google Maps infrastructure
+
+Integrate Google Maps SDK for Android using properly restricted credentials.
+
+Implement:
+
+- Real-time user location.
+- Live activity maps.
+- Route drawing.
+- GPS route visualization.
+- Start and finish markers.
+- Distance markers.
+- Kilometer and mile markers.
+- Map zoom.
+- Map rotation.
+- Map orientation.
+- Satellite view.
+- Terrain view.
+- Standard map view.
+- Route previews.
+- Saved routes.
+- Favorite routes.
+- Historical activity maps.
+- Route sharing.
+- Route comparison.
+- Map-based activity discovery.
+
+Where supported by appropriate services, implement:
+
+- Route planning.
+- Walking directions.
+- Cycling directions.
+- Distance calculations.
+- Elevation information.
+- Estimated route duration.
+- Turn-by-turn guidance through an appropriate licensed navigation service.
+- Route deviation alerts.
+- Return-to-start guidance.
+
+Do not invent navigation functionality unsupported by the selected Google API.
+
+## 11. Google Places fitness discovery
+
+Allow users to discover:
+
+- Gyms.
+- Fitness centers.
+- Personal training studios.
+- Running tracks.
+- Parks.
+- Hiking areas.
+- Cycling facilities.
+- Swimming pools.
+- Sports centers.
+- Yoga studios.
+- Pilates studios.
+- Martial arts facilities.
+- Outdoor exercise areas.
+- Sporting goods stores.
+- Fitness-related businesses.
+
+Include:
+
+- Nearby search.
+- Search by location.
+- Search by business name.
+- Distance.
+- Opening hours when available.
+- Ratings when available.
+- Photos where permitted.
+- Business contact information.
+- Directions.
+- Saved places.
+- Favorite gyms.
+- Recently visited locations.
+- Trainer-associated locations.
+
+Allow trainers to associate sessions with legitimate fitness locations.
+
+Respect Google Maps Platform attribution, billing, caching and content usage requirements.
+
+## 12. Route creation and exploration
+
+Allow users to:
+
+- Draw custom routes.
+- Select starting locations.
+- Select destinations.
+- Add waypoints.
+- Save favorite routes.
+- Create running loops.
+- Create cycling routes.
+- Discover community-shared routes.
+- Import GPX files.
+- Export GPX files.
+- Compare previous route performances.
+- Filter routes by distance.
+- Filter routes by difficulty.
+- Filter routes by activity type.
+
+Implement privacy zones to hide sensitive start and finish locations.
+
+---
+
+# PHASE 7: ADVANCED CAMERA AND FITNESS RECORDING STUDIO
+
+## 13. Native camera infrastructure
+
+Develop a complete fitness recording system using Android CameraX or another appropriate existing implementation.
+
+Support:
+
+- Front camera.
+- Rear camera.
+- Camera switching.
+- Video recording.
+- Audio recording.
+- Photography.
+- Portrait recording.
+- Landscape recording.
+- Adjustable recording quality.
+- Supported frame-rate selection.
+- Camera zoom.
+- Exposure control where supported.
+- Flash and torch controls.
+- Video stabilization where supported.
+- Countdown before recording.
+- Recording pause and resume where supported.
+- Recording duration.
+- Storage monitoring.
+- Recording recovery where possible.
+
+Handle permissions correctly.
+
+Do not record secretly or without clear user consent.
+
+## 14. Simultaneous running and video recording
+
+This is a mandatory core feature.
+
+A user must be able to begin a running activity and record themselves with their smartphone camera while the GPS activity continues recording.
+
+The activity tracking engine and camera recording engine must operate as coordinated but independently managed systems.
+
+Example workflow:
+
+1. User selects outdoor running.
+2. User enables GPS recording.
+3. User selects Record With Camera.
+4. User selects front or rear camera.
+5. User selects the desired recording quality.
+6. User begins the activity.
+7. GPS tracking starts.
+8. Camera recording starts.
+9. Distance, pace and elapsed time update continuously.
+10. User can stop video recording without stopping GPS recording.
+11. User can restart video recording during the same activity.
+12. User can pause the activity.
+13. User can finish the activity.
+14. The application saves the complete GPS route and associated video clips.
+15. The application generates an activity summary.
+16. The user can create and export a fitness video.
+
+Implement a synchronized timeline between GPS samples, sensor measurements and video timestamps.
+
+Support live or post-processing overlays containing:
+
+- Distance.
+- Current speed.
+- Current pace.
+- Average pace.
+- Elapsed time.
+- Elevation.
+- Heart rate when available.
+- Calories estimated.
+- Route map.
+- Activity name.
+- Trainer name.
+- Personal records.
+- Custom branding.
+
+Support configurable overlay placement.
+
+Do not allow camera failures to destroy recorded GPS activity.
+
+Do not allow GPS interruptions to unnecessarily destroy recorded video.
+
+Provide appropriate thermal, battery and storage warnings.
+
+Respect Android camera foreground-service restrictions and device limitations.
+
+Where simultaneous recording is unsupported, clearly explain the limitation and preserve activity recording.
+
+Provide hands-free recording controls where technically feasible. Avoid requiring users to interact with a screen while cycling or moving through hazardous environments.
+
+## 15. Fitness video editor
+
+Build an integrated video editing system.
+
+Support:
+
+- Video trimming.
+- Clip splitting.
+- Clip merging.
+- Video cropping.
+- Video rotation.
+- Playback speed.
+- Slow motion.
+- Time-lapse where supported.
+- Audio controls.
+- Voiceovers.
+- Text overlays.
+- Captions.
+- Fitness statistics overlays.
+- Workout titles.
+- Exercise names.
+- Before-and-after comparisons.
+- Trainer branding.
+- Logo overlays.
+- Route animations.
+- Thumbnail creation.
+- Video compression.
+- Export quality selection.
+- Vertical 9:16 export.
+- Square 1:1 export.
+- Landscape 16:9 export.
+
+Allow exporting through Android's sharing infrastructure to compatible applications, including:
+
+- TikTok.
+- Instagram.
+- Facebook.
+- YouTube.
+- WhatsApp.
+- Telegram.
+- Local device storage.
+
+Do not claim direct publishing integrations unless supported by authorized APIs.
+
+## 16. Exercise recording mode
+
+Allow users and trainers to record themselves performing exercises.
+
+Include:
+
+- Exercise selection.
+- Recording countdown.
+- Front-view recording.
+- Side-view recording.
+- Multiple recording attempts.
+- Exercise demonstration recording.
+- Set recording.
+- Repetition recording.
+- Workout session recording.
+- Personal exercise video library.
+- Private recording storage.
+- Client-specific recordings.
+- Video feedback.
+- Frame-by-frame playback.
+- Slow-motion analysis.
+- Side-by-side comparisons.
+- Annotation tools.
+- Trainer voice feedback.
+
+---
+
+# PHASE 8: AI COMPUTER VISION AND EXERCISE ANALYSIS
+
+## 17. Human pose estimation
+
+Investigate suitable technologies including:
+
+- MediaPipe Pose.
+- ML Kit Pose Detection.
+- TensorFlow Lite.
+- Other appropriately licensed on-device computer vision models.
+
+Implement supported pose estimation capabilities.
+
+Detect relevant body landmarks including:
+
+- Shoulders.
+- Elbows.
+- Wrists.
+- Hips.
+- Knees.
+- Ankles.
+- Torso orientation.
+- Relevant joint angles.
+
+Implement exercise-specific analysis for supported movements.
+
+Examples:
+
+- Squats.
+- Push-ups.
+- Lunges.
+- Jumping jacks.
+- Bicep curls.
+- Shoulder presses.
+- Planks.
+- Deadlifts where reliably supported.
+- Sit-ups.
+- Burpees.
+- Mountain climbers.
+
+Implement:
+
+- Automatic repetition counting.
+- Set detection.
+- Movement timing.
+- Range-of-motion estimation.
+- Exercise tempo.
+- Joint-angle estimation.
+- Movement consistency.
+- Exercise recognition where validated.
+- Left-right movement comparison.
+- Rest period detection.
+- Confidence scoring.
+
+## 18. Real-time AI exercise feedback
+
+Provide configurable feedback such as:
+
+- Slow down.
+- Complete the movement.
+- Adjust camera position.
+- Move farther from the camera.
+- Improve visibility.
+- Maintain a consistent tempo.
+- Rest period complete.
+- Repetition counted.
+- Set complete.
+
+Implement audio, visual and vibration feedback.
+
+Do not present uncertain pose-estimation results as medical diagnoses or guaranteed injury prevention.
+
+When confidence is insufficient, display uncertainty instead of fabricating feedback.
+
+Prefer on-device processing where practical.
+
+---
+
+# PHASE 9: COMPLETE EXERCISE AND WORKOUT LIBRARY
+
+## 19. Exercise database
+
+Create an extensible exercise content infrastructure capable of supporting thousands of exercises.
+
+Every exercise record should support:
+
+- Exercise name.
+- Alternative names.
+- Exercise category.
+- Primary muscles.
+- Secondary muscles.
+- Difficulty.
+- Required equipment.
+- Exercise instructions.
+- Preparation instructions.
+- Movement instructions.
+- Breathing guidance.
+- Common mistakes.
+- Safety considerations.
+- Alternative exercises.
+- Regression exercises.
+- Progression exercises.
+- Exercise images.
+- Exercise videos.
+- Avatar animations.
+- Supported tracking metrics.
+- Recommended repetition ranges where appropriate.
+- Supported workout types.
+
+Include categories such as:
+
+- Strength training.
+- Bodyweight training.
+- Cardio.
+- HIIT.
+- Cross-training.
+- Functional fitness.
+- Mobility.
+- Flexibility.
+- Yoga.
+- Pilates.
+- Calisthenics.
+- Resistance bands.
+- Dumbbells.
+- Barbells.
+- Kettlebells.
+- Cable machines.
+- Gym machines.
+- Core training.
+- Balance training.
+- Warm-ups.
+- Cool-downs.
+- Running drills.
+- Cycling conditioning.
+- Sports conditioning.
+
+Do not falsely claim thousands of exercises have been populated when only the database structure exists.
+
+Use properly licensed, original or authorized content.
+
+## 20. Workout demonstration videos
+
+Every supported exercise should be capable of displaying:
+
+- Full demonstration video.
+- Short looping demonstration.
+- Front-angle demonstration.
+- Side-angle demonstration.
+- Slow-motion demonstration.
+- Correct technique examples.
+- Written instructions.
+- Muscle group visualization.
+- Avatar demonstration.
+- Audio instructions.
+
+Implement:
+
+- Adaptive video streaming.
+- Local caching where authorized.
+- Offline video downloads where permitted.
+- Video quality selection.
+- Playback speed controls.
+- Closed captions.
+- Full-screen playback.
+- Picture-in-picture where supported.
+- Video progress tracking.
+- Favorite videos.
+- Searchable video library.
+
+Allow verified trainers to upload original instructional videos.
+
+Create a content moderation and copyright reporting system.
+
+---
+
+# PHASE 10: VIRTUAL FITNESS AVATARS
+
+## 21. Selectable virtual fitness partners
+
+Develop a complete virtual workout companion system.
+
+Users must be able to select avatars that exercise alongside them.
+
+The system should support:
+
+- Male-presenting avatars.
+- Female-presenting avatars.
+- Different body types.
+- Different skin tones.
+- Different ages represented as adults.
+- Different clothing styles.
+- Different fitness experience levels.
+- Different animation styles.
+- Realistic 3D avatars.
+- Stylized 3D avatars.
+- Accessible simplified 2D avatars.
+
+Allow users to customize:
+
+- Avatar appearance.
+- Clothing.
+- Hairstyle.
+- Training outfit.
+- Voice.
+- Coaching personality.
+- Preferred language.
+- Training intensity.
+- Workout environment.
+
+Do not require users to choose an avatar based on unrealistic body standards.
+
+## 22. Avatar exercise animation engine
+
+Avatars must perform actual animated exercises, not simply display static images.
+
+Implement:
+
+- Skeletal animation.
+- Exercise-specific animation clips.
+- Animation blending.
+- Repetition synchronization.
+- Tempo adjustment.
+- Rest animations.
+- Warm-up animations.
+- Cool-down animations.
+- Exercise transitions.
+- Camera angle controls.
+- Front and side views.
+- Animation playback speed.
+- Mirrored exercise demonstrations.
+- Looping movement.
+- Audio synchronization.
+
+Investigate appropriate technologies for Android-compatible 3D rendering and animation.
+
+Use licensed GLB, glTF or other suitable assets.
+
+Provide lightweight alternatives for devices that cannot reliably render advanced 3D graphics.
+
+## 23. Virtual group workout system
+
+Allow users to select multiple avatars for a virtual group exercise session.
+
+Support:
+
+- One-on-one virtual coaching.
+- Small virtual fitness classes.
+- Virtual boot camps.
+- Virtual cycling sessions.
+- Virtual running sessions.
+- Virtual yoga classes.
+- Virtual HIIT classes.
+- Virtual strength training sessions.
+
+Allow users to select environments such as:
+
+- Gym.
+- Home studio.
+- Outdoor park.
+- Beach.
+- Running track.
+- Fitness classroom.
+- Mountain environment.
+- Minimalist studio.
+
+Avatars should follow the same workout timeline as the user.
+
+Support synchronized countdowns, exercise transitions, repetition targets and rest periods.
+
+Clearly identify virtual participants as avatars rather than real connected people.
+
+## 24. Camera and avatar combined experience
+
+Create a workout interface capable of displaying:
+
+- User camera feed.
+- Virtual trainer.
+- Exercise demonstration.
+- Repetition counter.
+- Workout timer.
+- Pose landmarks when enabled.
+- Exercise instructions.
+- Heart rate when available.
+- Rest countdown.
+- Next exercise.
+
+Support:
+
+- Split-screen mode.
+- Picture-in-picture mode.
+- Full-screen avatar mode.
+- Full-screen camera mode.
+- Side-by-side movement comparison.
+- Optional augmented reality mode on compatible devices.
+
+---
+
+# PHASE 11: WORKOUT CREATION AND EXECUTION
+
+## 25. Advanced workout builder
+
+Allow users and trainers to create custom workouts.
+
+Support:
+
+- Individual exercises.
+- Sets.
+- Repetitions.
+- Weight.
+- Duration.
+- Distance.
+- Pace.
+- Rest periods.
+- Supersets.
+- Giant sets.
+- Drop sets.
+- Circuits.
+- AMRAP.
+- EMOM.
+- Tabata.
+- Interval training.
+- Progressive overload.
+- Warm-up sequences.
+- Cool-down sequences.
+- Custom instructions.
+- Exercise substitutions.
+- Equipment requirements.
+
+Allow workouts to be saved, duplicated, edited, shared and assigned.
+
+## 26. Workout execution engine
+
+Implement a unified workout session engine.
+
+During workouts display:
+
+- Current exercise.
+- Exercise demonstration.
+- Current set.
+- Target repetitions.
+- Completed repetitions.
+- Target weight.
+- Previous performance.
+- Rest timer.
+- Workout progress.
+- Next exercise.
+- Heart rate when available.
+- Session duration.
+
+Support:
+
+- Skip exercise.
+- Replace exercise.
+- Add exercise.
+- Change weight.
+- Change repetitions.
+- Extend rest.
+- Pause workout.
+- Resume workout.
+- End workout.
+- Recover interrupted workout.
+- Voice control where supported.
+
+## 27. Training program builder
+
+Support:
+
+- Daily programs.
+- Weekly programs.
+- Monthly programs.
+- Multi-month programs.
+- Beginner programs.
+- Strength programs.
+- Running programs.
+- Marathon preparation.
+- Endurance programs.
+- Home workout programs.
+- Gym workout programs.
+- Equipment-free programs.
+- Mobility programs.
+- Sport-specific conditioning.
+
+Implement scheduling, progression rules, recovery days, exercise substitutions and adherence tracking.
+
+---
+
+# PHASE 12: PERSONAL TRAINER PROFESSIONAL PLATFORM
+
+## 28. Trainer dashboard
+
+Create a complete professional fitness trainer workspace.
+
+Include:
+
+- Active clients.
+- Prospective clients.
+- Client progress.
+- Scheduled sessions.
+- Upcoming appointments.
+- Assigned workouts.
+- Completed workouts.
+- Client adherence.
+- Messages.
+- Outstanding payments.
+- Trainer revenue.
+- Business performance.
+- Client retention.
+- Trainer tasks.
+- Content performance.
+
+## 29. Client management
+
+Allow trainers to:
+
+- Invite clients.
+- Create client profiles.
+- Assign workouts.
+- Assign training programs.
+- Schedule sessions.
+- Review workout history.
+- Review authorized activity data.
+- Review client exercise videos.
+- Provide feedback.
+- Track client goals.
+- Record session notes.
+- Create progress reports.
+- Manage client communications.
+- Archive client relationships.
+
+Client health and activity data must only be shared with appropriate consent.
+
+## 30. Trainer education academy
+
+Build an educational system for users who want to become fitness trainers.
+
+Include learning modules covering:
+
+- Human anatomy.
+- Exercise physiology.
+- Muscle groups.
+- Biomechanics.
+- Exercise programming.
+- Strength training principles.
+- Cardiovascular training.
+- Mobility.
+- Flexibility.
+- Recovery.
+- Exercise demonstrations.
+- Client communication.
+- Professional ethics.
+- Scope of practice.
+- Fitness business management.
+- Client assessment.
+- Professional documentation.
+- Exercise modifications.
+- Inclusive coaching.
+
+Implement:
+
+- Courses.
+- Lessons.
+- Video lessons.
+- Interactive anatomy diagrams.
+- Quizzes.
+- Practice examinations.
+- Flashcards.
+- Learning progress.
+- Practical exercise demonstrations.
+- Video-based assignments.
+- Instructor feedback.
+- Course completion records.
+
+Do not claim that internal course completion automatically constitutes an accredited professional certification.
+
+## 31. Trainer practical assessment
+
+Allow aspiring trainers to:
+
+- Record exercise demonstrations.
+- Explain exercise techniques.
+- Submit coaching videos.
+- Create sample workout programs.
+- Complete simulated client assessments.
+- Practice exercise modifications.
+- Receive structured feedback.
+- Build a professional portfolio.
+- Track competencies.
+
+## 32. Trainer marketplace
+
+Create an optional marketplace where trainers can:
+
+- Publish professional profiles.
+- Display verified qualifications.
+- Publish specialties.
+- Set availability.
+- List training services.
+- Sell workout programs.
+- Offer online coaching.
+- Offer in-person coaching.
+- Receive bookings.
+- Receive reviews.
+- Manage pricing.
+- Manage service packages.
+
+Include client search and filtering by:
+
+- Location.
+- Specialty.
+- Experience.
+- Availability.
+- Price.
+- Training format.
+- Verified credentials.
+
+---
+
+# PHASE 13: LIVE FITNESS AND REMOTE COACHING
+
+## 33. Live training sessions
+
+Implement infrastructure for:
+
+- One-on-one video coaching.
+- Group video sessions.
+- Live fitness classes.
+- Scheduled virtual sessions.
+- Trainer demonstrations.
+- Screen sharing where supported.
+- Microphone controls.
+- Camera controls.
+- Participant management.
+- Session attendance.
+- Session recording with explicit consent.
+- Live chat.
+- Session feedback.
+
+Use an appropriate secure real-time communications implementation.
+
+Support low-bandwidth operation and reconnection.
+
+## 34. Remote trainer monitoring
+
+With client authorization, allow trainers to view:
+
+- Active workout progress.
+- Completed exercises.
+- Session duration.
+- Repetitions.
+- Heart rate when available.
+- Workout adherence.
+- Exercise videos.
+- Activity summaries.
+
+Implement permission controls and revocation.
+
+Do not expose live client locations without explicit, activity-specific authorization.
+
+---
+
+# PHASE 14: NUTRITION AND HYDRATION
+
+## 35. Nutrition tracking infrastructure
+
+Build an extensible nutrition management system.
+
+Support:
+
+- Food logging.
+- Meal logging.
+- Breakfast.
+- Lunch.
+- Dinner.
+- Snacks.
+- Food search.
+- Barcode scanning.
+- Custom foods.
+- Recipe creation.
+- Meal templates.
+- Portion sizes.
+- Calorie estimates.
+- Protein.
+- Carbohydrates.
+- Fat.
+- Fiber.
+- Selected micronutrients.
+- Water intake.
+
+Integrate authorized food databases where appropriate.
+
+## 36. AI-assisted meal logging
+
+Allow users to:
+
+- Photograph meals.
+- Describe meals using text.
+- Describe meals using voice.
+- Review suggested food identification.
+- Adjust portion estimates.
+- Confirm entries before saving.
+
+Clearly label AI-generated nutrition values as estimates.
+
+## 37. Hydration system
+
+Implement:
+
+- Water intake logging.
+- Custom bottle sizes.
+- Hydration reminders.
+- Daily intake history.
+- Workout hydration logging.
+- Configurable goals.
+
+Avoid presenting generalized hydration targets as universally appropriate.
+
+---
+
+# PHASE 15: HEALTH CONNECT, WEARABLES AND FITNESS DEVICES
+
+## 38. Android Health Connect
+
+Integrate Health Connect using appropriate permissions and current Android requirements.
+
+Where supported, synchronize:
+
+- Steps.
+- Exercise sessions.
+- Distance.
+- Active calories.
+- Total calories.
+- Heart rate.
+- Resting heart rate.
+- Sleep sessions.
+- Weight.
+- Height.
+- Body measurements.
+- Cycling metrics.
+- Relevant exercise routes where permitted.
+
+Implement:
+
+- Granular permissions.
+- Data provenance.
+- Synchronization status.
+- Duplicate prevention.
+- Conflict resolution.
+- Read and write authorization.
+- Permission revocation.
+- Historical synchronization within allowed limits.
+
+## 39. Wear OS companion application
+
+Where feasible, develop a Wear OS companion experience.
+
+Support:
+
+- Start workout.
+- Pause workout.
+- Resume workout.
+- End workout.
+- Heart-rate display.
+- Distance display.
+- Pace display.
+- Workout timer.
+- Repetition tracking.
+- Rest timer.
+- Vibration alerts.
+- Exercise selection.
+- Phone synchronization.
+
+Use supported Wear OS Health Services and sensor APIs.
+
+## 40. Bluetooth fitness devices
+
+Support compatible Bluetooth Low Energy devices, including:
+
+- Heart-rate monitors.
+- Cycling cadence sensors.
+- Cycling speed sensors.
+- Power meters.
+- Compatible fitness equipment.
+- Compatible smart scales.
+
+Implement device discovery, pairing, reconnection, data validation and connection status.
+
+Do not fabricate readings when devices are disconnected.
+
+---
+
+# PHASE 16: ALARMS, TIMERS AND NOTIFICATIONS
+
+## 41. Complete fitness alarm system
+
+Implement:
+
+- Wake-up reminders.
+- Workout reminders.
+- Scheduled training reminders.
+- Running reminders.
+- Hydration reminders.
+- Meal reminders.
+- Rest reminders.
+- Trainer appointment reminders.
+- Client check-in reminders.
+- Recovery reminders.
+- Custom recurring reminders.
+
+Support:
+
+- Daily recurrence.
+- Weekly recurrence.
+- Custom days.
+- Custom times.
+- Snooze.
+- Dismiss.
+- Notification actions.
+- Time-zone changes.
+- Device restart recovery.
+- Quiet hours.
+- User-defined sounds where supported.
+
+Use Android notification channels, WorkManager and AlarmManager as appropriate.
+
+Request exact-alarm access only when necessary and permitted.
+
+## 42. Advanced workout timers
+
+Implement:
+
+- Stopwatch.
+- Countdown timer.
+- Interval timer.
+- Tabata timer.
+- EMOM timer.
+- Circuit timer.
+- Rest timer.
+- Running interval timer.
+- Custom multi-stage timers.
+
+Support sound, voice and vibration cues.
+
+Timers must remain accurate when the screen is off or the application is temporarily backgrounded, subject to platform restrictions.
+
+---
+
+# PHASE 17: ARTIFICIAL INTELLIGENCE FITNESS ASSISTANT
+
+## 43. AI fitness coaching engine
+
+Create an AI assistant capable of interacting with authorized application data.
+
+Support:
+
+- Conversational workout planning.
+- Exercise explanations.
+- Workout recommendations.
+- Training program generation.
+- Workout substitutions.
+- Equipment-based workouts.
+- Schedule-based workouts.
+- Performance summaries.
+- Fitness education.
+- Running plan assistance.
+- Trainer education.
+- Client progress summaries.
+- Workout history analysis.
+
+The AI should understand the difference between actual recorded data and user-reported information.
+
+Implement structured outputs and validation before AI-generated workouts are added to the application.
+
+## 44. Adaptive training intelligence
+
+Use appropriate recorded data to identify:
+
+- Training consistency.
+- Workout completion.
+- Exercise performance.
+- Changes in training volume.
+- Changes in running performance.
+- Recovery patterns.
+- Exercise preferences.
+- Equipment availability.
+- Schedule constraints.
+
+Allow users to review and approve suggested program modifications.
+
+Do not automatically make high-risk changes to exercise intensity.
+
+Do not diagnose medical conditions.
+
+## 45. AI voice assistant
+
+Support:
+
+- Voice-based exercise selection.
+- Voice-based workout logging.
+- Start workout.
+- Pause workout.
+- Resume workout.
+- End workout.
+- Record set.
+- Record repetitions.
+- Extend rest.
+- Read workout statistics.
+- Explain next exercise.
+
+Implement speech recognition and text-to-speech using appropriate Android services.
+
+Support hands-free operation where practical.
+
+---
+
+# PHASE 18: FITNESS SOCIAL NETWORK
+
+## 46. Community infrastructure
+
+Build a privacy-controlled fitness social platform.
+
+Support:
+
+- User profiles.
+- Trainer profiles.
+- Following.
+- Followers.
+- Friends.
+- Activity feeds.
+- Workout posts.
+- Exercise videos.
+- Photos.
+- Activity maps.
+- Comments.
+- Reactions.
+- Achievements.
+- Fitness groups.
+- Running clubs.
+- Cycling clubs.
+- Gym communities.
+- Trainer communities.
+
+Implement reporting, blocking, moderation and privacy controls.
+
+## 47. Challenges and competitions
+
+Support:
+
+- Step challenges.
+- Running distance challenges.
+- Cycling distance challenges.
+- Workout consistency challenges.
+- Strength challenges.
+- Community challenges.
+- Trainer-created challenges.
+- Team challenges.
+- Personal challenges.
+
+Implement:
+
+- Leaderboards.
+- Achievement badges.
+- Completion tracking.
+- Challenge invitations.
+- Fair participation rules.
+- Suspicious activity detection.
+- Privacy-controlled rankings.
+
+Avoid promoting unsafe competition or excessive training.
+
+## 48. Strava-style segments
+
+Develop an original segment system where permitted by available route data.
+
+Support:
+
+- User-created route segments.
+- Segment start and finish points.
+- Segment matching.
+- Segment completion.
+- Personal segment records.
+- Historical comparisons.
+- Opt-in leaderboards.
+- GPS accuracy validation.
+- Suspicious performance detection.
+
+Do not import or reproduce proprietary Strava segment databases without authorization.
+
+---
+
+# PHASE 19: FITNESS ANALYTICS AND REPORTING
+
+## 49. Personal analytics dashboard
+
+Create interactive dashboards showing:
+
+- Daily activity.
+- Weekly activity.
+- Monthly activity.
+- Annual activity.
+- Workout frequency.
+- Total workout duration.
+- Total distance.
+- Training volume.
+- Strength progression.
+- Exercise history.
+- Personal records.
+- Workout adherence.
+- Weight trends where enabled.
+- Body measurements where enabled.
+- Heart-rate trends.
+- Sleep trends where authorized.
+- Nutrition trends.
+- Hydration trends.
+
+Support date filtering, comparisons and detailed drill-down views.
+
+## 50. Progress documentation
+
+Implement:
+
+- Progress photos.
+- Private photo albums.
+- Body measurement logging.
+- Before-and-after comparisons.
+- Workout milestones.
+- Goal history.
+- Personal notes.
+- Progress reports.
+- Trainer feedback.
+
+Provide strict privacy controls for sensitive images and measurements.
+
+## 51. Data export
+
+Support appropriate exports including:
+
+- CSV.
+- JSON.
+- PDF reports.
+- GPX.
+- TCX where appropriate.
+- FIT where supported by an appropriate implementation.
+- Workout summaries.
+- Trainer reports.
+- Client progress reports.
+- Activity videos.
+
+Include timestamps, units, data provenance and relevant measurement limitations.
+
+---
+
+# PHASE 20: TRAINER BUSINESS MANAGEMENT
+
+## 52. Fitness business infrastructure
+
+Create a business management workspace for professional trainers.
+
+Include:
+
+- Client CRM.
+- Leads.
+- Sales pipeline.
+- Consultation scheduling.
+- Service packages.
+- Appointment calendar.
+- Client onboarding.
+- Agreements.
+- Consent forms.
+- Session records.
+- Invoices.
+- Payments.
+- Receipts.
+- Revenue reporting.
+- Expenses.
+- Subscription management.
+- Client retention analytics.
+
+## 53. Booking and scheduling
+
+Implement:
+
+- Trainer availability.
+- Calendar views.
+- Appointment creation.
+- Client booking.
+- Appointment confirmation.
+- Rescheduling.
+- Cancellation.
+- Recurring sessions.
+- Group sessions.
+- Waiting lists.
+- Appointment reminders.
+- Time-zone handling.
+
+## 54. Payments and monetization
+
+Support appropriate monetization options:
+
+- Free user accounts.
+- Premium fitness subscriptions.
+- Professional trainer subscriptions.
+- Paid workout programs.
+- Paid coaching packages.
+- Paid fitness courses.
+- Live class purchases.
+- Marketplace commissions.
+- Gym business subscriptions.
+
+Use Google Play Billing where required by current policies.
+
+Use appropriate external payment infrastructure only for eligible transactions.
+
+Implement:
+
+- Payment verification.
+- Subscription entitlement management.
+- Refund status.
+- Purchase restoration.
+- Receipt management.
+- Webhook validation.
+- Transaction reconciliation.
+
+Do not hardcode live payment credentials.
+
+---
+
+# PHASE 21: FITNESS CONTENT CREATOR STUDIO
+
+## 55. Creator infrastructure
+
+Allow fitness trainers and creators to produce professional content.
+
+Include:
+
+- Video recording.
+- Workout demonstration recording.
+- Exercise tutorials.
+- Voiceover recording.
+- Teleprompter.
+- Script writing.
+- AI-assisted caption creation.
+- Video thumbnails.
+- Fitness statistic overlays.
+- Trainer branding.
+- Content scheduling where supported.
+- Draft management.
+- Content library.
+- Export presets.
+
+## 56. Automated activity recap videos
+
+After a recorded workout, allow the user to generate an editable activity recap.
+
+Combine:
+
+- Recorded camera clips.
+- GPS route animation.
+- Workout statistics.
+- Exercise highlights.
+- Personal records.
+- Workout title.
+- Trainer branding.
+- User-selected audio that they have rights to use.
+
+Support different recap lengths and social media aspect ratios.
+
+---
+
+# PHASE 22: OFFLINE-FIRST INFRASTRUCTURE
+
+## 57. Offline functionality
+
+Core functionality must continue without internet access where technically possible.
+
+Support offline:
+
+- GPS recording.
+- Camera recording.
+- Workout execution.
+- Workout timers.
+- Exercise logging.
+- Previously downloaded exercise demonstrations.
+- Previously downloaded training programs.
+- Personal records.
+- Local activity history.
+- Local workout creation.
+- Local video editing.
+- Supported on-device AI processing.
+
+Implement:
+
+- Local database.
+- Pending synchronization queue.
+- Retry logic.
+- Conflict resolution.
+- Background synchronization.
+- Media upload resumption.
+- Synchronization progress.
+- Network-aware behavior.
+
+Do not promise offline Google Maps functionality beyond what the selected APIs and licensing permit.
+
+---
+
+# PHASE 23: SECURITY, PRIVACY AND SAFETY
+
+## 58. Application security
+
+Implement:
+
+- Secure authentication.
+- Role-based access control.
+- Server-side authorization.
+- Encrypted network communication.
+- Secure token storage.
+- Android Keystore.
+- Sensitive data protection.
+- Session management.
+- Rate limiting.
+- Input validation.
+- Secure media uploads.
+- Signed media access where appropriate.
+- Audit logging.
+- Dependency vulnerability scanning.
+- Secure configuration management.
+- Account deletion.
+- Data retention controls.
+
+Never embed unrestricted API keys or server secrets in the Android application.
+
+## 59. Fitness data privacy
+
+Implement granular privacy settings for:
+
+- Workout history.
+- GPS routes.
+- Home location.
+- Body measurements.
+- Progress photographs.
+- Exercise recordings.
+- Nutrition data.
+- Health Connect data.
+- Trainer access.
+- Social posts.
+- Live location.
+
+Private activities should remain private by default unless the user explicitly chooses otherwise.
+
+Implement location privacy zones and controlled activity sharing.
+
+Do not use sensitive health data for unauthorized advertising or unrelated profiling.
+
+## 60. Outdoor activity safety
+
+Implement optional:
+
+- Trusted contact configuration.
+- Live activity sharing.
+- User-controlled location sharing.
+- Activity check-ins.
+- Route deviation notifications.
+- Configurable emergency contact shortcuts.
+- Weather warnings when reliable data is available.
+- Low-battery warnings.
+- GPS signal warnings.
+
+Do not represent the application as a guaranteed emergency response service.
+
+Do not automatically contact emergency services based on unvalidated sensor readings.
+
+---
+
+# PHASE 24: ADMINISTRATION AND CONTENT MANAGEMENT
+
+## 61. Administrative infrastructure
+
+Create an appropriate secure administrative interface for:
+
+- User management.
+- Trainer verification.
+- Exercise library management.
+- Video content management.
+- Avatar asset management.
+- Course management.
+- Marketplace management.
+- Subscription management.
+- Reported content.
+- Moderation.
+- Feature flags.
+- Application configuration.
+- Notification management.
+- API usage monitoring.
+- Storage usage.
+- System performance.
+- Audit logs.
+
+Administrative permissions must be enforced by the backend, not merely hidden in the Android interface.
+
+---
+
+# PHASE 25: USER INTERFACE AND NAVIGATION
+
+## 62. Unified application navigation
+
+Inspect existing navigation and expand it intelligently.
+
+Do not place every feature in the bottom navigation bar.
+
+Recommended primary navigation:
+
+1. Home.
+2. Train.
+3. Record.
+4. Community.
+5. Profile.
+
+Provide contextual workspaces for:
+
+- GPS activities.
+- Camera recording.
+- Exercise library.
+- Workout builder.
+- Virtual avatars.
+- Nutrition.
+- Analytics.
+- Trainer academy.
+- Trainer dashboard.
+- Client management.
+- Business management.
+- Content creation.
+- Settings.
+
+Allow trainer accounts to access a dedicated professional workspace.
+
+## 63. Home dashboard
+
+Create a personalized dashboard containing relevant information such as:
+
+- Today's workout.
+- Start workout.
+- Start run.
+- Start recording.
+- Today's activity.
+- Scheduled sessions.
+- Fitness goals.
+- Recent achievements.
+- Recovery information where available.
+- Upcoming reminders.
+- AI coach.
+- Trainer messages.
+- Recommended exercises.
+
+Avoid clutter and excessive decorative cards.
+
+## 64. Activity recording screen
+
+Create a professional real-time interface featuring:
+
+- Map.
+- Current distance.
+- Pace.
+- Speed.
+- Duration.
+- Heart rate where available.
+- Camera preview.
+- Recording indicator.
+- GPS accuracy.
+- Battery status.
+- Pause button.
+- Finish button.
+- Camera toggle.
+- Audio feedback controls.
+
+Provide customizable layouts for different activities.
+
+## 65. Virtual workout screen
+
+Include:
+
+- Animated avatar.
+- Exercise demonstration.
+- User camera preview when enabled.
+- Repetition count.
+- Set count.
+- Rest countdown.
+- Workout progress.
+- Audio coaching.
+- Next exercise.
+- Exercise instructions.
+
+Use smooth transitions without compromising device performance.
+
+---
+
+# PHASE 26: DATABASE AND BACKEND EXPANSION
+
+## 66. Data model requirements
+
+Inspect existing schemas before creating new entities.
+
+Where required, support entities for:
+
+- Users.
+- Profiles.
+- Roles.
+- Trainers.
+- Trainer qualifications.
+- Clients.
+- Trainer-client relationships.
+- Exercises.
+- Muscle groups.
+- Exercise media.
+- Workout templates.
+- Training programs.
+- Workout sessions.
+- Exercise sets.
+- Repetitions.
+- GPS activities.
+- GPS samples.
+- Activity splits.
+- Routes.
+- Segments.
+- Segment performances.
+- Personal records.
+- Sensor readings.
+- Wearable devices.
+- Media recordings.
+- Video clips.
+- Video projects.
+- Pose analysis sessions.
+- Avatars.
+- Animation assets.
+- Virtual workout sessions.
+- Nutrition records.
+- Meals.
+- Foods.
+- Hydration records.
+- Body measurements.
+- Progress photos.
+- Goals.
+- Reminders.
+- Notifications.
+- Courses.
+- Lessons.
+- Assessments.
+- Bookings.
+- Payments.
+- Subscriptions.
+- Invoices.
+- Messages.
+- Communities.
+- Posts.
+- Comments.
+- Challenges.
+- Achievements.
+- Privacy permissions.
+- External integrations.
+- Synchronization jobs.
+- Audit logs.
+
+Implement proper relationships, indexes, ownership controls and migration strategies.
+
+Do not destroy existing user data.
+
+## 67. Media storage architecture
+
+Separate structured application data from large media files.
+
+Implement:
+
+- Private media storage.
+- Resumable uploads.
+- Upload progress.
+- Media compression.
+- Thumbnail generation.
+- Media metadata.
+- Storage quotas.
+- Access permissions.
+- Secure downloads.
+- Orphaned file cleanup.
+- User-controlled deletion.
+- Appropriate retention policies.
+
+---
+
+# PHASE 27: PERFORMANCE AND DEVICE COMPATIBILITY
+
+## 68. Performance optimization
+
+Optimize for:
+
+- Application startup.
+- Screen transitions.
+- GPS recording.
+- Camera recording.
+- Simultaneous camera and GPS operation.
+- Real-time pose estimation.
+- 3D avatar rendering.
+- Video playback.
+- Video editing.
+- Database queries.
+- Network synchronization.
+- Battery consumption.
+- Memory consumption.
+- Storage usage.
+
+Use profiling tools and physical-device testing.
+
+Implement quality settings and graceful degradation for lower-performance devices.
+
+Prevent unnecessary continuous sensor usage.
+
+## 69. Android permissions
+
+Audit and implement only necessary permissions.
+
+Handle:
+
+- Camera.
+- Microphone.
+- Precise and approximate location.
+- Background location where genuinely required and approved.
+- Notifications.
+- Bluetooth.
+- Activity recognition.
+- Health Connect permissions.
+- Foreground service permissions.
+- Media access.
+- Exact alarms where justified.
+
+Every permission must have:
+
+- A clear purpose.
+- Appropriate request timing.
+- Denial handling.
+- Revocation handling.
+- Functional fallback where possible.
+
+---
+
+# PHASE 28: TESTING AND QUALITY ASSURANCE
+
+## 70. Mandatory automated testing
+
+Implement appropriate:
+
+- Unit tests.
+- Integration tests.
+- Database migration tests.
+- UI tests.
+- API tests.
+- Authentication tests.
+- Authorization tests.
+- GPS recording tests.
+- Camera recording tests.
+- Video processing tests.
+- Workout execution tests.
+- Timer tests.
+- Offline synchronization tests.
+- Subscription tests.
+- Security tests.
+- Performance tests.
+- Accessibility tests.
+
+## 71. Critical end-to-end acceptance scenarios
+
+The application must pass the following workflows.
+
+### Scenario A: Running with camera
+
+A user starts an outdoor run, records themselves using the front camera, switches between supported camera modes, records distance and pace, pauses video without ending the run, resumes recording, finishes the activity and exports a video with accurate synchronized statistics.
+
+### Scenario B: GPS interruption
+
+A user temporarily loses GPS signal. The application preserves valid recorded data, identifies the interruption and resumes recording when possible without inventing missing coordinates.
+
+### Scenario C: Virtual fitness session
+
+A user selects an avatar, chooses a workout, enables exercise demonstrations, completes synchronized exercises and saves the workout history.
+
+### Scenario D: AI repetition counting
+
+A user records a supported exercise. The application detects repetitions, reports confidence, allows corrections and stores the results.
+
+### Scenario E: Professional trainer
+
+A trainer creates a client profile, assigns a workout, schedules a session, reviews the client's authorized exercise video, provides feedback and generates a progress report.
+
+### Scenario F: Trainer education
+
+An aspiring trainer completes lessons, watches demonstrations, submits a practical exercise video, completes an assessment and receives an accurately labeled course completion record.
+
+### Scenario G: Offline workout
+
+A user completes a downloaded workout without internet access. The application preserves the workout and synchronizes it when connectivity returns.
+
+### Scenario H: Health Connect
+
+A user grants specific Health Connect permissions. The application imports supported data, prevents duplicates and stops accessing revoked data.
+
+### Scenario I: Google Places
+
+A user searches for nearby gyms, selects a location, views permitted business information and obtains directions through an authorized service.
+
+### Scenario J: Strava
+
+A user connects an authorized Strava account and completes a supported synchronization workflow. The application correctly handles expired authorization and prevents duplicate activities.
+
+### Scenario K: Application interruption
+
+An active workout is interrupted by an application crash or supported process termination scenario. The application recovers persisted workout data without claiming unsupported recording continuity.
+
+### Scenario L: Fitness alarms
+
+A user schedules a workout reminder, restarts the device and receives the reminder according to supported Android scheduling behavior.
+
+### Scenario M: Privacy
+
+A user records an activity near their home and shares a privacy-protected version. Sensitive start and finish locations are not exposed.
+
+### Scenario N: Video content creation
+
+A trainer records an exercise demonstration, adds captions and branding, edits the clip and exports it successfully.
+
+### Scenario O: Account authorization
+
+A user cannot access another user's private recordings, workout history, client records or health information without valid authorization.
+
+---
+
+# PHASE 29: IMPLEMENTATION ORDER
+
+## 72. Mandatory development sequence
+
+Execute the project in controlled stages.
+
+### Stage 1: Investigation
+
+- Audit existing code.
+- Build the feature matrix.
+- Identify missing systems.
+- Identify broken systems.
+- Establish architecture.
+- Create migration plans.
+- Establish baseline tests.
+
+### Stage 2: Core fitness infrastructure
+
+- Repair authentication.
+- Repair navigation.
+- Expand fitness profiles.
+- Expand exercise database.
+- Complete workout builder.
+- Complete workout execution.
+- Implement reliable local storage.
+
+### Stage 3: Activity recording
+
+- Implement GPS engine.
+- Implement activity analytics.
+- Implement Google Maps.
+- Implement Google Places.
+- Implement route management.
+
+### Stage 4: Camera and media
+
+- Implement camera recording.
+- Implement simultaneous GPS and camera recording.
+- Implement synchronized overlays.
+- Implement media storage.
+- Implement video editing.
+
+### Stage 5: Virtual fitness and AI
+
+- Implement exercise demonstrations.
+- Implement avatar selection.
+- Implement avatar animations.
+- Implement virtual workout sessions.
+- Implement pose estimation.
+- Implement repetition counting.
+
+### Stage 6: Trainer platform
+
+- Implement trainer dashboard.
+- Implement client management.
+- Implement training assignments.
+- Implement trainer academy.
+- Implement practical assessments.
+- Implement trainer communications.
+
+### Stage 7: Expanded ecosystem
+
+- Implement nutrition.
+- Implement hydration.
+- Implement Health Connect.
+- Implement wearable integrations.
+- Implement alarms.
+- Implement notifications.
+- Implement social features.
+- Implement challenges.
+
+### Stage 8: Business infrastructure
+
+- Implement bookings.
+- Implement subscriptions.
+- Implement payments.
+- Implement marketplace.
+- Implement trainer business analytics.
+- Implement creator studio.
+
+### Stage 9: Production hardening
+
+- Security testing.
+- Performance testing.
+- Physical-device testing.
+- Accessibility testing.
+- Offline testing.
+- Data migration testing.
+- Privacy verification.
+- Google Play policy review.
+- Release preparation.
+
+Do not advance past a stage when critical acceptance criteria remain broken.
+
+---
+
+# PHASE 30: DEVELOPMENT RULES
+
+## 73. Non-negotiable engineering requirements
+
+Do not:
+
+- Replace the existing application unnecessarily.
+- Delete working functionality.
+- Destroy existing user data.
+- Create duplicate systems.
+- Create fake integrations.
+- Create buttons that do nothing.
+- Create fake activity statistics.
+- Create fake trainer profiles represented as real people.
+- Create fake health readings.
+- Use static images as substitutes for functional animated avatars.
+- Use hardcoded videos as a substitute for a real media infrastructure.
+- Claim Google Maps works without valid configuration.
+- Claim Strava works without authorized integration.
+- Claim camera recording works without device testing.
+- Claim production readiness solely because the application compiles.
+- Hide errors.
+- Hardcode private credentials.
+- Copy proprietary source code.
+- Ignore Android permission restrictions.
+- Leave critical user journeys unfinished.
+
+Every implemented feature must have an appropriate interface, business logic, storage mechanism, error handling, security controls and testing.
+
+---
+
+# PHASE 31: FINAL DELIVERY REQUIREMENTS
+
+## 74. Required deliverables
+
+Provide:
+
+1. Existing application audit.
+2. Competitive feature matrix.
+3. Missing feature inventory.
+4. Architecture documentation.
+5. Updated Android source code.
+6. Backend source code where applicable.
+7. Database migrations.
+8. API integration documentation.
+9. GPS recording documentation.
+10. Camera recording documentation.
+11. Simultaneous GPS and video recording documentation.
+12. Avatar animation infrastructure.
+13. Exercise video infrastructure.
+14. AI pose estimation infrastructure.
+15. Trainer platform.
+16. Trainer education academy.
+17. Health Connect integration.
+18. Wearable integration documentation.
+19. Google Maps configuration documentation.
+20. Google Places configuration documentation.
+21. Strava integration documentation.
+22. Automated test suite.
+23. Physical-device testing checklist.
+24. Security audit.
+25. Privacy audit.
+26. Performance report.
+27. Android permission inventory.
+28. Environment configuration template.
+29. Build instructions.
+30. Debug APK where build infrastructure permits.
+31. Release AAB preparation instructions.
+32. Google Play release checklist.
+33. Third-party license inventory.
+34. External API cost and dependency inventory.
+35. Final feature coverage report.
+
+## 75. Completion reporting
+
+For every feature, report:
+
+- Implemented.
+- Partially implemented.
+- Not implemented.
+- Requires credentials.
+- Requires third-party approval.
+- Requires licensed content.
+- Requires physical-device testing.
+- Blocked by technical limitations.
+
+Include exact source files, test results and outstanding issues.
+
+Do not report unverified functionality as complete.
+
+## 76. Final execution instruction
+
+Begin by inspecting the existing Android repository.
+
+Do not stop after producing a development plan.
+
+After the audit, implement the required additions in controlled stages.
+
+Preserve working infrastructure, repair broken systems, add missing functionality, connect all relevant components and continuously test the application.
+
+The final objective is a unified Android fitness ecosystem combining independent activity tracking, GPS navigation, professional fitness coaching, exercise recording, workout demonstrations, animated virtual fitness companions, AI exercise analysis, trainer education, social fitness, nutrition, wearable integration and fitness business management.
+
+Build the actual functionality.
+
+Do not merely describe it.
+
+Do not substitute visual prototypes for working systems.
+
+Continue until all feasible requirements have been implemented and verified, with every remaining external dependency or limitation explicitly documented.

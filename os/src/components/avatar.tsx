@@ -232,7 +232,7 @@ export function AvatarFigure({
             onError={() => setImgFailed(true)}
             className={cn(
               "h-full w-full object-cover",
-              mode === "preset" && "scale-[1.12]",
+              mode === "preset" && (preset?.focalClass ?? "scale-[1.12]"),
             )}
           />
         ) : (

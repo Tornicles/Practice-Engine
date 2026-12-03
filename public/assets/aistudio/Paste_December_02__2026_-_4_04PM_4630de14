@@ -1,0 +1,986 @@
+Continue developing the existing Android fitness application.
+
+This is PROMPT 06 OF 08 in the original implementation sequence:
+
+PROMPT 06:
+Professional Trainer Academy, Interactive Anatomy, Structured Courses, AI Simulated Clients, Practical Assessments, Client Management and Live Coaching.
+
+Build on the infrastructure and features established in Prompts 01–05.
+
+Prompt 05 introduced the artificial intelligence layer, specialized fitness agents, sports science support, adaptive coaching, nutrition, recovery intelligence and predictive performance.
+
+Use those capabilities to create a complete trainer education and coaching experience.
+
+The application must support someone progressing from learning fitness fundamentals to practising coaching skills, receiving structured feedback, managing authorized clients and conducting coaching sessions.
+
+Preserve the existing application, navigation, visual design, human coach identities and working features.
+
+Inspect the actual implementation before making changes. A previous prompt or a clickable screen is not evidence that its underlying functionality has been completed.
+
+==================================================
+1. INSPECT THE EXISTING APPLICATION
+==================================================
+
+Before implementation, inspect:
+
+- The Android project and its architecture.
+- Authentication and user profiles.
+- Onboarding and user roles.
+- Navigation and existing screens.
+- Exercise and workout libraries.
+- Program creation and assignment.
+- Human coach and avatar implementations.
+- Camera capture and video recording.
+- Media storage and playback.
+- Existing course, lesson and quiz screens.
+- Client records and trainer workspaces.
+- AI services and specialized agents from Prompt 05.
+- Notifications and scheduling.
+- Backend APIs and database models.
+- Local storage and synchronization.
+- Existing tests, build configuration and deployment requirements.
+
+Identify which capabilities are:
+
+1. Implemented and working.
+2. Partially implemented.
+3. Present only as interface elements.
+4. Disconnected from real data or services.
+5. Missing entirely.
+6. Blocked by unavailable assets, credentials or external configuration.
+
+Reuse existing components and services where they satisfy the requirements.
+
+Extend incomplete implementations instead of creating competing versions of the same user, exercise, workout, course or client.
+
+If the supplied project includes an HTML frontend but no native Android application, distinguish those deliverables accurately. Inspect and extend an existing Android project if present; otherwise establish the Android project explicitly.
+
+Produce a concise implementation map, then continue with the work.
+
+==================================================
+2. BUILD ONE CONNECTED LEARNING AND COACHING JOURNEY
+==================================================
+
+The central experience must support this complete journey:
+
+Choose a learning pathway
+→ complete a baseline knowledge check
+→ enroll in a course
+→ study a lesson
+→ explore the relevant anatomy
+→ watch the associated exercise demonstration
+→ practise with a fictional client
+→ complete a knowledge assessment
+→ record a practical assignment
+→ submit the evidence
+→ receive an assessor’s review
+→ revise the submission if necessary
+→ complete the applicable learning requirements
+→ manage an authorized client assignment
+→ conduct a coaching session
+→ review the outcome.
+
+Every step must connect to the appropriate records, permissions, progress and next actions.
+
+The learner should always understand:
+
+- What they are learning.
+- Why the current activity matters.
+- What they have completed.
+- What still requires work.
+- Whether feedback is automated or assessor-authored.
+- Whether an assessment is practice or graded.
+- What a completion record actually represents.
+
+Keep the existing personal fitness experience available alongside the academy.
+
+An aspiring trainer should be able to switch between their own training and their professional learning without creating another account or losing their progress.
+
+==================================================
+3. CREATE THE ACADEMY HOME AND LEARNING PATHWAYS
+==================================================
+
+Build a dedicated Academy area with:
+
+- Continue learning.
+- Current enrollments.
+- Recommended next lessons.
+- Required practical assignments.
+- Upcoming assessments.
+- Submitted work awaiting review.
+- Feedback requiring a response.
+- Scheduled coaching practice.
+- Completed learning records.
+- Saved reference material.
+- Downloaded offline content.
+
+Create learning pathways suitable for:
+
+- A beginner exploring fitness coaching.
+- An aspiring personal trainer.
+- A trainer refreshing foundational knowledge.
+- A trainer improving exercise instruction.
+- A trainer learning client communication.
+- A trainer learning online coaching.
+- A trainer developing a selected specialty.
+
+Pathways must reference actual courses and learning activities.
+
+Recommendations should use the learner’s selected goals, completed work and observed knowledge gaps. Show a short explanation for the recommendation.
+
+Keep baseline knowledge checks separate from professional qualification decisions.
+
+A baseline result may recommend a starting point. It must not automatically grant a credential or claim that the person is professionally competent.
+
+==================================================
+4. AUTHOR A COMPLETE FOUNDATION LEARNING PATH
+==================================================
+
+Deliver at least one complete foundation pathway with eight substantive modules and a minimum of three lessons per module.
+
+The initial pathway must include:
+
+MODULE 1 — The professional coaching role
+- Responsibilities and professional boundaries.
+- Communication, listening and goal clarification.
+- Client intake, informed participation and appropriate referral.
+
+MODULE 2 — Functional anatomy
+- Major anatomical regions and structures relevant to exercise.
+- Muscles, joints and movement relationships.
+- Connecting anatomy to the exercise library.
+
+MODULE 3 — Movement and exercise instruction
+- Exercise setup and demonstration.
+- Observable movement patterns.
+- Coaching cues, alternatives and appropriate adaptations.
+
+MODULE 4 — Strength training foundations
+- Training variables and their practical use.
+- Exercise selection and session structure.
+- Progression, tracking and review.
+
+MODULE 5 — Cardiovascular and activity planning
+- Structuring activity sessions.
+- Interpreting activity records and their limitations.
+- Adapting plans to goals, experience and available time.
+
+MODULE 6 — Program design and individualization
+- Translating a client’s goals into a practical plan.
+- Selecting exercises and organizing training.
+- Reviewing adherence and modifying a program.
+
+MODULE 7 — Recovery, nutrition education and habits
+- General recovery and behavior-support concepts.
+- Appropriate nutrition education within the trainer’s role.
+- Recognizing when another qualified professional is needed.
+
+MODULE 8 — Coaching delivery and client review
+- Conducting an effective coaching session.
+- Recording observations and giving useful feedback.
+- Reviewing progress and planning the next phase.
+
+Each lesson must contain:
+
+- A clear title.
+- Specific learning objectives.
+- Prerequisites where relevant.
+- Substantive teaching content.
+- A practical example.
+- Relevant anatomy or exercise links.
+- An application activity.
+- Knowledge checks.
+- Explanations for the answers.
+- Source references.
+- Content version and review status.
+- A sensible completion requirement.
+
+Provide original questions and teaching material.
+
+Use reviewed source material for factual content. Record the source URL or publication reference, access or review date, and relevant licensing information.
+
+Keep draft or unreviewed content distinguishable from published material.
+
+Display learning-time estimates as estimates based on the authored content. Do not invent accredited contact hours.
+
+Additional pathways may be added, but unfinished outlines must remain clearly identified as outlines.
+
+==================================================
+5. IMPLEMENT A FUNCTIONAL LESSON PLAYER
+==================================================
+
+The lesson player must support the content types actually supplied:
+
+- Text.
+- Images and diagrams.
+- Audio.
+- Video.
+- Interactive anatomy.
+- Exercise demonstrations.
+- Short questions.
+- Scenario decisions.
+- Reflection notes.
+- Practical tasks.
+- Downloadable reference material.
+
+Required behavior:
+
+- Resume at the learner’s last relevant position.
+- Save progress during navigation and interruptions.
+- Support bookmarks and private notes.
+- Provide transcripts or equivalent accessible content.
+- Support adjustable text size.
+- Provide captions when the media includes speech.
+- Show the lesson’s objectives and completion requirements.
+- Link directly to related exercises and anatomy.
+- Offer a clear next activity after completion.
+
+Distinguish:
+
+- Viewed.
+- In progress.
+- Activity completed.
+- Knowledge check passed.
+- Practical evidence submitted.
+- Reviewed.
+- Course requirements completed.
+
+Opening a lesson or reaching the end of a video must not automatically demonstrate practical competence.
+
+When a published course is updated, preserve the version associated with existing enrollments and assessment results.
+
+Provide an explicit migration policy if learners are moved to a newer course version.
+
+==================================================
+6. BUILD INTERACTIVE ANATOMY AND MOVEMENT EDUCATION
+==================================================
+
+Create an anatomy explorer connected to the actual exercise and lesson libraries.
+
+Support useful anatomical regions and structures, including:
+
+- Upper body.
+- Lower body.
+- Trunk.
+- Major muscle groups.
+- Relevant joints.
+- Skeletal landmarks used in the supplied educational content.
+- Movement patterns associated with exercises.
+
+Provide:
+
+- Search.
+- Region selection.
+- Structure selection.
+- Labels and descriptions.
+- Structure isolation where supported.
+- Layer controls where supported.
+- Related exercises.
+- Related lessons.
+- Relevant coaching explanations.
+- Accessible text-based navigation.
+
+A learner should be able to:
+
+Select a structure
+→ read its explanation
+→ view its relationship to a movement
+→ open a relevant exercise
+→ watch the available demonstration
+→ complete a related learning activity.
+
+Use stable structure IDs so labels, descriptions, hotspots, exercises and assessments remain connected.
+
+Use accurate, reviewed anatomical assets.
+
+Decorative human coach artwork must not be treated as authoritative anatomical evidence.
+
+If a suitable 3D anatomy model is available:
+
+- Implement real model loading.
+- Verify structure identification.
+- Implement the supported rotation and zoom.
+- Keep labels aligned with the selected structures.
+- Verify visibility and selection on a phone screen.
+- Provide an accessible alternative.
+
+If the available asset is two-dimensional, implement meaningful labeled interaction and accurately describe its capabilities.
+
+Preserve the approved human coach appearances elsewhere in the application. Educational anatomy models must be clearly identified as educational models.
+
+==================================================
+7. CONNECT EXERCISE EDUCATION TO PRACTICAL COACHING
+==================================================
+
+Extend the existing exercise library with educational information required by the courses.
+
+Each supported exercise lesson should provide:
+
+- Exercise name and variation.
+- Equipment requirements.
+- Setup.
+- The available demonstration.
+- The intended movement.
+- Teaching cues.
+- Observable errors relevant to the lesson.
+- Appropriate alternatives.
+- Relevant anatomical structures.
+- Links to associated learning activities.
+- Source and review information.
+
+Keep exercise variations distinct.
+
+A bodyweight movement, a loaded movement and a modified movement must not silently share an inaccurate label or demonstration.
+
+Preserve the selected coach’s identity wherever an avatar appears.
+
+Only show a moving coach when a matching motion asset exists. Maintain the existing truthful availability states for missing coach and exercise combinations.
+
+The learner must be able to practise explaining an exercise, demonstrate it, record themselves and submit the recording as practical evidence.
+
+The coach’s demonstration must remain separate from the learner’s own performance.
+
+==================================================
+8. BUILD AI SIMULATED CLIENTS
+==================================================
+
+Use the AI infrastructure from Prompt 05 to create fictional client simulations.
+
+The learner should be able to practise:
+
+- Conducting an intake conversation.
+- Asking useful follow-up questions.
+- Clarifying goals.
+- Understanding experience and preferences.
+- Identifying available time and equipment.
+- Explaining a proposed plan.
+- Responding to missed sessions.
+- Adjusting a plan when circumstances change.
+- Giving constructive feedback.
+- Staying within professional boundaries.
+- Recognizing when clarification or referral is appropriate.
+
+Create at least four complete initial scenarios, for example:
+
+1. A beginner with limited weekly availability.
+2. A client with an inconsistent routine and difficulty following a plan.
+3. An experienced exerciser with a specific performance goal.
+4. A client scenario requiring careful clarification and appropriate professional boundaries.
+
+Each scenario must have:
+
+- A fictional client identity.
+- A versioned profile.
+- Explicit learning objectives.
+- Known facts.
+- Facts the learner must elicit.
+- Defined unknowns.
+- Relevant constraints.
+- Conversation boundaries.
+- Evaluation criteria.
+- A completion condition.
+- A debrief.
+
+Store the case facts separately from generated dialogue.
+
+The model must remain consistent with the scenario. It must not invent a contradictory history, change the client’s goals halfway through, or treat an unsupported assumption as an established fact.
+
+Keep fictional scenarios separate from real client records.
+
+Offer text interaction first. Add voice interaction when the required recording, transcription and playback services are genuinely connected.
+
+If an AI service is unavailable, show an accurate unavailable state or an explicitly labeled scripted practice mode.
+
+Do not display a fabricated AI response as if it came from a connected model.
+
+==================================================
+9. CONNECT SPECIALIZED AI AGENTS TO DEFINED JOBS
+==================================================
+
+Reuse the specialized AI infrastructure from Prompt 05.
+
+Give each academy capability a defined role, permitted context, available tools and output format.
+
+Required responsibilities include:
+
+ACADEMY TUTOR
+- Explain lesson content.
+- Answer questions using approved educational sources.
+- Identify uncertainty.
+- Recommend relevant lessons.
+- Help the learner understand feedback.
+
+ANATOMY GUIDE
+- Explain the selected structure.
+- Retrieve the associated educational content.
+- Connect structures to supplied exercises.
+- Avoid inventing anatomical labels or measurements.
+
+SIMULATED CLIENT
+- Follow the stored fictional scenario.
+- Respond consistently to the learner’s questions.
+- Reveal facts according to the scenario rules.
+
+FORMATIVE FEEDBACK ASSISTANT
+- Review the evidence it can actually access.
+- Suggest rubric observations.
+- Quote or reference relevant learner responses.
+- Identify missing evidence.
+- Keep suggestions separate from authoritative grades.
+
+PROGRAM REVIEW ASSISTANT
+- Review a learner’s proposed program against the scenario and rubric.
+- Identify unsupported assumptions.
+- Explain relevant tradeoffs.
+- Produce a draft review for the appropriate user or assessor.
+
+The agents must inherit the initiating user’s permissions.
+
+They must not gain access to unrelated clients, private assessor notes, answer keys or records simply because they run through the same AI platform.
+
+Separate tutoring mode from active graded-assessment mode.
+
+Keep authoritative answer keys and restricted assessment material on the appropriate server-controlled side of the system.
+
+Record relevant model and prompt versions for generated feedback.
+
+==================================================
+10. IMPLEMENT KNOWLEDGE ASSESSMENTS
+==================================================
+
+Support appropriate assessment types:
+
+- Single-answer questions.
+- Multiple-selection questions.
+- Matching activities.
+- Anatomy identification.
+- Exercise-selection questions.
+- Scenario decisions.
+- Short written explanations.
+- Program-design tasks.
+
+Each assessment must define:
+
+- Its purpose.
+- Whether it is practice or graded.
+- Applicable course and content version.
+- Question or task versions.
+- Scoring policy.
+- Pass requirements.
+- Attempt limits, if any.
+- Retake rules.
+- Feedback visibility.
+- Review or appeal process.
+
+Use deterministic scoring for questions with a fixed answer key.
+
+For open-ended responses, use explicit rubrics with observable criteria.
+
+AI-generated feedback may assist learning or review, but it must not silently overwrite an authoritative result.
+
+Allow multiple defensible answers when the rubric permits them.
+
+Preserve the exact questions, responses, scoring policy and versions associated with an attempt.
+
+A published result must not change unpredictably because a later model response differs.
+
+Show the learner:
+
+- Their outcome.
+- Which criteria were met.
+- Which criteria need improvement.
+- The explanation or evidence.
+- What to study next.
+- Whether another attempt or review is available.
+
+==================================================
+11. IMPLEMENT PRACTICAL ASSIGNMENTS AND ASSESSOR REVIEW
+==================================================
+
+Deliver at least six complete practical assignments covering activities such as:
+
+- Conducting a fictional intake.
+- Explaining and demonstrating an exercise.
+- Giving clear coaching cues.
+- Adapting a sample exercise or session.
+- Designing a short program for a supplied case.
+- Conducting and reflecting on a practice coaching session.
+
+Each assignment must include:
+
+- A clear task.
+- Learning objectives.
+- Required equipment.
+- Evidence requirements.
+- Recording or submission guidance.
+- A versioned rubric.
+- Observable scoring criteria.
+- Completion rules.
+- A revision process.
+
+Implement the full submission flow:
+
+Draft
+→ saved locally
+→ uploading
+→ submitted
+→ assigned for review
+→ under review
+→ result published
+→ revision requested or requirements met.
+
+Keep upload state separate from assessment state.
+
+A submission with missing or failed media must not appear ready for review.
+
+Allow learners to:
+
+- Record evidence.
+- Import permitted media.
+- Preview it.
+- Replace a draft attachment.
+- Add an explanation.
+- Submit the assignment.
+- Read feedback.
+- Respond to requested improvements.
+- Submit a linked revision.
+
+Allow authorized assessors to:
+
+- Open assigned work.
+- Review the correct submission version.
+- Watch the evidence.
+- Add timestamped observations.
+- Score each rubric criterion.
+- Request clarification.
+- Request a revision.
+- Publish an outcome.
+
+A learner must not approve their own practical assessment.
+
+Preserve previous submissions and review history.
+
+AI assistance must identify the evidence it actually inspected. It must not claim to have watched unavailable footage or invent joint angles, repetition counts or movement measurements.
+
+Keep the authorized assessor’s decision distinct from automated suggestions.
+
+==================================================
+12. HANDLE COMPLETION RECORDS AND CREDENTIALS ACCURATELY
+==================================================
+
+Distinguish these concepts throughout the application:
+
+- Lesson progress.
+- Course completion.
+- Knowledge-assessment results.
+- Reviewed practical performance.
+- Internal learning records.
+- Externally recognized qualifications.
+
+Create downloadable completion documents only when the configured requirements have been met.
+
+A completion record should identify:
+
+- Learner.
+- Course and version.
+- Completed requirements.
+- Issue date.
+- Issuing organization or platform.
+- Unique record or verification identifier.
+- Applicable limitations.
+- Correction or revocation status where supported.
+
+Use accurate labels such as:
+
+“FORM course completion record”
+
+when that is what the platform has issued.
+
+Accreditation, licensing, professional registration and externally recognized certification claims require a real configured issuer and verified supporting arrangements.
+
+Completing a quiz must not automatically change a user into a verified professional trainer.
+
+Preserve the distinction between a selected user role, a learning achievement and a verified external credential.
+
+==================================================
+13. BUILD THE TRAINER AND CLIENT WORKSPACE
+==================================================
+
+Extend the existing client-management implementation.
+
+Support this client journey:
+
+Invitation
+→ acceptance
+→ authorized coach–client relationship
+→ intake
+→ goal setting
+→ program assignment
+→ check-ins
+→ coaching sessions
+→ progress review
+→ plan revision.
+
+Provide an appropriate client workspace containing:
+
+- Client profile.
+- Current goals.
+- Relevant intake responses.
+- Active program.
+- Assigned workouts.
+- Completed workout records.
+- Check-ins.
+- Shared feedback.
+- Appointments.
+- Coaching messages.
+- Documents shared with that client.
+- Relationship and access status.
+
+Provide a trainer workspace containing:
+
+- Assigned clients.
+- Pending invitations.
+- Upcoming sessions.
+- Check-ins requiring attention.
+- Program drafts.
+- Published assignments.
+- Session notes.
+- Follow-up tasks.
+- Review history.
+
+Reuse the existing workout and program models.
+
+Keep a draft program separate from a program assigned to a client.
+
+AI-generated plans and notes must remain drafts until the authorized trainer reviews and releases them.
+
+Distinguish:
+
+- Private trainer notes.
+- Assessor notes.
+- Client-visible feedback.
+- Shared session summaries.
+
+Record the source of measurements and observations:
+
+- Client-entered.
+- Trainer-entered.
+- Device-measured.
+- Calculated estimate.
+- AI-generated draft.
+
+Sample clients must remain clearly labeled as sample data.
+
+==================================================
+14. IMPLEMENT REAL LIVE COACHING
+==================================================
+
+Build live coaching using an actual supported real-time service or the project’s existing implementation.
+
+Verify current official documentation before selecting or changing a provider or SDK.
+
+Support:
+
+- Session scheduling.
+- Time-zone-aware display.
+- Session details.
+- Authorized participants.
+- A pre-join screen.
+- Camera and microphone checks.
+- A waiting room where appropriate.
+- Real remote audio and video.
+- Mute and camera controls.
+- Participant identity.
+- Leave and host-end actions.
+- Connection-loss feedback.
+- Reconnection.
+- A post-session review.
+
+Maintain separate states for:
+
+SESSION
+Draft → Scheduled → Waiting → Live → Ended.
+
+Also support appropriate Cancelled and No-show outcomes.
+
+PARTICIPANT CONNECTION
+Not joined → Permission check → Joining → Connected.
+
+Support Reconnecting, Failed and Left states.
+
+RECORDING, IF IMPLEMENTED
+Off → Consent pending → Recording → Stopped → Processing → Ready or Failed.
+
+A local camera preview must not display “Connected” unless a real remote session has been established.
+
+Use server-authorized room access and appropriate session credentials.
+
+An unauthorized account must not be able to join by guessing a session identifier.
+
+A temporary participant disconnection must not incorrectly terminate the entire session.
+
+An ended or cancelled session must not become joinable again through a stale reconnect attempt.
+
+Recording must require an explicit action and the applicable participant consent. Show a visible recording indicator tied to actual recording state.
+
+Leaving or ending a session must release the relevant camera and microphone resources.
+
+AI-generated session summaries must be labeled drafts and reviewed before becoming released client notes.
+
+If no calling provider is configured, provide an accurate setup state and identify the missing dependency.
+
+==================================================
+15. IMPLEMENT ROLES AND SERVER-SIDE ACCESS CONTROL
+==================================================
+
+Support the roles required by the actual implementation:
+
+LEARNER
+Own enrollments, notes, practice sessions, attempts and submissions.
+
+ASSESSOR OR MENTOR
+Assigned assessments and the evidence necessary to review them.
+
+TRAINER
+Clients with an active authorized relationship and the permitted coaching records.
+
+CLIENT
+Their own shared plans, records, appointments and released feedback.
+
+CONTENT EDITOR OR PUBLISHER
+Curriculum authoring, review and publication.
+
+ADMINISTRATOR
+Explicitly granted administrative capabilities.
+
+Enforce access through backend authorization.
+
+Hidden buttons are not an access-control system.
+
+Test that:
+
+- A learner cannot approve their own assessment.
+- An assessor cannot inspect unrelated submissions.
+- A trainer cannot access another trainer’s unassigned client.
+- A client cannot retrieve another client’s records.
+- Content-editing permission does not expose private client information.
+- Revoked relationships prevent new unauthorized access.
+- Queued offline changes are rechecked before acceptance.
+- AI requests cannot expand the user’s access.
+
+Record appropriate audit events for publication, assignment, grading, access changes and released client plans.
+
+==================================================
+16. DEFINE THE DATA MODELS AND API CONTRACTS
+==================================================
+
+Extend the existing data model with the records actually required.
+
+At minimum, address:
+
+- Academy pathway.
+- Course.
+- Published course version.
+- Module.
+- Lesson.
+- Learning activity.
+- Prerequisite.
+- Anatomy structure.
+- Anatomy asset and hotspot.
+- Exercise-to-anatomy relationship.
+- Enrollment.
+- Activity progress.
+- Completion evidence.
+- Question bank and version.
+- Assessment definition.
+- Attempt and responses.
+- Scoring result.
+- Fictional scenario and version.
+- Simulation session.
+- Practical assignment.
+- Rubric and version.
+- Submission and media.
+- Assessor assignment.
+- Review and published outcome.
+- Completion record.
+- Coach–client relationship.
+- Intake.
+- Goal.
+- Program assignment.
+- Check-in.
+- Coaching note.
+- Live session.
+- Participant.
+- Consent record.
+- Recording asset.
+- Synchronization operation.
+- Audit event.
+
+Define ownership, relationships, timestamps, status transitions, revision handling and deletion behavior.
+
+Use stable identifiers and idempotent operations for actions that may be retried.
+
+Retried submissions, uploads, completion events or session actions must not create duplicate records.
+
+==================================================
+17. SUPPORT OFFLINE LEARNING AND RELIABLE SYNCHRONIZATION
+==================================================
+
+Support offline use for content and activities that can genuinely work offline.
+
+Include:
+
+- Downloaded lessons.
+- Downloaded reference material.
+- Available anatomy content.
+- Permitted practice activities.
+- Private notes.
+- Draft practical submissions.
+- Draft client-program work where authorized.
+
+Show whether content is:
+
+- Available offline.
+- Downloading.
+- Partially downloaded.
+- Awaiting synchronization.
+- Submitted successfully.
+- Failed.
+- In conflict.
+
+Store local work durably.
+
+Use stable operation identifiers and record revisions when synchronizing.
+
+Define conflict handling by record type:
+
+- Merge completed activity evidence using stable identifiers.
+- Detect conflicting edits to plans and notes.
+- Preserve submitted assessment attempts.
+- Resume media uploads independently of metadata.
+- Prevent deleted records from being recreated by stale devices.
+- Recheck permissions before applying queued changes.
+
+Keep offline practice separate from graded examinations unless an explicit assessment-integrity policy supports offline grading.
+
+A locally saved assignment must not display “Submitted” before the server acknowledges it.
+
+==================================================
+18. MAKE THE ANDROID EXPERIENCE ACCESSIBLE AND ROBUST
+==================================================
+
+Implement and verify:
+
+- Phone-sized layouts.
+- Large-text support.
+- TalkBack navigation.
+- Useful control labels.
+- Accessible alternatives to visual anatomy selection.
+- Captions or transcripts for educational media.
+- Adequate touch targets.
+- Reduced-motion behavior.
+- Permission-denied states.
+- Process-recreation recovery.
+- Rotation and configuration-change handling.
+- Interrupted upload recovery.
+- Player and camera cleanup.
+- Useful offline and network-error states.
+
+Preserve the approved visual style and human coach designs.
+
+Prioritize clear learning tasks and visible next actions.
+
+Keep technical implementation details out of learner-facing screens unless they help the learner make a meaningful decision.
+
+==================================================
+19. VERIFY THE COMPLETE WORKFLOWS
+==================================================
+
+Create meaningful tests for the risks introduced by this implementation.
+
+Verify at least:
+
+1. A user can enroll in a published course.
+2. Prerequisites and completion rules are enforced.
+3. Lesson progress survives navigation and process recreation.
+4. Downloaded learning content opens offline.
+5. Anatomy selections open the correct structure and related exercises.
+6. Knowledge questions score against the correct versioned answer key.
+7. Retrying submission does not duplicate an assessment attempt.
+8. A fictional client retains consistent scenario facts.
+9. AI feedback references actual learner evidence.
+10. An incomplete media upload cannot enter assessment review.
+11. Only an authorized assessor can publish a practical outcome.
+12. A resubmission preserves the prior submission and feedback.
+13. Completion records represent only the requirements actually met.
+14. A trainer can assign a program to an authorized client.
+15. An unrelated trainer cannot access that client’s records.
+16. Private notes remain separate from released feedback.
+17. Two authorized accounts can exchange real live audio and video.
+18. Unauthorized users cannot join a private session.
+19. Permission denial and connection loss produce usable recovery paths.
+20. Leaving a session releases camera and microphone resources.
+21. Recording does not begin before the required consent state.
+22. Existing personal workouts, recordings and activity history still work.
+
+Demonstrate one complete journey:
+
+Enroll
+→ study a lesson
+→ inspect anatomy
+→ attempt a quiz
+→ practise a fictional client case
+→ record practical evidence
+→ submit
+→ receive an assessor’s review
+→ revise if required
+→ complete the permitted learning record
+→ assign a plan to an authorized test client
+→ conduct a real two-party coaching session
+→ save the session outcome.
+
+Use clearly identified test accounts and sample records for verification.
+
+Keep simulated tests separate from actual device, backend and provider-integration evidence.
+
+==================================================
+20. DELIVER THE IMPLEMENTATION AND ITS STATUS
+==================================================
+
+Deliver:
+
+1. Updated Android source.
+2. Database migrations and API changes.
+3. Updated interface and navigation.
+4. Complete initial course content.
+5. Anatomy assets and source records.
+6. Fictional client scenarios.
+7. Question banks and assessment rubrics.
+8. Practical submission and review workflows.
+9. Client-management integration.
+10. Live-coaching integration.
+11. Updated clickable HTML reference, if maintained.
+12. Build and run instructions.
+13. A working build artifact when the build succeeds.
+14. Verification results.
+15. A precise list of remaining external requirements.
+
+Report separately:
+
+- Interface implemented.
+- Local behavior working.
+- Backend connected.
+- AI connected.
+- Real-time calling connected.
+- Verified on an emulator.
+- Verified on a physical Android device.
+- Still blocked.
+
+Preserve the original sequence:
+
+Prompt 07 will develop Fitness Business and Community.
+Prompt 08 will perform Master Integration and Production work.
+
+For this prompt, complete the Academy and its professional learning, assessment, client-management and live-coaching workflows.
+
+Begin by auditing the existing implementation, then carry the authorized work through implementation and verification. If a genuine external dependency blocks a feature, finish the work around that boundary and report the exact missing requirement without inventing a successful result.

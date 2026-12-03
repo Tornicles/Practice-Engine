@@ -123,7 +123,7 @@ export function AvatarStudio({ onDone }: { onDone?: () => void }) {
   const clearPhoto = () => {
     updateAvatar({
       mode: "preset",
-      presetId: spec.presetId ?? "striker",
+      presetId: spec.presetId ?? "maverick",
       photoDataUrl: undefined,
     });
     setTab("preset");
@@ -207,6 +207,7 @@ export function AvatarStudio({ onDone }: { onDone?: () => void }) {
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
           {AVATAR_PRESETS.map((preset) => {
             const isSelected = activeMode === "preset" && spec.presetId === preset.id;
+            const isFeatured = preset.id === "maverick";
             return (
               <button
                 key={preset.id}
@@ -214,7 +215,10 @@ export function AvatarStudio({ onDone }: { onDone?: () => void }) {
                 onClick={() => selectPreset(preset.id, preset.name)}
                 aria-pressed={isSelected}
                 className={cn(
-                  "group relative flex flex-col items-center rounded-md border p-3.5 text-center transition-colors",
+                  "group relative rounded-md border p-3.5 transition-colors",
+                  isFeatured
+                    ? "col-span-2 flex items-center gap-4 text-left sm:col-span-3"
+                    : "flex flex-col items-center text-center",
                   isSelected
                     ? "border-primary bg-primary/10"
                     : "border-border bg-card hover:border-primary/45",
@@ -231,10 +235,18 @@ export function AvatarStudio({ onDone }: { onDone?: () => void }) {
                 <AvatarFigure
                   spec={{ ...spec, mode: "preset", presetId: preset.id }}
                   stage={previewStage}
-                  size={68}
+                  size={isFeatured ? 76 : 68}
                 />
-                <div className="mt-2.5 text-sm font-semibold text-foreground">{preset.name}</div>
-                <div className="mt-0.5 text-xs text-muted-foreground">{preset.archetype}</div>
+                <div className={cn(isFeatured ? "min-w-0 flex-1 pr-6" : "mt-2.5")}>
+                  {isFeatured ? (
+                    <div className="engine-kicker text-primary">Your portrait</div>
+                  ) : null}
+                  <div className="text-sm font-semibold text-foreground">{preset.name}</div>
+                  <div className="mt-0.5 text-xs text-muted-foreground">{preset.archetype}</div>
+                  {isFeatured ? (
+                    <div className="mt-1 text-xs text-muted-foreground/85">{preset.tagline}</div>
+                  ) : null}
+                </div>
               </button>
             );
           })}

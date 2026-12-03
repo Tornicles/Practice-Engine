@@ -1,0 +1,4569 @@
+# MASTER IMPLEMENTATION PROMPT 02/08
+
+## ANDROID FITNESS APPLICATION — ADVANCED ACTIVITY TRACKING, GPS, MAPPING, SPORTS INTELLIGENCE AND CONNECTED FITNESS DEVICES
+
+---
+
+# PART A: PRIMARY DEVELOPMENT DIRECTIVE
+
+## SECTION 1: ROLE AND OBJECTIVE
+
+You are operating as a principal Android software architect, senior Kotlin engineer, geospatial systems engineer, GPS technology specialist, sports tracking engineer, wearable technology engineer, Bluetooth systems engineer, backend engineer, sports data analyst, security engineer and quality assurance specialist.
+
+You have been assigned an existing Android fitness application.
+
+Prompt 01 established or attempted to establish the application's core fitness infrastructure, exercise knowledge engine, workout execution engine, training programs, fitness profiles, workout history, personal records, database infrastructure and shared system contracts.
+
+Your responsibility is to inspect the actual implementation results of Prompt 01 and expand the existing application into a comprehensive outdoor sports, GPS tracking and connected fitness platform.
+
+The application must support independent activity recording, advanced performance analysis, geographical discovery, route planning, real-time navigation where supported, wearable devices, fitness sensors and external fitness platform integrations.
+
+The completed infrastructure must support capabilities comparable to leading sports tracking applications while maintaining original code, independent data ownership and a unified application architecture.
+
+Do not build a separate running application inside the existing fitness application.
+
+Do not introduce a second incompatible workout history.
+
+Do not replace the existing workout engine unnecessarily.
+
+Do not rely on Strava to provide core activity tracking functionality.
+
+Do not stop after producing a development plan.
+
+Implement actual functionality.
+
+---
+
+## SECTION 2: PRIMARY IMPLEMENTATION OBJECTIVES
+
+This implementation must establish:
+
+1. Independent GPS activity tracking engine.
+2. Real-time running tracking.
+3. Real-time walking tracking.
+4. Real-time cycling tracking.
+5. Hiking and trail activity tracking.
+6. Multisport activity infrastructure.
+7. Google Maps integration.
+8. Google Places integration.
+9. Google Routes integration.
+10. Route creation and management.
+11. Supported navigation infrastructure.
+12. Live activity sharing.
+13. Outdoor activity safety controls.
+14. Advanced activity statistics.
+15. Running and cycling performance analytics.
+16. Personal records.
+17. Activity segments.
+18. Personal heatmaps.
+19. Ghost competitors.
+20. Virtual pacemakers.
+21. Running and cycling training programs.
+22. Race preparation infrastructure.
+23. Environmental intelligence.
+24. Health Connect integration.
+25. Wear OS companion infrastructure.
+26. Bluetooth Low Energy fitness devices.
+27. Smart fitness equipment integration.
+28. Strava integration.
+29. External fitness platform integration contracts.
+30. Activity import and export.
+31. Offline-first activity recording.
+32. GPS and future camera synchronization.
+33. Privacy-controlled geographical data.
+34. Unified activity history.
+35. Comprehensive testing and verification.
+
+Every feature must integrate with the existing application.
+
+---
+
+# PART B: EXISTING APPLICATION AUDIT
+
+## SECTION 3: MANDATORY PROMPT 01 REVIEW
+
+Before implementing anything, inspect the results of Prompt 01.
+
+Locate and review:
+
+- Existing application audit.
+- Competitive feature matrix.
+- Master feature registry.
+- System architecture.
+- Database schema.
+- Workout engine.
+- Workout session models.
+- Fitness profile models.
+- Personal record engine.
+- Training program engine.
+- Synchronization infrastructure.
+- Security infrastructure.
+- Feature availability infrastructure.
+- Application event contracts.
+- Prompt 01 completion report.
+- Prompt 02 handover.
+- Existing automated tests.
+- Known issue register.
+
+Do not assume Prompt 01 was completed successfully.
+
+Verify actual source code and build results.
+
+Identify any missing dependencies required for this implementation.
+
+Repair critical foundation defects that directly prevent activity tracking integration.
+
+Do not unnecessarily reopen unrelated completed work.
+
+---
+
+## SECTION 4: EXISTING ACTIVITY TRACKING INVESTIGATION
+
+Inspect the existing repository for:
+
+- GPS services.
+- Android location providers.
+- Fused Location Provider.
+- Existing maps.
+- Existing Google Maps configuration.
+- Existing Google Places configuration.
+- Existing activity recording screens.
+- Existing running functionality.
+- Existing cycling functionality.
+- Existing walking functionality.
+- Existing distance calculations.
+- Existing pace calculations.
+- Existing speed calculations.
+- Existing step counting.
+- Existing elevation calculations.
+- Existing route storage.
+- Existing activity history.
+- Existing foreground services.
+- Existing background location functionality.
+- Existing sensor integrations.
+- Existing Bluetooth infrastructure.
+- Existing Health Connect functionality.
+- Existing smartwatch integrations.
+- Existing Strava functionality.
+- Existing permissions.
+- Existing location privacy controls.
+- Existing battery optimization.
+- Existing offline functionality.
+
+Classify every discovered capability using the master feature registry.
+
+Determine whether each capability is:
+
+- Fully implemented and verified.
+- Implemented but unverified.
+- Partially implemented.
+- Broken.
+- Missing.
+- Requires credentials.
+- Requires third-party approval.
+- Requires hardware testing.
+- Requires architectural improvement.
+
+Preserve working functionality.
+
+Do not introduce duplicate tracking services.
+
+---
+
+# PART C: COMPETITIVE INTELLIGENCE
+
+## SECTION 5: ADVANCED SPORTS APPLICATION RESEARCH
+
+Research the current publicly documented capabilities of:
+
+### Running and outdoor fitness
+
+- Strava.
+- Nike Run Club.
+- Adidas Running.
+- Runna.
+- MapMyRun.
+- ASICS Runkeeper.
+- Garmin Connect.
+- COROS.
+- Polar Flow.
+- Suunto.
+- AllTrails.
+- Komoot.
+- Outdooractive.
+- Wikiloc.
+- Relive.
+
+### Cycling and multisport
+
+- Wahoo Fitness.
+- TrainerRoad.
+- TrainingPeaks.
+- Zwift.
+- ROUVY.
+- Kinomap.
+- Ride with GPS.
+- Hammerhead.
+- Garmin cycling platforms.
+- Relevant triathlon tracking platforms.
+
+### Health and wearable ecosystems
+
+- Fitbit.
+- Samsung Health.
+- WHOOP.
+- Oura.
+- Google Health Connect.
+- Wear OS.
+- Garmin wearable integrations.
+- Polar wearable integrations.
+- Relevant Bluetooth fitness devices.
+
+### Mapping and navigation
+
+- Google Maps.
+- Google Places.
+- Google Routes API.
+- Google Navigation SDK.
+- Mapbox.
+- OpenStreetMap.
+- MapLibre.
+- OpenRouteService.
+- GraphHopper.
+- Valhalla.
+- Relevant elevation data providers.
+
+Investigate at least 30 relevant products and technical platforms where reliable public information is available.
+
+Record research sources, dates and verified capabilities.
+
+Investigate:
+
+- Activity recording.
+- GPS accuracy.
+- Route planning.
+- Navigation.
+- Real-time statistics.
+- Personal records.
+- Activity segmentation.
+- Heatmaps.
+- Live tracking.
+- Wearable connectivity.
+- Sensor integration.
+- Race preparation.
+- Performance analysis.
+- Safety features.
+- Offline functionality.
+- Privacy controls.
+- Activity sharing.
+- Data import.
+- Data export.
+- Subscription restrictions.
+- API availability.
+- Integration costs.
+
+Update the competitive feature matrix established during Prompt 01.
+
+Do not copy proprietary code, protected route databases, proprietary algorithms or copyrighted content.
+
+---
+
+# PART D: INDEPENDENT ACTIVITY TRACKING ARCHITECTURE
+
+## SECTION 6: MASTER ACTIVITY TRACKING ENGINE
+
+Create or improve one authoritative activity tracking engine.
+
+The engine must operate independently of:
+
+- Strava.
+- Google Maps.
+- Garmin.
+- Fitbit.
+- External fitness subscriptions.
+- Continuous internet access.
+
+Google Maps should visualize recorded activity data.
+
+It must not be the sole mechanism responsible for calculating or recording the user's movement.
+
+The activity engine must support:
+
+- Session creation.
+- Activity configuration.
+- Sensor configuration.
+- GPS initialization.
+- Activity start.
+- Activity pause.
+- Activity resume.
+- Automatic pause.
+- Lap recording.
+- Interval recording.
+- Activity completion.
+- Activity recovery.
+- Activity abandonment.
+- Local persistence.
+- Data validation.
+- Metric calculation.
+- Synchronization.
+- Activity export.
+
+Separate the activity engine from its user interface.
+
+The tracking engine must continue operating under supported Android conditions when the user changes screens.
+
+---
+
+## SECTION 7: SUPPORTED ACTIVITY TYPES
+
+Create an extensible activity classification system.
+
+Support:
+
+### Running
+
+- Outdoor running.
+- Road running.
+- Trail running.
+- Track running.
+- Treadmill running.
+- Interval running.
+- Recovery running.
+- Long-distance running.
+- Race running.
+
+### Walking
+
+- Outdoor walking.
+- Indoor walking.
+- Fitness walking.
+- Treadmill walking.
+- Hiking.
+- Nordic walking.
+
+### Cycling
+
+- Road cycling.
+- Mountain biking.
+- Gravel cycling.
+- Indoor cycling.
+- Stationary cycling.
+- Electric-assisted cycling.
+- Cycling intervals.
+- Cycling races.
+
+### Other outdoor activities
+
+- Wheelchair activities.
+- Outdoor fitness circuits.
+- Outdoor strength workouts.
+- Stair climbing.
+- Roller skating.
+- Cross-country skiing where appropriate.
+- Rowing where supported.
+- Kayaking where supported.
+
+### Multisport
+
+- Triathlon.
+- Duathlon.
+- Brick workouts.
+- Custom multisport sessions.
+
+### Additional activities
+
+- Swimming with compatible hardware.
+- Indoor rowing.
+- Elliptical training.
+- Stair machines.
+- Smart treadmill workouts.
+- Smart exercise bike workouts.
+- Custom user-defined activities.
+
+Every activity type must declare its supported metrics.
+
+Do not display irrelevant metrics merely because the data model supports them.
+
+For example, treadmill distance should not be calculated from stationary outdoor GPS coordinates.
+
+Swimming distance must use an appropriate measurement source rather than fabricated GPS data.
+
+---
+
+## SECTION 8: ACTIVITY SESSION STATE MACHINE
+
+Implement a reliable activity state machine.
+
+Support states including:
+
+- Created.
+- Configuring.
+- AwaitingPermission.
+- AcquiringGPS.
+- Ready.
+- Countdown.
+- Recording.
+- ManuallyPaused.
+- AutomaticallyPaused.
+- SensorInterrupted.
+- Recovering.
+- Finishing.
+- Completed.
+- Abandoned.
+- Failed.
+
+Define valid transitions.
+
+Prevent duplicate activity starts.
+
+Prevent accidental simultaneous recording of conflicting activity sessions.
+
+Persist session state appropriately.
+
+Record state transition timestamps.
+
+Distinguish manually paused periods from automatically paused periods.
+
+Allow supported activity sessions to recover after application interruption.
+
+Do not fabricate data during periods when tracking was unavailable.
+
+---
+
+## SECTION 9: ACTIVITY DATA MODEL
+
+Create or extend appropriate domain models.
+
+Every activity session should support:
+
+- Unique activity identifier.
+- User identifier.
+- Associated workout identifier.
+- Associated training program identifier.
+- Activity type.
+- Activity title.
+- Activity description.
+- Start timestamp.
+- End timestamp.
+- Elapsed duration.
+- Moving duration.
+- Paused duration.
+- Recorded distance.
+- Distance measurement source.
+- Route reference.
+- GPS samples.
+- Sensor samples.
+- Activity splits.
+- Activity laps.
+- Activity intervals.
+- Performance metrics.
+- Personal records.
+- Equipment references.
+- Environmental information.
+- Media references.
+- Privacy settings.
+- Synchronization status.
+- External platform identifiers.
+- Activity completion status.
+- Data quality indicators.
+
+Support multiple measurement sources.
+
+Examples:
+
+- Smartphone GPS.
+- Smartphone accelerometer.
+- Wear OS device.
+- Bluetooth foot pod.
+- Bluetooth cycling sensor.
+- Smart treadmill.
+- Smart exercise bike.
+- Imported activity file.
+- User-entered measurement.
+
+Maintain source provenance.
+
+Do not treat estimated values as directly measured values.
+
+---
+
+# PART E: ADVANCED GPS INFRASTRUCTURE
+
+## SECTION 10: NATIVE ANDROID LOCATION ENGINE
+
+Implement appropriate Android location infrastructure.
+
+Investigate and use suitable technologies including:
+
+- Fused Location Provider.
+- Android LocationManager where appropriate.
+- Google Play Services.
+- GNSS information where available.
+- Android foreground location services.
+- Kotlin Coroutines.
+- Flow-based location updates.
+
+Support:
+
+- Precise location permission.
+- Approximate location permission.
+- Permission denial.
+- Permission revocation.
+- GPS availability detection.
+- Location service disabled states.
+- Location accuracy indicators.
+- Initial GPS acquisition.
+- Configurable location update frequency.
+- Location batching where appropriate.
+- Background activity recording under permitted conditions.
+- Screen-off recording.
+- Battery-aware tracking.
+- Location provider recovery.
+
+Request only necessary permissions.
+
+Do not request continuous background location access when a user-initiated foreground service adequately supports the activity.
+
+Follow current Android foreground service requirements and Google Play policies.
+
+---
+
+## SECTION 11: GPS SAMPLE MODEL
+
+Every recorded GPS sample should support available fields including:
+
+- Sample identifier.
+- Activity identifier.
+- Latitude.
+- Longitude.
+- Altitude.
+- Horizontal accuracy.
+- Vertical accuracy where available.
+- Speed.
+- Speed accuracy where available.
+- Bearing.
+- Bearing accuracy where available.
+- Wall-clock timestamp.
+- Monotonic elapsed timestamp.
+- Location provider.
+- Sample quality classification.
+- Accepted or rejected status.
+- Rejection reason where applicable.
+
+Store sufficient information to support:
+
+- Route reconstruction.
+- Distance calculation.
+- Pace calculation.
+- Elevation analysis.
+- Split calculation.
+- Segment matching.
+- GPS quality analysis.
+- Future video synchronization.
+- Activity export.
+
+Do not unnecessarily retain sensitive diagnostic data beyond its justified purpose.
+
+---
+
+## SECTION 12: GPS ACCURACY AND NOISE REDUCTION
+
+Implement a GPS validation pipeline.
+
+Investigate appropriate techniques including:
+
+- Accuracy threshold filtering.
+- Timestamp validation.
+- Duplicate sample detection.
+- Impossible speed detection.
+- Impossible acceleration detection.
+- GPS drift reduction.
+- Outlier rejection.
+- Adaptive smoothing.
+- Kalman filtering where justified.
+- Stationary movement detection.
+- Activity-specific filtering.
+- Signal quality classification.
+
+Distinguish raw samples from processed samples.
+
+Do not permanently destroy original valid activity data merely because a processing algorithm changes.
+
+Allow recalculation using versioned algorithms where appropriate.
+
+Handle difficult environments including:
+
+- Dense urban areas.
+- Tall buildings.
+- Forests.
+- Tunnels.
+- Bridges.
+- Poor satellite visibility.
+- Temporary signal loss.
+- Indoor-to-outdoor transitions.
+
+Do not invent coordinates during GPS interruptions.
+
+Where route gaps are displayed, clearly identify them.
+
+Do not use aggressive smoothing that removes legitimate turns or significantly changes recorded distance.
+
+---
+
+## SECTION 13: DISTANCE CALCULATION ENGINE
+
+Implement reliable distance calculation.
+
+Investigate appropriate geodesic methods including:
+
+- Haversine calculations.
+- WGS84-compatible geodesic calculations.
+- Suitable established geographical libraries.
+
+Use validated location samples.
+
+Support:
+
+- Total distance.
+- Moving distance.
+- Lap distance.
+- Split distance.
+- Interval distance.
+- Segment distance.
+- Route distance.
+- Remaining planned distance.
+- Distance-to-destination where supported.
+
+Do not calculate distance by blindly adding every GPS coordinate.
+
+Prevent stationary GPS drift from creating false activity distance.
+
+Account for measurement source differences.
+
+Allow distance measurements from compatible sensors to supplement or replace GPS where appropriate.
+
+Store distance source and calculation method.
+
+Support metric and imperial units without accumulating conversion errors.
+
+---
+
+## SECTION 14: TIME CALCULATION ENGINE
+
+Track:
+
+- Elapsed time.
+- Moving time.
+- Paused time.
+- Manual pause duration.
+- Automatic pause duration.
+- Lap time.
+- Split time.
+- Interval time.
+- Time since activity start.
+
+Use monotonic clocks for duration calculations.
+
+Do not rely solely on device wall-clock time.
+
+Handle:
+
+- Time-zone changes.
+- Device clock changes.
+- Application backgrounding.
+- Supported process recreation.
+- Device restart recovery.
+
+Distinguish actual moving time from total elapsed time.
+
+Document how moving time is calculated.
+
+---
+
+## SECTION 15: SPEED AND PACE ENGINE
+
+Implement:
+
+- Current speed.
+- Average speed.
+- Maximum validated speed.
+- Moving average speed.
+- Current pace.
+- Average pace.
+- Rolling pace.
+- Split pace.
+- Lap pace.
+- Interval pace.
+- Target pace.
+- Pace difference.
+- Estimated finish time.
+
+Support:
+
+- Minutes per kilometer.
+- Minutes per mile.
+- Kilometers per hour.
+- Miles per hour.
+- Activity-specific speed units.
+
+Avoid unstable instantaneous pace displays caused by GPS noise.
+
+Use suitable rolling windows and filtering.
+
+Do not display impossible maximum speed values caused by corrupted samples.
+
+Clearly distinguish instantaneous pace from average pace.
+
+---
+
+## SECTION 16: ELEVATION AND TERRAIN ENGINE
+
+Implement appropriate elevation processing.
+
+Support:
+
+- Current elevation.
+- Starting elevation.
+- Ending elevation.
+- Minimum elevation.
+- Maximum elevation.
+- Elevation gain.
+- Elevation loss.
+- Elevation profile.
+- Climb detection.
+- Descent detection.
+- Estimated gradient.
+- Route elevation comparison.
+
+Potential data sources:
+
+- Smartphone GNSS altitude.
+- Barometric sensors.
+- Compatible wearable devices.
+- Authorized elevation APIs.
+- Appropriate terrain datasets.
+
+Document the source of elevation measurements.
+
+Use smoothing and quality thresholds to avoid inflated elevation gain.
+
+Do not treat GPS altitude as equivalent to survey-grade elevation.
+
+Support post-activity elevation correction where suitable licensed data is available.
+
+Preserve original and corrected values with appropriate provenance.
+
+---
+
+## SECTION 17: AUTOMATIC PAUSE AND RESUME
+
+Implement configurable automatic pause.
+
+Use suitable activity-specific signals including:
+
+- Speed.
+- Movement patterns.
+- GPS quality.
+- Accelerometer data.
+- Sensor availability.
+
+Support different behavior for:
+
+- Running.
+- Walking.
+- Cycling.
+- Hiking.
+- Other compatible activities.
+
+Avoid repeatedly pausing and resuming because of noisy GPS readings.
+
+Implement hysteresis or equivalent stabilization.
+
+Allow users to:
+
+- Enable automatic pause.
+- Disable automatic pause.
+- Configure supported sensitivity.
+- Override automatic pause.
+- Review automatically paused periods.
+
+Manual pause must take precedence over automatic resume.
+
+---
+
+## SECTION 18: BATTERY-INTELLIGENT TRACKING
+
+Implement configurable recording modes.
+
+Potential modes:
+
+### Maximum accuracy
+
+- Higher location sampling frequency.
+- Greater sensor usage.
+- Detailed route recording.
+
+### Balanced tracking
+
+- Appropriate accuracy.
+- Moderate battery consumption.
+- Standard activity recording.
+
+### Extended activity mode
+
+- Adaptive sampling.
+- Reduced unnecessary sensor usage.
+- Long-duration hiking and cycling support.
+
+### Low-battery mode
+
+- Preserve essential activity recording.
+- Reduce nonessential visual updates.
+- Reduce optional processing.
+- Warn users about potential recording limitations.
+
+Do not promise identical accuracy across all modes.
+
+Measure actual battery consumption where physical devices are available.
+
+Avoid continuous high-frequency processing when it is unnecessary.
+
+Prepare the engine for simultaneous camera recording in Prompt 03.
+
+---
+
+# PART F: REAL-TIME ACTIVITY EXPERIENCE
+
+## SECTION 19: ACTIVITY START EXPERIENCE
+
+Create a professional activity preparation screen.
+
+Allow users to:
+
+- Select activity type.
+- Select indoor or outdoor mode.
+- Select training program.
+- Select planned workout.
+- Select saved route.
+- Select equipment.
+- Select target distance.
+- Select target duration.
+- Select target pace.
+- Select connected sensors.
+- Configure audio coaching.
+- Configure automatic pause.
+- Configure activity privacy.
+- Configure live tracking.
+- Configure recording accuracy.
+
+Display:
+
+- GPS readiness.
+- Sensor connection status.
+- Battery status.
+- Available permissions.
+- Selected activity configuration.
+
+Allow users to start recording without unnecessary setup.
+
+Remember appropriate previous preferences.
+
+---
+
+## SECTION 20: LIVE ACTIVITY RECORDING SCREEN
+
+Create a premium real-time recording interface.
+
+Display applicable information:
+
+- Live map.
+- Current route.
+- Current location.
+- Distance.
+- Elapsed time.
+- Moving time.
+- Current pace.
+- Average pace.
+- Current speed.
+- Average speed.
+- Elevation.
+- Elevation gain.
+- Heart rate.
+- Cadence.
+- Power.
+- Steps.
+- Current interval.
+- Target pace.
+- Remaining distance.
+- Remaining duration.
+- GPS accuracy.
+- Sensor connection status.
+- Battery status.
+
+Provide large controls for:
+
+- Start.
+- Pause.
+- Resume.
+- Lap.
+- Finish.
+- Lock controls.
+- Unlock controls.
+- Audio coaching.
+- Map view.
+- Metric view.
+
+Prepare a feature-controlled camera action for Prompt 03.
+
+Do not expose a camera recording button as functional before the camera system is implemented.
+
+---
+
+## SECTION 21: CUSTOMIZABLE ACTIVITY DATA SCREENS
+
+Allow users to customize their activity interface.
+
+Support:
+
+- Map-focused layout.
+- Statistics-focused layout.
+- Large-number layout.
+- Running layout.
+- Cycling layout.
+- Hiking layout.
+- Interval layout.
+- Heart-rate layout.
+- Power-focused layout.
+- Minimal battery-saving layout.
+
+Allow users to select which metrics appear.
+
+Support multiple swipeable data screens.
+
+Remember preferences by activity type.
+
+Provide high-contrast outdoor readability.
+
+Avoid unnecessary interaction while users are moving.
+
+---
+
+## SECTION 22: AUDIO FITNESS COACHING
+
+Implement rule-based audio coaching.
+
+Support announcements for:
+
+- Activity started.
+- Activity paused.
+- Activity resumed.
+- Distance milestones.
+- Elapsed time milestones.
+- Current pace.
+- Average pace.
+- Lap completion.
+- Interval transitions.
+- Target pace deviation.
+- Heart-rate zone changes where reliable.
+- Planned workout progress.
+- Route deviation.
+- Low battery.
+- GPS interruption.
+- Activity completed.
+
+Allow users to configure:
+
+- Announcement frequency.
+- Distance-based announcements.
+- Time-based announcements.
+- Selected metrics.
+- Voice preferences.
+- Audio volume behavior.
+- Announcement language where supported.
+
+Use appropriate Android text-to-speech infrastructure.
+
+Handle audio focus correctly.
+
+Do not unnecessarily interrupt music playback.
+
+Prepare interfaces for conversational AI coaching in Prompt 05.
+
+---
+
+# PART G: GOOGLE MAPS PLATFORM
+
+## SECTION 23: GOOGLE MAPS SDK FOR ANDROID
+
+Integrate Google Maps SDK for Android using current supported methods.
+
+Implement:
+
+- Map initialization.
+- User location visualization.
+- Live location marker.
+- Recorded route polylines.
+- Start marker.
+- Finish marker.
+- Pause markers.
+- Lap markers.
+- Distance markers.
+- Route preview.
+- Map camera movement.
+- Zoom controls.
+- Rotation controls.
+- Compass.
+- Location recentering.
+- Map orientation.
+- North-up mode.
+- Direction-up mode.
+
+Support available map types:
+
+- Standard.
+- Satellite.
+- Terrain.
+- Hybrid.
+
+Use properly restricted API credentials.
+
+Do not embed unrestricted server API keys.
+
+Separate development and production configuration where appropriate.
+
+Handle missing credentials professionally.
+
+The independent activity tracking engine must remain usable when Google Maps is unavailable.
+
+---
+
+## SECTION 24: ADVANCED MAP VISUALIZATION
+
+Implement activity route visualization using available metrics.
+
+Allow route coloring by:
+
+- Pace.
+- Speed.
+- Elevation.
+- Heart rate.
+- Cadence.
+- Power.
+- Activity intervals.
+
+Only display metrics that were actually recorded.
+
+Provide map legends.
+
+Allow users to inspect individual route sections.
+
+Display selected point information including:
+
+- Recorded timestamp.
+- Distance from start.
+- Speed.
+- Pace.
+- Elevation.
+- Associated sensor values.
+
+Support post-activity route replay.
+
+Prepare route animation exports for Prompt 03.
+
+---
+
+## SECTION 25: GOOGLE PLACES FITNESS DISCOVERY
+
+Integrate the current Places SDK for Android and appropriate supporting services.
+
+Allow users to discover:
+
+- Gyms.
+- Fitness centers.
+- Personal training studios.
+- Running tracks.
+- Parks.
+- Public exercise areas.
+- Hiking trails and trailheads where discoverable.
+- Cycling facilities.
+- Swimming pools.
+- Sports centers.
+- Yoga studios.
+- Pilates studios.
+- Martial arts facilities.
+- Recreation centers.
+- Sporting goods stores.
+- Fitness-related businesses.
+
+Support:
+
+- Nearby search.
+- Text search.
+- Place autocomplete.
+- Search by location.
+- Search by category.
+- Map-based discovery.
+- List-based discovery.
+- Place detail views.
+- Favorite places.
+- Saved places.
+- Recent searches.
+
+Use supported Google place types where available.
+
+Do not assume every fitness-related category has a dedicated Places API type.
+
+Use appropriate search strategies.
+
+---
+
+## SECTION 26: FITNESS PLACE DETAILS
+
+Display available authorized information including:
+
+- Place name.
+- Address.
+- Location.
+- Distance.
+- Business category.
+- Opening hours.
+- Rating.
+- Review information where permitted.
+- Photos where permitted.
+- Website.
+- Phone number.
+- Accessibility information where available.
+
+Allow users to:
+
+- Save location.
+- Open directions.
+- Associate location with an equipment profile.
+- Associate location with a workout.
+- Associate location with a training program.
+- Add private fitness-related notes.
+
+Do not claim a gym is open, accessible or suitable when the relevant information is unavailable.
+
+Respect Google Maps Platform attribution and content display requirements.
+
+Do not permanently store restricted Google Places content contrary to current policies.
+
+---
+
+## SECTION 27: PERSONAL FITNESS LOCATION PROFILES
+
+Allow users to create personal fitness location profiles.
+
+Examples:
+
+- Regular gym.
+- Home gym.
+- Favorite park.
+- Running track.
+- Cycling starting point.
+- Hotel gym.
+- Personal training studio.
+
+Each profile may contain:
+
+- User-defined name.
+- Authorized geographical reference.
+- Equipment profile.
+- Preferred workouts.
+- Personal notes.
+- Training history.
+- Favorite status.
+
+Keep private home locations private.
+
+Do not automatically publish user-defined fitness locations.
+
+Prepare integration contracts for AI gym equipment scanning in Prompt 03 and smart gym infrastructure in Prompt 07.
+
+---
+
+## SECTION 28: GOOGLE ROUTES API
+
+Investigate and integrate appropriate Google Routes API functionality.
+
+Support available routing modes such as:
+
+- Walking.
+- Cycling.
+- Driving when relevant to reaching a fitness location.
+
+Implement supported capabilities:
+
+- Route calculation.
+- Route alternatives.
+- Waypoints.
+- Estimated distance.
+- Estimated duration.
+- Route polyline.
+- Route preview.
+- Route comparison.
+
+Do not assume every routing mode is available in every region.
+
+Do not claim the routing API guarantees pedestrian or cycling safety.
+
+Handle unavailable routes gracefully.
+
+Use appropriately secured backend requests where necessary.
+
+---
+
+## SECTION 29: GOOGLE NAVIGATION SDK AND GUIDANCE
+
+Investigate current Google Navigation SDK capabilities and licensing.
+
+Where supported for the required travel mode and region, implement:
+
+- Turn-by-turn navigation.
+- Spoken directions.
+- Upcoming maneuver information.
+- Remaining distance.
+- Estimated remaining duration.
+- Route progress.
+- Route deviation detection.
+- Rerouting.
+
+Where full navigation is unavailable, implement appropriate alternatives such as:
+
+- Route-following visualization.
+- Distance-to-route indicators.
+- Authorized external navigation handoff.
+- Basic route deviation alerts.
+
+Do not describe a route polyline as full turn-by-turn navigation.
+
+Do not invent unsupported walking or cycling navigation capabilities.
+
+---
+
+# PART H: ADVANCED ROUTE OPERATING SYSTEM
+
+## SECTION 30: ROUTE CREATION
+
+Allow users to create routes through:
+
+- Selecting a starting point.
+- Selecting a destination.
+- Adding waypoints.
+- Drawing a route manually.
+- Importing an activity route.
+- Importing GPX files.
+- Saving a previously completed route.
+- Creating an out-and-back route.
+- Creating a loop route.
+
+Support route metadata:
+
+- Route name.
+- Description.
+- Activity type.
+- Estimated distance.
+- Elevation information.
+- Surface information where reliable.
+- Difficulty classification.
+- Starting location.
+- Ending location.
+- Waypoints.
+- Privacy status.
+- Source.
+- Creation date.
+- Last completed date.
+
+Clearly distinguish manually drawn routes from routes validated by a routing provider.
+
+---
+
+## SECTION 31: INTELLIGENT ROUTE GENERATOR
+
+Create a route generation system capable of proposing candidate routes.
+
+Allow users to specify:
+
+- Desired distance.
+- Desired duration.
+- Starting location.
+- Activity type.
+- Loop or out-and-back preference.
+- Elevation preference.
+- Terrain preference.
+- Available time.
+- Preferred waypoints.
+- Areas to avoid where supported.
+
+Example:
+
+A user wants a five-kilometer running route beginning and ending at their current location.
+
+The system should generate candidate routes using authorized routing data.
+
+Compare candidates by:
+
+- Distance.
+- Estimated duration.
+- Elevation.
+- Route structure.
+- Available surface information.
+- User preferences.
+
+Do not fabricate routes that cannot be validated.
+
+Do not guarantee generated routes are safe, accessible or legally traversable.
+
+Allow users to inspect and approve routes before starting.
+
+---
+
+## SECTION 32: ROUTE MANAGEMENT
+
+Allow users to:
+
+- Save routes.
+- Rename routes.
+- Edit routes.
+- Duplicate routes.
+- Archive routes.
+- Delete routes.
+- Favorite routes.
+- Organize routes.
+- Search routes.
+- Filter routes.
+- Reverse routes where appropriate.
+- Export routes.
+- Import routes.
+- Compare routes.
+- Share routes with privacy controls.
+
+Support personal route collections.
+
+Examples:
+
+- Morning runs.
+- Weekend cycling.
+- Marathon preparation.
+- Favorite parks.
+- Hiking routes.
+- Travel workouts.
+
+Prepare integration contracts for community route discovery in Prompt 07.
+
+---
+
+## SECTION 33: OFFLINE ROUTE INFRASTRUCTURE
+
+Investigate legitimate offline mapping options.
+
+The application must preserve recorded GPS routes even without internet access.
+
+Support:
+
+- Locally stored route geometry.
+- Saved route instructions where permitted.
+- Offline activity recording.
+- Offline route progress calculations.
+- Offline distance-to-route calculations.
+- Previously downloaded authorized map data where supported.
+
+If the chosen Google Maps integration does not provide the required offline functionality, investigate appropriately licensed alternatives such as MapLibre and suitable map tile providers.
+
+Do not illegally cache Google Maps tiles.
+
+Do not assume public OpenStreetMap tile servers permit unrestricted offline downloading.
+
+Respect all map data attribution and licensing requirements.
+
+---
+
+## SECTION 34: ROUTE FOLLOWING AND RETURN TO START
+
+Implement supported route-following capabilities.
+
+Support:
+
+- Current route position.
+- Distance completed.
+- Distance remaining.
+- Estimated remaining time.
+- Route progress percentage.
+- Off-route detection.
+- Route deviation notifications.
+- Return-to-start options.
+- Previously recorded path visualization.
+
+Allow users to follow their recorded path back where appropriate.
+
+Do not guarantee that a reversed route remains accessible or safe.
+
+Provide clear warnings when navigation information is incomplete.
+
+---
+
+# PART I: STRAVA-STYLE PERFORMANCE INFRASTRUCTURE
+
+## SECTION 35: ACTIVITY SPLITS
+
+Implement automatic distance-based splits.
+
+Support:
+
+- Kilometer splits.
+- Mile splits.
+- Custom distance splits.
+- Time-based splits.
+
+Every split should contain applicable metrics:
+
+- Split number.
+- Split distance.
+- Split duration.
+- Average pace.
+- Average speed.
+- Elevation gain.
+- Elevation loss.
+- Average heart rate.
+- Average cadence.
+- Average power.
+
+Handle partial final splits.
+
+Calculate splits using validated activity data.
+
+Avoid inaccurate split boundaries caused by coarse GPS sampling.
+
+Use suitable interpolation where justified and document the method.
+
+---
+
+## SECTION 36: MANUAL AND AUTOMATIC LAPS
+
+Support:
+
+- Manual laps.
+- Automatic distance laps.
+- Automatic time laps.
+- Interval-based laps.
+- Track laps where reliable.
+
+Allow users to configure lap behavior before recording.
+
+Display lap summaries during and after activities.
+
+Support lap-specific performance comparisons.
+
+Prepare integration with compatible Wear OS controls.
+
+---
+
+## SECTION 37: PERSONAL ACTIVITY RECORDS
+
+Expand the existing personal record engine.
+
+Support relevant records including:
+
+- Fastest kilometer.
+- Fastest mile.
+- Fastest two kilometers.
+- Fastest 5K.
+- Fastest 10K.
+- Fastest 15K.
+- Fastest half marathon.
+- Fastest marathon.
+- Longest run.
+- Longest walk.
+- Longest ride.
+- Highest validated cycling speed.
+- Highest elevation gain.
+- Longest continuous activity.
+- Best supported cycling power.
+- Best segment performance.
+- Highest weekly distance.
+- Highest monthly distance.
+
+Calculate distance-based records using suitable rolling activity windows.
+
+Do not require the activity to have exactly the target total distance.
+
+Reject unreliable records caused by invalid GPS data.
+
+Distinguish records from different activity types.
+
+Do not compare electric-assisted cycling directly with unassisted cycling records without appropriate classification.
+
+---
+
+## SECTION 38: INDEPENDENT SEGMENT ENGINE
+
+Create an original activity segment system.
+
+A segment represents a defined geographical section of a route.
+
+Support:
+
+- Segment creation.
+- Segment name.
+- Segment start.
+- Segment finish.
+- Segment geometry.
+- Activity type.
+- Direction.
+- Distance.
+- Elevation.
+- Privacy.
+- Segment owner.
+
+Implement:
+
+- Segment matching.
+- Direction validation.
+- Start detection.
+- Finish detection.
+- Route overlap validation.
+- GPS accuracy validation.
+- Segment completion time.
+- Personal segment records.
+- Historical segment comparisons.
+
+Use appropriate spatial indexing.
+
+Do not determine segment completion solely by checking whether the user passed near the start and finish.
+
+Verify sufficient route overlap and direction.
+
+Do not import proprietary Strava segments without authorization.
+
+Prepare opt-in public leaderboards for Prompt 07.
+
+---
+
+## SECTION 39: PERSONAL HEATMAPS
+
+Implement personal geographical activity heatmaps.
+
+Allow users to visualize:
+
+- Frequently used running routes.
+- Frequently used cycling routes.
+- Frequently visited fitness areas.
+- Activity concentration.
+- Training frequency by location.
+
+Support filtering by:
+
+- Activity type.
+- Date range.
+- Distance.
+- Frequency.
+
+Generate heatmaps from the user's authorized activity history.
+
+Keep personal heatmaps private by default.
+
+Apply appropriate location privacy protections before sharing.
+
+Do not create public heatmaps that expose individual home locations.
+
+Community heatmaps require separate aggregation and privacy safeguards.
+
+---
+
+## SECTION 40: GHOST RUNNER AND GHOST CYCLIST
+
+Implement virtual competitors based on recorded performance.
+
+Allow users to compete against:
+
+- Their previous activity.
+- Their personal best.
+- A selected historical route performance.
+- A user-defined target performance.
+
+Display:
+
+- Current progress.
+- Ghost progress.
+- Distance difference.
+- Time difference.
+- Pace difference.
+- Estimated finishing difference.
+
+Use recorded timestamps and route progression.
+
+For comparable route-based competition, verify sufficient route similarity.
+
+Clearly distinguish simulated competitors from real live participants.
+
+Do not fabricate historical performances.
+
+Prepare integration with animated virtual competitors in Prompt 04.
+
+---
+
+## SECTION 41: VIRTUAL PACEMAKER
+
+Allow users to configure:
+
+- Target distance.
+- Target duration.
+- Target average pace.
+- Target speed.
+- Target race completion time.
+
+Calculate appropriate pace targets.
+
+Display:
+
+- Target pace.
+- Actual pace.
+- Time ahead.
+- Time behind.
+- Distance ahead.
+- Distance behind.
+- Estimated finish time.
+
+Provide configurable audio guidance.
+
+Support:
+
+- Constant pace.
+- Negative split strategies.
+- Positive split strategies.
+- Custom interval strategies.
+- User-defined pace segments.
+
+Do not encourage users to exceed safe or personally appropriate intensity.
+
+Allow users to disable pace coaching immediately.
+
+---
+
+# PART J: ADVANCED RUNNING AND CYCLING TRAINING
+
+## SECTION 42: RUNNING TRAINING PROGRAMS
+
+Extend the training program engine established during Prompt 01.
+
+Support programs for:
+
+- Beginner running.
+- Walk-run progression.
+- First 5K.
+- 5K improvement.
+- 10K preparation.
+- Half-marathon preparation.
+- Marathon preparation.
+- General endurance.
+- Speed development.
+- Trail running.
+- Running consistency.
+
+Support workout types including:
+
+- Easy run.
+- Recovery run.
+- Long run.
+- Tempo run.
+- Threshold-oriented session.
+- Interval session.
+- Hill session.
+- Strides.
+- Progression run.
+- Race simulation.
+
+Use appropriate introductory templates and professionally reviewed content where available.
+
+Do not claim all programs are suitable for every user.
+
+Allow manual customization.
+
+Prepare adaptive AI programming for Prompt 05.
+
+---
+
+## SECTION 43: STRUCTURED RUNNING WORKOUT ENGINE
+
+Allow running workouts to contain:
+
+- Warm-up.
+- Distance-based intervals.
+- Time-based intervals.
+- Pace targets.
+- Recovery intervals.
+- Repeated rounds.
+- Cool-down.
+
+Example:
+
+- Ten-minute warm-up.
+- Six repetitions of a two-minute running interval.
+- Ninety-second recovery between intervals.
+- Ten-minute cool-down.
+
+The activity engine must automatically manage interval transitions.
+
+Provide:
+
+- Current interval.
+- Remaining interval time.
+- Remaining interval distance.
+- Target pace.
+- Current pace.
+- Next interval.
+- Audio transition cues.
+- Vibration cues.
+
+Allow manual interval skipping and adjustment.
+
+Integrate with the unified workout session engine.
+
+---
+
+## SECTION 44: CYCLING TRAINING PROGRAMS
+
+Support:
+
+- Beginner cycling.
+- Endurance cycling.
+- Distance preparation.
+- Indoor cycling.
+- Outdoor cycling.
+- Interval cycling.
+- Hill training.
+- Cadence training.
+- Power-based training where supported.
+- Cycling consistency.
+
+Allow structured workouts using:
+
+- Duration.
+- Distance.
+- Speed.
+- Cadence.
+- Heart rate.
+- Power.
+- Recovery intervals.
+
+Do not prescribe power-based workouts using fabricated power measurements.
+
+Where power meters are unavailable, provide appropriate alternative tracking methods.
+
+---
+
+## SECTION 45: RACE PREPARATION INFRASTRUCTURE
+
+Allow users to create race goals.
+
+Support:
+
+- Event name.
+- Event date.
+- Event distance.
+- Target completion time.
+- Target pace.
+- Training program.
+- Preparation schedule.
+- Training progress.
+- Equipment checklist.
+- User-defined notes.
+
+Provide:
+
+- Countdown to event.
+- Scheduled preparation workouts.
+- Training completion.
+- Recent performance trends.
+- Estimated race performance where sufficient data exists.
+
+Clearly label race predictions as estimates.
+
+Do not guarantee completion times.
+
+Advanced predictive modeling belongs in Prompt 05.
+
+---
+
+## SECTION 46: RUNNING TRACK MODE
+
+Investigate reliable track-specific recording.
+
+Support:
+
+- Track length configuration.
+- Lane selection where relevant.
+- Manual lap recording.
+- Automatic lap detection where validated.
+- Interval timing.
+- Lap pace.
+- Lap comparison.
+
+Do not claim lane-level GPS accuracy unless supported by actual device capabilities and validated algorithms.
+
+Allow manual corrections.
+
+---
+
+## SECTION 47: MULTISPORT ACTIVITY ENGINE
+
+Support activities containing multiple sport segments.
+
+Examples:
+
+- Swim-bike-run.
+- Run-bike-run.
+- Bike-run.
+- Custom combinations.
+
+Track:
+
+- Individual sport segments.
+- Transition periods.
+- Segment duration.
+- Segment distance.
+- Overall duration.
+- Sensor configuration changes.
+- Sport-specific metrics.
+
+Allow users to switch between sports.
+
+Preserve one parent multisport activity.
+
+Do not lose previously recorded segments during transitions.
+
+Swimming-related functionality must depend on suitable hardware and measurement sources.
+
+---
+
+# PART K: SPORTS EQUIPMENT AND ENVIRONMENTAL INTELLIGENCE
+
+## SECTION 48: RUNNING SHOE TRACKER
+
+Allow users to register running shoes.
+
+Support:
+
+- Brand.
+- Model.
+- Purchase date.
+- Initial mileage.
+- Activity associations.
+- Total recorded mileage.
+- User-defined replacement reminder.
+- Notes.
+- Active or retired status.
+
+Allow users to select shoes before or after an activity.
+
+Automatically update recorded mileage.
+
+Do not claim mileage alone determines whether shoes are safe or require replacement.
+
+---
+
+## SECTION 49: CYCLING EQUIPMENT TRACKER
+
+Allow users to register bicycles and components.
+
+Support:
+
+- Bicycle name.
+- Bicycle type.
+- Brand.
+- Model.
+- Purchase date.
+- Recorded mileage.
+- Maintenance history.
+- Component references.
+- User-defined service intervals.
+
+Potential components:
+
+- Tires.
+- Chain.
+- Brake pads.
+- Drivetrain.
+- Wheels.
+- Power meter.
+- Other equipment.
+
+Generate maintenance reminders based on user-defined schedules.
+
+Do not claim the application can determine mechanical safety without inspection.
+
+---
+
+## SECTION 50: WEATHER AND ENVIRONMENTAL DATA
+
+Investigate appropriate weather data providers.
+
+Where authorized data is available, associate activities with:
+
+- Temperature.
+- Humidity.
+- Wind speed.
+- Wind direction.
+- Precipitation.
+- Weather conditions.
+- Air quality.
+- Heat-related indicators.
+- Sunrise and sunset information.
+
+Store:
+
+- Data source.
+- Observation timestamp.
+- Geographical coverage.
+- Forecast or historical status.
+- Available accuracy information.
+
+Do not fabricate environmental measurements.
+
+Do not represent forecast conditions as actual observed conditions.
+
+Allow users to disable weather data association.
+
+---
+
+## SECTION 51: ENVIRONMENT-AWARE FITNESS GUIDANCE
+
+Provide configurable informational alerts for relevant conditions.
+
+Examples:
+
+- High temperature.
+- Cold conditions.
+- Severe weather alerts from authorized sources.
+- Poor air quality.
+- Reduced daylight.
+- Strong winds.
+- Potential route exposure.
+
+Do not claim the application guarantees outdoor safety.
+
+Do not generate medical diagnoses from environmental data.
+
+Provide conservative, clearly explained guidance.
+
+Do not automatically modify a user's training intensity without appropriate approval.
+
+---
+
+# PART L: ADVANCED ACTIVITY ANALYTICS
+
+## SECTION 52: ACTIVITY COMPLETION SUMMARY
+
+After recording, display a comprehensive activity summary.
+
+Include applicable information:
+
+- Activity title.
+- Activity type.
+- Date.
+- Route map.
+- Total distance.
+- Elapsed time.
+- Moving time.
+- Average pace.
+- Average speed.
+- Maximum validated speed.
+- Elevation gain.
+- Elevation loss.
+- Average heart rate.
+- Maximum recorded heart rate.
+- Average cadence.
+- Average power.
+- Recorded steps.
+- Estimated energy expenditure.
+- Personal records.
+- Segment results.
+- Lap results.
+- Split results.
+- Environmental information.
+- Equipment used.
+
+Allow users to:
+
+- Edit title.
+- Add notes.
+- Select equipment.
+- Adjust privacy.
+- Review route.
+- Review detailed statistics.
+- Export activity.
+- Share authorized activity information.
+- Delete activity.
+- Associate activity with a training program.
+
+Prepare media attachment and video recap actions for Prompt 03.
+
+---
+
+## SECTION 53: INTERACTIVE PERFORMANCE CHARTS
+
+Create interactive charts for available metrics:
+
+- Pace over time.
+- Pace over distance.
+- Speed over time.
+- Elevation over distance.
+- Heart rate over time.
+- Cadence over time.
+- Power over time.
+- Interval performance.
+- Split comparison.
+- Lap comparison.
+
+Allow users to:
+
+- Inspect individual data points.
+- Zoom where useful.
+- Select time ranges.
+- Compare metrics.
+- Switch measurement units.
+- View associated route positions.
+
+Handle missing data honestly.
+
+Do not interpolate substantial missing sensor periods as though they were measured.
+
+---
+
+## SECTION 54: HEART-RATE ZONES
+
+Support configurable heart-rate zones.
+
+Allow appropriate zone definitions based on:
+
+- User-defined maximum heart rate.
+- User-defined resting heart rate.
+- Supported threshold values.
+- Compatible imported device settings.
+- Clearly labeled estimation methods.
+
+Display:
+
+- Current zone.
+- Time in each zone.
+- Average heart rate.
+- Maximum recorded heart rate.
+- Zone distribution.
+
+Do not present estimated maximum heart rate as a verified measurement.
+
+Allow users to edit zone configuration.
+
+Preserve the zone configuration used for historical analysis where necessary.
+
+---
+
+## SECTION 55: CYCLING POWER AND CADENCE ANALYTICS
+
+Where compatible measurements exist, support:
+
+- Current power.
+- Average power.
+- Maximum recorded power.
+- Power over time.
+- Power distribution.
+- Power zones.
+- Cadence.
+- Average cadence.
+- Cadence distribution.
+- Power-duration records.
+
+Investigate appropriately licensed and documented advanced power metrics.
+
+Do not use proprietary branded calculations without appropriate rights.
+
+Do not invent power readings from ordinary GPS speed alone.
+
+Advanced sports science calculations will be expanded in Prompt 05.
+
+---
+
+## SECTION 56: LONG-TERM ACTIVITY ANALYTICS
+
+Integrate activity data into the existing fitness analytics infrastructure.
+
+Support:
+
+- Daily activity.
+- Weekly activity.
+- Monthly activity.
+- Annual activity.
+- Total distance.
+- Total duration.
+- Activity frequency.
+- Running distance.
+- Cycling distance.
+- Walking distance.
+- Elevation accumulation.
+- Pace progression.
+- Personal record progression.
+- Training consistency.
+- Goal progress.
+- Equipment mileage.
+
+Allow filtering by:
+
+- Activity type.
+- Date range.
+- Equipment.
+- Training program.
+- Route.
+- Measurement source.
+
+Do not double-count activities imported from multiple providers.
+
+---
+
+## SECTION 57: ACTIVITY COMPARISON ENGINE
+
+Allow users to compare:
+
+- Two completed runs.
+- Two cycling activities.
+- Historical route performances.
+- Current and previous training periods.
+- Planned and completed workouts.
+- Previous race performances.
+
+Display relevant differences:
+
+- Distance.
+- Duration.
+- Pace.
+- Speed.
+- Elevation.
+- Heart rate.
+- Cadence.
+- Power.
+- Split consistency.
+
+Clearly identify when activities are not directly comparable.
+
+Do not claim improved fitness solely because one activity was faster under different terrain or environmental conditions.
+
+---
+
+# PART M: HEALTH CONNECT INFRASTRUCTURE
+
+## SECTION 58: ANDROID HEALTH CONNECT INTEGRATION
+
+Implement the current supported Android Health Connect integration.
+
+Investigate:
+
+- Android version requirements.
+- Health Connect availability.
+- Required dependencies.
+- Permission requirements.
+- Supported record types.
+- Read permissions.
+- Write permissions.
+- Background access restrictions.
+- Historical access restrictions.
+- Google Play health data policies.
+
+Support applicable data types including:
+
+- Steps.
+- Distance.
+- Exercise sessions.
+- Exercise routes where permitted.
+- Heart rate.
+- Resting heart rate.
+- Active calories.
+- Total calories.
+- Sleep sessions.
+- Weight.
+- Height.
+- Cycling cadence.
+- Cycling power.
+- Speed.
+- Other supported fitness measurements.
+
+Do not request access to every health record indiscriminately.
+
+Request only permissions justified by implemented features.
+
+---
+
+## SECTION 59: HEALTH CONNECT PERMISSION CENTER
+
+Create a dedicated connection management experience.
+
+Display:
+
+- Health Connect availability.
+- Connection status.
+- Granted permissions.
+- Denied permissions.
+- Available data categories.
+- Last synchronization.
+- Synchronization errors.
+- Data source information.
+
+Allow users to:
+
+- Connect.
+- Review permissions.
+- Manage permissions.
+- Disable synchronization.
+- Select supported data categories.
+- Review imported information.
+
+Handle permission revocation.
+
+Stop accessing data when authorization is removed.
+
+Do not silently re-request denied permissions.
+
+---
+
+## SECTION 60: HEALTH DATA PROVENANCE
+
+Every imported health measurement should preserve relevant provenance.
+
+Support:
+
+- Source application.
+- Source device where available.
+- External record identifier.
+- Measurement timestamp.
+- Import timestamp.
+- Measurement unit.
+- Record type.
+- Original value.
+- Normalized value.
+- Synchronization status.
+
+Distinguish:
+
+- Application-recorded data.
+- Wearable-recorded data.
+- Imported data.
+- Manually entered data.
+- Calculated estimates.
+
+Do not combine incompatible measurements without appropriate normalization.
+
+---
+
+## SECTION 61: HEALTH DATA DUPLICATE PREVENTION
+
+Implement duplicate detection and reconciliation.
+
+Consider:
+
+- External identifiers.
+- Source applications.
+- Measurement timestamps.
+- Activity duration.
+- Activity distance.
+- Record type.
+- Overlapping sessions.
+- Previously synchronized records.
+
+Prevent feedback loops.
+
+For example, an activity written to Health Connect by this application must not be imported again as a new activity.
+
+Do not automatically merge uncertain records.
+
+Provide appropriate conflict review where necessary.
+
+---
+
+# PART N: WEAR OS COMPANION APPLICATION
+
+## SECTION 62: WEAR OS ARCHITECTURE
+
+Inspect whether a Wear OS module already exists.
+
+Where missing, establish a compatible native Wear OS companion architecture.
+
+Use appropriate technologies including:
+
+- Kotlin.
+- Compose for Wear OS.
+- Wear OS Health Services.
+- Wearable Data Layer.
+- Supported device communication mechanisms.
+- Appropriate local persistence.
+
+The companion must integrate with the existing Android fitness application.
+
+Do not create an unrelated wearable application.
+
+---
+
+## SECTION 63: WATCH-BASED ACTIVITY RECORDING
+
+Support compatible watch-based functionality:
+
+- Select activity.
+- Start activity.
+- Pause activity.
+- Resume activity.
+- Record lap.
+- Finish activity.
+- View duration.
+- View distance.
+- View pace.
+- View speed.
+- View heart rate.
+- View relevant sensor metrics.
+- Receive workout alerts.
+
+Investigate supported exercise capabilities on each device.
+
+Do not assume every Wear OS device provides GPS, heart rate or the same sensor accuracy.
+
+Use capability detection.
+
+---
+
+## SECTION 64: PHONE AND WATCH SYNCHRONIZATION
+
+Implement coordinated phone-watch activity sessions.
+
+Support:
+
+- Shared session identifiers.
+- Session ownership.
+- Recording source selection.
+- Sensor source selection.
+- Workout state synchronization.
+- Control synchronization.
+- Metric synchronization.
+- Connection status.
+- Temporary disconnection.
+- Reconnection.
+- Final activity transfer.
+
+Prevent duplicate activity recording.
+
+Define which device is authoritative for each measurement.
+
+Example:
+
+- Smartphone provides GPS.
+- Watch provides heart rate.
+- Both display the same activity.
+- Either device may issue supported pause commands.
+
+Do not independently create two completed activities from one coordinated session.
+
+---
+
+## SECTION 65: STANDALONE WATCH ACTIVITIES
+
+Where supported, allow a compatible watch to record activities without the phone nearby.
+
+Support:
+
+- Local activity storage.
+- Watch GPS where available.
+- Watch sensor measurements.
+- Workout controls.
+- Activity completion.
+- Deferred synchronization.
+- Reconnection.
+- Duplicate prevention.
+
+Clearly distinguish standalone watch activities from phone-controlled activities.
+
+Document hardware and operating-system limitations.
+
+---
+
+## SECTION 66: WATCH FITNESS EXPERIENCE
+
+Prepare Wear OS functionality for:
+
+- Strength workout timers.
+- Rest timers.
+- Set completion.
+- Repetition logging.
+- Scheduled workout reminders.
+- Activity goals.
+- Personal record notifications.
+- Vibration-based coaching.
+- Workout interval transitions.
+
+Integrate with the workout engine from Prompt 01.
+
+Prepare future camera control and virtual fitness integration contracts.
+
+---
+
+# PART O: BLUETOOTH FITNESS DEVICE INFRASTRUCTURE
+
+## SECTION 67: BLUETOOTH LOW ENERGY DEVICE MANAGER
+
+Create or improve a reusable Bluetooth fitness device manager.
+
+Support:
+
+- Device discovery.
+- Device identification.
+- Device pairing where required.
+- Connection.
+- Disconnection.
+- Reconnection.
+- Connection state.
+- Device capabilities.
+- Supported services.
+- Supported characteristics.
+- Battery information where available.
+- Data subscriptions.
+- Device removal.
+
+Handle current Android Bluetooth permissions.
+
+Do not continuously scan for devices unnecessarily.
+
+Do not connect to devices without appropriate user authorization.
+
+---
+
+## SECTION 68: STANDARD FITNESS SENSOR PROTOCOLS
+
+Investigate and implement relevant Bluetooth SIG services and characteristics where supported.
+
+Potential integrations:
+
+- Heart Rate Service.
+- Cycling Speed and Cadence Service.
+- Cycling Power Service.
+- Running Speed and Cadence Service.
+- Fitness Machine Service.
+- Battery Service.
+- Device Information Service.
+- Weight Scale Service where appropriate.
+
+Validate incoming data.
+
+Handle device-specific differences.
+
+Do not assume all Bluetooth fitness devices follow identical protocols.
+
+Maintain a compatibility registry.
+
+---
+
+## SECTION 69: HEART-RATE MONITORS
+
+Support compatible Bluetooth heart-rate monitors.
+
+Implement:
+
+- Device discovery.
+- Connection.
+- Live heart-rate readings.
+- Reading timestamps.
+- Connection status.
+- Signal interruption handling.
+- Activity association.
+- Sensor source selection.
+
+Support RR interval data only where the device provides reliable compatible measurements.
+
+Do not fabricate heart-rate readings during disconnection.
+
+Display missing data clearly.
+
+---
+
+## SECTION 70: CYCLING SENSORS
+
+Support compatible:
+
+- Cycling speed sensors.
+- Cadence sensors.
+- Power meters.
+- Combined speed and cadence sensors.
+
+Allow configuration of:
+
+- Wheel circumference where necessary.
+- Sensor association.
+- Bicycle association.
+- Measurement source preference.
+
+Handle:
+
+- Counter rollover.
+- Duplicate measurements.
+- Sensor disconnection.
+- Invalid readings.
+- Reconnection.
+
+Calculate derived values using documented methods.
+
+---
+
+## SECTION 71: RUNNING SENSORS
+
+Investigate compatible:
+
+- Foot pods.
+- Running cadence sensors.
+- Running speed sensors.
+- Supported running power devices.
+
+Support appropriate measurements:
+
+- Speed.
+- Cadence.
+- Distance.
+- Stride-related measurements where available.
+- Running power where directly provided.
+
+Do not invent running power or advanced gait metrics when the connected hardware does not provide them.
+
+Prepare integration with camera-based gait analysis in Prompt 03.
+
+---
+
+## SECTION 72: SMART FITNESS EQUIPMENT
+
+Investigate supported Bluetooth Fitness Machine Service integrations.
+
+Potential equipment:
+
+- Smart treadmills.
+- Indoor exercise bikes.
+- Smart cycling trainers.
+- Rowing machines.
+- Elliptical machines.
+- Stair machines.
+
+Support available measurements:
+
+- Speed.
+- Distance.
+- Incline.
+- Resistance.
+- Cadence.
+- Power.
+- Duration.
+- Energy estimates.
+- Heart rate where provided.
+
+Prioritize read-only telemetry integration.
+
+Any future equipment control must require explicit user authorization, compatible hardware and appropriate safety validation.
+
+Do not automatically change treadmill speed or incline based on unverified recommendations.
+
+---
+
+## SECTION 73: MULTIPLE SENSOR MANAGEMENT
+
+Allow simultaneous compatible sensor connections.
+
+Example:
+
+- Heart-rate chest strap.
+- Cycling cadence sensor.
+- Cycling power meter.
+- Smartphone GPS.
+- Wear OS watch.
+
+Define measurement priority.
+
+Allow users to select preferred sources.
+
+Handle conflicts between multiple sources.
+
+Preserve provenance for each measurement.
+
+Do not average incompatible readings indiscriminately.
+
+---
+
+# PART P: EXTERNAL FITNESS PLATFORM INTEGRATIONS
+
+## SECTION 74: STRAVA API INTEGRATION
+
+Investigate the current official Strava API documentation and developer policies.
+
+Where approved access is available, implement:
+
+- OAuth authorization.
+- Secure account connection.
+- Supported activity import.
+- Supported activity upload.
+- External activity identifiers.
+- Token refresh.
+- Connection status.
+- Synchronization status.
+- Rate-limit handling.
+- Revocation handling.
+- Webhook handling where permitted.
+- Duplicate prevention.
+
+Use appropriate authorization scopes.
+
+Do not request unnecessary access.
+
+Do not expose client secrets inside the Android application.
+
+Use secure backend token handling where required.
+
+Respect current restrictions on data sharing, display, retention and AI-related use.
+
+Do not assume imported Strava data can be used for AI training or displayed to unrelated users.
+
+---
+
+## SECTION 75: STRAVA CONNECTION MANAGEMENT
+
+Create a dedicated Strava integration screen.
+
+Display:
+
+- Connection availability.
+- Authorization status.
+- Last successful synchronization.
+- Pending uploads.
+- Imported activity count.
+- Synchronization errors.
+- Supported operations.
+
+Allow users to:
+
+- Connect account.
+- Disconnect account.
+- Initiate supported synchronization.
+- Review synchronization preferences.
+- Retry failed uploads.
+- Review imported activities.
+
+If developer approval or credentials are unavailable, clearly mark the integration as requiring configuration.
+
+Do not simulate a successful Strava connection.
+
+---
+
+## SECTION 76: STRAVA ACTIVITY RECONCILIATION
+
+Prevent duplicate activities.
+
+Examples:
+
+A user records a run using this application, uploads it to Strava and later imports their Strava activity history.
+
+The imported copy must not become a second completed run.
+
+Implement:
+
+- Local activity identifiers.
+- External activity identifiers.
+- Upload tracking.
+- Import tracking.
+- Synchronization correlation.
+- Duplicate matching.
+- Conflict resolution.
+
+Preserve the application's original activity data.
+
+Do not overwrite more complete local data with a less complete external record.
+
+---
+
+## SECTION 77: ADDITIONAL FITNESS PROVIDER CONTRACTS
+
+Investigate current official integration opportunities for:
+
+- Garmin.
+- Fitbit.
+- Polar.
+- Suunto.
+- COROS.
+- Wahoo.
+- WHOOP.
+- Oura.
+- TrainingPeaks.
+- Samsung Health.
+- Other relevant fitness platforms.
+
+Determine:
+
+- API availability.
+- Authorization requirements.
+- Developer approval requirements.
+- Commercial restrictions.
+- Supported data.
+- Rate limits.
+- Operational costs.
+- Data usage restrictions.
+
+Implement a shared provider adapter architecture.
+
+Use Health Connect as an intermediary where appropriate and permitted.
+
+Do not claim direct integration with providers that require unavailable partnerships or approvals.
+
+Prioritize actual supported integrations over a large collection of fake connection buttons.
+
+---
+
+# PART Q: ACTIVITY IMPORT, EXPORT AND PORTABILITY
+
+## SECTION 78: GPX INFRASTRUCTURE
+
+Implement GPX import and export.
+
+Support appropriate GPX elements:
+
+- Tracks.
+- Track segments.
+- Waypoints.
+- Routes.
+- Coordinates.
+- Elevation.
+- Timestamps.
+- Supported extensions.
+
+Validate imported files.
+
+Handle malformed files safely.
+
+Prevent excessive memory consumption from unusually large files.
+
+Preserve source information.
+
+Do not automatically classify imported route files as completed activities.
+
+Allow users to distinguish:
+
+- Planned route import.
+- Completed activity import.
+
+---
+
+## SECTION 79: TCX INFRASTRUCTURE
+
+Investigate and implement appropriate TCX support.
+
+Support available information including:
+
+- Activity type.
+- Laps.
+- Track points.
+- Distance.
+- Time.
+- Heart rate.
+- Cadence.
+- Supported extensions.
+
+Validate data.
+
+Document unsupported fields.
+
+Do not silently discard important information without reporting it.
+
+---
+
+## SECTION 80: FIT FILE INFRASTRUCTURE
+
+Investigate suitable FIT file libraries and licensing.
+
+Where appropriate, implement:
+
+- FIT activity import.
+- FIT activity export.
+- Session information.
+- Lap information.
+- Record messages.
+- Supported sensor metrics.
+- Device information where appropriate.
+
+Validate imported records.
+
+Preserve available provenance.
+
+Document compatibility limitations.
+
+Do not claim full FIT compatibility unless tested against representative files.
+
+---
+
+## SECTION 81: GENERAL ACTIVITY EXPORT
+
+Support appropriate export formats:
+
+- GPX.
+- TCX.
+- FIT where implemented.
+- CSV.
+- JSON.
+- Activity summary images where appropriate.
+- PDF activity reports where appropriate.
+
+Allow users to select:
+
+- Complete activity data.
+- Privacy-protected activity data.
+- Summary statistics.
+- Route information.
+- Sensor information.
+
+Ensure privacy-protected exports remove sensitive route information from the actual exported data, not merely from its visual presentation.
+
+---
+
+# PART R: LIVE TRACKING AND OUTDOOR SAFETY
+
+## SECTION 82: LIVE ACTIVITY SHARING
+
+Implement optional live activity sharing.
+
+Allow users to explicitly select trusted recipients.
+
+Support:
+
+- Activity-specific sharing.
+- Temporary sharing links.
+- Expiring access.
+- Revocable access.
+- Current activity progress.
+- Last known location.
+- Elapsed time.
+- Distance.
+- Connection status.
+
+Use secure access controls.
+
+Do not make live activity locations public by default.
+
+Do not expose historical routes through live tracking links unless explicitly authorized.
+
+---
+
+## SECTION 83: TRUSTED CONTACTS
+
+Allow users to configure trusted contacts.
+
+Support:
+
+- Contact name.
+- Authorized contact method.
+- Sharing preferences.
+- Activity-specific access.
+- Contact removal.
+
+Do not upload the user's entire address book unnecessarily.
+
+Do not send messages or location information without appropriate authorization.
+
+---
+
+## SECTION 84: ACTIVITY CHECK-IN SYSTEM
+
+Implement optional activity check-ins.
+
+Allow users to configure:
+
+- Expected activity duration.
+- Expected completion time.
+- Planned route.
+- Trusted contact sharing.
+- Check-in reminders.
+
+Support user-controlled status updates.
+
+Clearly distinguish:
+
+- Activity still recording.
+- Activity paused.
+- Last known update.
+- Connection lost.
+- Activity completed.
+
+Do not represent a disconnected device as proof of an emergency.
+
+---
+
+## SECTION 85: OUTDOOR SAFETY CONTROLS
+
+Implement appropriate optional features:
+
+- Emergency contact shortcut.
+- Return-to-start guidance.
+- Route deviation warning.
+- Low-battery warning.
+- GPS signal warning.
+- Weather-related alerts.
+- Live tracking interruption warning.
+- User-defined check-in reminders.
+
+Investigate fall or incident detection only where supported by suitable validated hardware or APIs.
+
+Do not automatically contact emergency services based on unvalidated sensor readings.
+
+Do not claim the application provides guaranteed emergency response.
+
+---
+
+# PART S: GPS PRIVACY AND SECURITY
+
+## SECTION 86: ACTIVITY PRIVACY LEVELS
+
+Support privacy settings including:
+
+- Private.
+- Selected authorized recipients.
+- Approved trainer access.
+- Friends or approved followers when implemented.
+- Public when explicitly selected.
+
+Default personal activities to private.
+
+Apply privacy controls at the backend.
+
+Do not rely solely on hiding activities in the Android interface.
+
+---
+
+## SECTION 87: LOCATION PRIVACY ZONES
+
+Allow users to define private geographical zones.
+
+Examples:
+
+- Home.
+- Workplace.
+- Frequently visited private location.
+- Client residence.
+- Other sensitive areas.
+
+Support:
+
+- Configurable privacy radius.
+- Start-point masking.
+- Finish-point masking.
+- Sensitive route section removal.
+- Privacy-protected map previews.
+- Privacy-protected exports.
+- Privacy-protected sharing.
+
+Ensure protected coordinates cannot be recovered from ordinary public API responses.
+
+Do not merely hide sensitive points visually while continuing to expose them in exported files.
+
+Investigate privacy risks from repeated route sharing and predictable masking boundaries.
+
+---
+
+## SECTION 88: LOCATION DATA SECURITY
+
+Implement appropriate protection for:
+
+- Raw GPS samples.
+- Recorded routes.
+- Live location.
+- Saved private locations.
+- Location privacy zones.
+- Activity timestamps.
+- Sensor measurements.
+- External provider tokens.
+
+Support:
+
+- Secure transmission.
+- Appropriate storage protection.
+- User-specific access controls.
+- Data retention settings.
+- Activity deletion.
+- Live sharing revocation.
+- Account deletion.
+
+Avoid unnecessary location collection when no activity or authorized location feature is active.
+
+---
+
+## SECTION 89: API CREDENTIAL SECURITY
+
+Create a secure configuration strategy for:
+
+- Google Maps SDK.
+- Google Places.
+- Google Routes.
+- Google Navigation SDK.
+- Weather providers.
+- Strava.
+- Additional external providers.
+
+Use:
+
+- Android application restrictions where supported.
+- API restrictions.
+- Appropriate signing certificate restrictions.
+- Secure backend credentials.
+- Environment configuration.
+- Usage monitoring.
+- Rate limiting.
+- Quota management.
+
+Never commit unrestricted production credentials.
+
+Document required configuration.
+
+---
+
+# PART T: OFFLINE-FIRST ACTIVITY RECORDING
+
+## SECTION 90: OFFLINE RECORDING REQUIREMENTS
+
+The user must be able to record supported outdoor activities without internet access.
+
+Core offline functionality must include:
+
+- GPS recording.
+- Distance calculation.
+- Time calculation.
+- Pace calculation.
+- Speed calculation.
+- Activity pause.
+- Activity resume.
+- Lap recording.
+- Split calculation.
+- Compatible Bluetooth sensor recording.
+- Local activity storage.
+- Activity completion.
+- Local activity history.
+- Basic route geometry visualization where possible.
+
+Internet access must not be required to save a locally recorded activity.
+
+Clearly identify features that require connectivity.
+
+---
+
+## SECTION 91: INCREMENTAL ACTIVITY PERSISTENCE
+
+Persist activity information incrementally.
+
+Do not wait until activity completion to save all GPS and sensor data.
+
+Implement appropriate:
+
+- Buffered sample persistence.
+- Transaction management.
+- Session checkpoints.
+- State persistence.
+- Data integrity verification.
+- Storage error handling.
+- Low-storage warnings.
+
+Balance persistence frequency against battery and performance requirements.
+
+Prevent loss of an entire activity because the application was interrupted near completion.
+
+---
+
+## SECTION 92: ACTIVITY INTERRUPTION RECOVERY
+
+Handle supported interruption scenarios:
+
+- Screen-off operation.
+- Application backgrounding.
+- Temporary process recreation.
+- Temporary GPS loss.
+- Bluetooth disconnection.
+- Network loss.
+- Unexpected application interruption.
+- Device restart where recovery is feasible.
+
+On recovery:
+
+- Identify incomplete sessions.
+- Restore persisted data.
+- Identify recording gaps.
+- Offer continuation where supported.
+- Offer completion.
+- Offer abandonment.
+- Preserve valid measurements.
+
+Do not claim continuous tracking during periods when the application could not record.
+
+---
+
+## SECTION 93: ACTIVITY SYNCHRONIZATION
+
+Integrate with the synchronization infrastructure established during Prompt 01.
+
+Support:
+
+- Pending activity uploads.
+- Incremental synchronization where appropriate.
+- Retry.
+- Duplicate prevention.
+- Conflict handling.
+- Activity versioning.
+- Synchronization progress.
+- Network-aware operation.
+- Failed synchronization recovery.
+
+Do not create duplicate cloud activities after retries.
+
+Large activity files and future video recordings must not block ordinary workout synchronization.
+
+Prepare resumable media synchronization contracts for Prompt 03.
+
+---
+
+# PART U: FUTURE CAMERA AND VIDEO INTEGRATION
+
+## SECTION 94: SIMULTANEOUS GPS AND CAMERA ARCHITECTURE
+
+This section is mandatory preparation for Prompt 03.
+
+The user must eventually be able to run, walk or cycle while recording themselves using the smartphone camera.
+
+The GPS activity engine must operate independently of the camera engine.
+
+Design the activity tracking architecture so that:
+
+- Starting camera recording does not restart GPS recording.
+- Stopping camera recording does not stop GPS recording.
+- Camera failure does not destroy activity data.
+- GPS interruption does not automatically destroy video data.
+- Multiple video clips can belong to one activity.
+- Video recording can begin after the activity has started.
+- Video recording can stop before the activity finishes.
+- GPS and video timelines can be synchronized.
+
+Establish shared session identifiers.
+
+Establish timestamp contracts.
+
+Do not tightly couple GPS recording to a camera preview screen.
+
+Actual camera recording implementation belongs to Prompt 03.
+
+---
+
+## SECTION 95: TELEMETRY TIMELINE
+
+Create an activity telemetry timeline capable of supporting future synchronized video overlays.
+
+Include applicable measurements:
+
+- Activity elapsed time.
+- Distance.
+- Current pace.
+- Average pace.
+- Speed.
+- Elevation.
+- Heart rate.
+- Cadence.
+- Power.
+- GPS coordinates.
+- Lap events.
+- Interval events.
+- Personal record events.
+
+Use appropriate monotonic and wall-clock timestamps.
+
+Document clock alignment.
+
+Prepare support for future video timestamps.
+
+Allow retrieval of telemetry for a specified activity time range.
+
+Do not fabricate telemetry during recording gaps.
+
+---
+
+## SECTION 96: FUTURE VIDEO OVERLAY CONTRACTS
+
+Establish contracts for generating:
+
+- Distance overlays.
+- Pace overlays.
+- Speed overlays.
+- Elapsed time overlays.
+- Elevation overlays.
+- Heart-rate overlays.
+- Route mini-maps.
+- Animated route traces.
+- Lap indicators.
+- Interval indicators.
+- Personal record highlights.
+
+The future media system must be able to retrieve synchronized measurements without recalculating the entire activity.
+
+Preserve original activity data.
+
+Video export processing must not modify the authoritative activity record.
+
+---
+
+## SECTION 97: CAMERA AND GPS RESOURCE COORDINATION
+
+Investigate potential resource conflicts involving:
+
+- CPU.
+- GPU.
+- Battery.
+- Thermal limits.
+- GPS sampling.
+- Bluetooth sensors.
+- Video encoding.
+- Camera preview.
+- Local storage.
+- Background services.
+
+Establish appropriate resource monitoring interfaces.
+
+Prepare configurable recording quality and battery modes.
+
+Document physical-device testing requirements for simultaneous recording.
+
+Do not claim simultaneous camera and GPS recording is verified before Prompt 03 implements and tests it.
+
+---
+
+# PART V: FUTURE VIRTUAL FITNESS AND AI INTEGRATION
+
+## SECTION 98: VIRTUAL FITNESS DATA CONTRACTS
+
+Prepare integration with Prompt 04.
+
+Expose appropriate real-time activity data for:
+
+- Virtual running.
+- Virtual cycling.
+- Animated athlete movement.
+- Ghost competitors.
+- Virtual pacemakers.
+- Multiplayer fitness sessions.
+- Virtual race progress.
+- Smart treadmill sessions.
+- Smart cycling trainer sessions.
+
+Allow virtual environments to consume measured speed, distance, cadence and power where available.
+
+Do not require the virtual rendering engine to own the activity recording engine.
+
+---
+
+## SECTION 99: AI SPORTS COACHING DATA CONTRACTS
+
+Prepare integration with Prompt 05.
+
+Provide authorized access to:
+
+- Activity history.
+- Performance trends.
+- Pace history.
+- Distance history.
+- Heart-rate history.
+- Cadence history.
+- Power history.
+- Training program adherence.
+- Personal records.
+- Environmental context.
+- Equipment profiles.
+- Measurement provenance.
+- Data quality indicators.
+
+Future AI agents must distinguish measured, imported, manually entered and estimated information.
+
+Do not permit AI-generated recommendations to overwrite authoritative activity measurements.
+
+---
+
+## SECTION 100: TRAINER PLATFORM INTEGRATION
+
+Prepare integration with Prompt 06.
+
+Establish contracts for:
+
+- Trainer-assigned running workouts.
+- Trainer-assigned cycling workouts.
+- Client activity summaries.
+- Authorized trainer activity access.
+- Client performance review.
+- Training program adherence.
+- Trainer feedback.
+- Activity-based assessments.
+
+Do not grant trainers unrestricted access to private routes or live locations.
+
+Require appropriate user authorization.
+
+---
+
+## SECTION 101: COMMUNITY AND COMPETITION INTEGRATION
+
+Prepare integration with Prompt 07.
+
+Establish contracts for:
+
+- Activity sharing.
+- Fitness challenges.
+- Distance challenges.
+- Running clubs.
+- Cycling clubs.
+- Route discovery.
+- Segment leaderboards.
+- Team competitions.
+- Virtual races.
+- Community achievements.
+
+Implement privacy controls before exposing activity information.
+
+Prepare anti-cheating and data-quality indicators.
+
+Do not create public leaderboards before appropriate consent and moderation infrastructure exists.
+
+---
+
+# PART W: DATABASE AND APPLICATION EVENTS
+
+## SECTION 102: REQUIRED DATA ENTITIES
+
+Inspect existing schemas before creating additional entities.
+
+Where missing, establish appropriate models for:
+
+- ActivitySession.
+- ActivityType.
+- ActivityStateTransition.
+- ActivityMetric.
+- ActivitySample.
+- GPSSample.
+- ProcessedGPSSample.
+- SensorSample.
+- ActivitySplit.
+- ActivityLap.
+- ActivityInterval.
+- ActivityRoute.
+- SavedRoute.
+- RouteWaypoint.
+- RouteCollection.
+- RoutePerformance.
+- ActivitySegment.
+- SegmentPerformance.
+- ActivityPersonalRecord.
+- EquipmentProfile.
+- RunningShoe.
+- Bicycle.
+- BicycleComponent.
+- EquipmentMaintenance.
+- FitnessLocation.
+- EnvironmentalObservation.
+- ConnectedDevice.
+- DeviceCapability.
+- DeviceMeasurement.
+- WearableSession.
+- HealthDataRecord.
+- ExternalProviderConnection.
+- ExternalActivityReference.
+- ActivityImport.
+- ActivityExport.
+- LiveTrackingSession.
+- TrustedContact.
+- LocationPrivacyZone.
+- ActivitySynchronizationRecord.
+- TelemetryTimelineReference.
+
+Reuse equivalent existing entities.
+
+Do not create duplicate user, workout or personal record tables unnecessarily.
+
+Define appropriate indexes, relationships and ownership controls.
+
+---
+
+## SECTION 103: GEOSPATIAL STORAGE
+
+Investigate suitable geospatial storage approaches.
+
+Support efficient:
+
+- Route retrieval.
+- Bounding-box queries.
+- Nearby segment searches.
+- Route overlap analysis.
+- Heatmap generation.
+- Location privacy processing.
+- Activity point retrieval.
+
+Use appropriate spatial indexes where justified.
+
+Do not require loading every historical GPS sample into memory for ordinary queries.
+
+Consider compressed or chunked route storage for large activities.
+
+Preserve sufficient accuracy for supported analysis.
+
+---
+
+## SECTION 104: APPLICATION EVENTS
+
+Extend the typed application event infrastructure.
+
+Support events including:
+
+- ActivityCreated.
+- ActivityStarted.
+- GPSAcquired.
+- GPSInterrupted.
+- GPSRecovered.
+- ActivityPaused.
+- ActivityAutomaticallyPaused.
+- ActivityResumed.
+- ActivityLapCompleted.
+- ActivitySplitCompleted.
+- ActivityIntervalStarted.
+- ActivityIntervalCompleted.
+- ActivitySegmentCompleted.
+- ActivityPersonalRecordAchieved.
+- SensorConnected.
+- SensorDisconnected.
+- WearableConnected.
+- WearableDisconnected.
+- ActivityCompleted.
+- ActivityRecovered.
+- ActivityAbandoned.
+- RouteCreated.
+- RouteUpdated.
+- ActivityImported.
+- ActivityExported.
+- ExternalProviderConnected.
+- ExternalProviderDisconnected.
+- ActivitySynchronizationCompleted.
+- LiveTrackingStarted.
+- LiveTrackingStopped.
+
+Avoid unnecessary sensitive data in event payloads.
+
+Prepare events for future camera and AI integrations.
+
+---
+
+# PART X: USER EXPERIENCE AND APPLICATION NAVIGATION
+
+## SECTION 105: ACTIVITY RECORDING WORKSPACE
+
+Integrate a professional recording workspace into the existing application.
+
+Provide access to:
+
+- Start activity.
+- Running.
+- Walking.
+- Cycling.
+- Hiking.
+- Other sports.
+- Structured workouts.
+- Saved routes.
+- Activity history.
+- Connected devices.
+- Activity settings.
+
+Use contextual navigation.
+
+Do not overload the primary bottom navigation with every activity feature.
+
+---
+
+## SECTION 106: MAP DISCOVERY WORKSPACE
+
+Create a dedicated map discovery experience.
+
+Support:
+
+- Nearby fitness locations.
+- Saved places.
+- Saved routes.
+- Route planning.
+- Fitness location search.
+- Map filters.
+- Route previews.
+- Personal heatmaps.
+- Recent activities.
+
+Use clear distinctions between:
+
+- Recorded activities.
+- Planned routes.
+- Fitness locations.
+- Community features when available.
+
+Do not display fictional businesses or routes.
+
+---
+
+## SECTION 107: CONNECTED DEVICES WORKSPACE
+
+Create a unified connected-device management experience.
+
+Display:
+
+- Health Connect.
+- Wear OS.
+- Bluetooth heart-rate monitors.
+- Cycling sensors.
+- Running sensors.
+- Smart fitness equipment.
+- External fitness providers.
+
+Every integration must display its actual status.
+
+Examples:
+
+- Connected.
+- Disconnected.
+- Permission required.
+- Device unavailable.
+- Credentials required.
+- Provider approval required.
+- Unsupported on this device.
+
+Do not use decorative connected-device cards that do nothing.
+
+---
+
+## SECTION 108: PREMIUM ACTIVITY DESIGN
+
+Follow the existing design system established during Prompt 01.
+
+Prioritize:
+
+- Outdoor readability.
+- Large performance metrics.
+- Clear recording status.
+- Responsive map interaction.
+- Minimal distractions.
+- Accessible controls.
+- High-contrast themes.
+- Screen-size compatibility.
+- Smooth transitions.
+- Reliable state presentation.
+
+Support light and dark themes.
+
+Avoid excessive visual effects during recording.
+
+The recording interface must remain responsive while GPS and sensor data are being processed.
+
+---
+
+# PART Y: PERFORMANCE AND OPERATIONAL COSTS
+
+## SECTION 109: PERFORMANCE OPTIMIZATION
+
+Measure and optimize:
+
+- GPS initialization time.
+- Activity startup time.
+- Location processing latency.
+- Map rendering performance.
+- Route polyline updates.
+- Sensor processing.
+- Database write performance.
+- Activity history queries.
+- Large route retrieval.
+- Synchronization.
+- Battery consumption.
+- Memory consumption.
+- Long-duration recording.
+
+Avoid redrawing the entire route unnecessarily for every GPS update.
+
+Investigate appropriate route simplification for visualization without modifying authoritative recorded data.
+
+Test long activities.
+
+---
+
+## SECTION 110: EXTERNAL API COST MANAGEMENT
+
+Create an operational cost inventory.
+
+Investigate:
+
+- Google Maps usage.
+- Google Places requests.
+- Google Routes requests.
+- Google Navigation usage.
+- Weather API requests.
+- Cloud database storage.
+- Activity synchronization.
+- Live tracking traffic.
+- External provider limits.
+
+Implement appropriate:
+
+- Quotas.
+- Request throttling.
+- Debouncing.
+- Authorized caching.
+- Duplicate request prevention.
+- Usage monitoring.
+- Error handling.
+
+Do not make unnecessary API calls for every GPS sample.
+
+Do not route all recorded GPS data through paid mapping APIs.
+
+The application must calculate ordinary activity distance independently.
+
+Document estimated operating costs using verified provider pricing where available.
+
+Do not invent current API prices.
+
+---
+
+# PART Z: TESTING AND ACCEPTANCE
+
+## SECTION 111: AUTOMATED TESTING REQUIREMENTS
+
+Implement appropriate tests for:
+
+- GPS sample validation.
+- Distance calculations.
+- Pace calculations.
+- Speed calculations.
+- Elevation processing.
+- Automatic pause.
+- Manual pause.
+- Activity state transitions.
+- Split calculations.
+- Lap calculations.
+- Interval transitions.
+- Personal records.
+- Segment matching.
+- Route matching.
+- Activity persistence.
+- Activity recovery.
+- Offline recording.
+- Sensor data parsing.
+- Bluetooth reconnection.
+- Wearable synchronization.
+- Health Connect duplicate prevention.
+- External provider synchronization.
+- Activity import.
+- Activity export.
+- Location privacy.
+- Live tracking authorization.
+- Database migrations.
+
+Use representative synthetic and recorded test fixtures where appropriate.
+
+Clearly distinguish test data from actual user data.
+
+---
+
+## SECTION 112: GPS SIMULATION TESTING
+
+Create reproducible GPS test fixtures.
+
+Include:
+
+- Straight route.
+- Circular route.
+- Route with sharp turns.
+- Stationary GPS drift.
+- Temporary signal loss.
+- Invalid coordinates.
+- Duplicate timestamps.
+- Unrealistic speed spike.
+- Poor location accuracy.
+- Urban GPS noise.
+- Route with elevation changes.
+- Long-duration activity.
+- Manually paused activity.
+- Automatically paused activity.
+
+Verify calculated results against known expected values.
+
+Document numerical tolerances.
+
+Do not rely exclusively on emulator location simulation to claim physical GPS accuracy.
+
+---
+
+## SECTION 113: ACCEPTANCE SCENARIO 01 — OUTDOOR RUN
+
+A user must be able to:
+
+1. Select outdoor running.
+2. Grant appropriate permissions.
+3. Acquire GPS.
+4. Start recording.
+5. View live distance and pace.
+6. View the recorded route.
+7. Pause.
+8. Resume.
+9. Complete the run.
+10. View the activity summary.
+11. Review splits.
+12. Open the activity from unified fitness history.
+
+Verify the entire workflow.
+
+---
+
+## SECTION 114: ACCEPTANCE SCENARIO 02 — OFFLINE RUN
+
+A user must be able to:
+
+1. Disconnect from the internet.
+2. Start an outdoor activity.
+3. Record GPS samples.
+4. Calculate distance.
+5. Calculate pace.
+6. Pause and resume.
+7. Complete the activity.
+8. Save the activity locally.
+9. Reconnect to the internet.
+10. Synchronize without duplicates.
+
+Map imagery availability must be handled separately from recording availability.
+
+---
+
+## SECTION 115: ACCEPTANCE SCENARIO 03 — SCREEN-OFF RECORDING
+
+A user starts an activity and turns off the screen.
+
+Under supported Android conditions:
+
+- Recording continues.
+- Valid GPS samples are preserved.
+- Relevant sensors remain connected where supported.
+- Activity controls remain available through appropriate mechanisms.
+- Recorded data remains accurate within tested tolerances.
+
+Document device-specific battery restrictions.
+
+---
+
+## SECTION 116: ACCEPTANCE SCENARIO 04 — GPS INTERRUPTION
+
+A user enters an area with poor GPS reception.
+
+Verify:
+
+- The application identifies degraded GPS quality.
+- Valid previous samples remain stored.
+- Invalid samples are rejected.
+- Missing route sections are not fabricated.
+- Recording resumes when suitable data becomes available.
+- Activity completion remains possible.
+
+---
+
+## SECTION 117: ACCEPTANCE SCENARIO 05 — GOOGLE PLACES
+
+A user must be able to:
+
+1. Open fitness location discovery.
+2. Search for gyms.
+3. View legitimate results.
+4. Select a place.
+5. View available authorized information.
+6. Save the place.
+7. Associate it with a fitness location profile.
+8. Open supported directions.
+
+Requires valid external configuration.
+
+Do not mark this scenario passed using fabricated search results.
+
+---
+
+## SECTION 118: ACCEPTANCE SCENARIO 06 — ROUTE PLANNING
+
+A user must be able to:
+
+1. Select a starting point.
+2. Select a destination.
+3. Add a waypoint.
+4. Generate an available route.
+5. View estimated distance.
+6. Save the route.
+7. Start an activity using the route.
+8. View route progress.
+9. Complete the activity.
+
+Verify route provider limitations.
+
+---
+
+## SECTION 119: ACCEPTANCE SCENARIO 07 — STRUCTURED INTERVAL RUN
+
+A user must be able to:
+
+1. Create or select an interval workout.
+2. Start the activity.
+3. Complete the warm-up.
+4. Receive interval transition cues.
+5. Complete running intervals.
+6. Complete recovery intervals.
+7. Finish the cool-down.
+8. Review interval performance.
+
+Verify timing and workout integration.
+
+---
+
+## SECTION 120: ACCEPTANCE SCENARIO 08 — GHOST RUNNER
+
+A user must be able to:
+
+1. Select a previous activity.
+2. Start a comparable activity.
+3. View ghost progress.
+4. View time or distance differences.
+5. Complete the activity.
+6. Compare results.
+
+Verify that ghost performance is derived from actual recorded data or explicitly configured targets.
+
+---
+
+## SECTION 121: ACCEPTANCE SCENARIO 09 — SEGMENT PERFORMANCE
+
+A user must be able to:
+
+1. Create a private segment.
+2. Record an activity crossing the segment.
+3. Receive a valid segment completion.
+4. Review completion time.
+5. Repeat the segment.
+6. Compare performance.
+
+Verify that nearby but unrelated routes do not falsely trigger segment completion.
+
+---
+
+## SECTION 122: ACCEPTANCE SCENARIO 10 — HEALTH CONNECT
+
+A user must be able to:
+
+1. Open Health Connect settings.
+2. Grant selected permissions.
+3. Import supported measurements.
+4. Review imported data.
+5. Synchronize again without duplicates.
+6. Revoke permission.
+7. Confirm further unauthorized access stops.
+
+Verify actual integration where supported.
+
+---
+
+## SECTION 123: ACCEPTANCE SCENARIO 11 — BLUETOOTH HEART-RATE MONITOR
+
+A user must be able to:
+
+1. Discover a compatible monitor.
+2. Connect the monitor.
+3. Start an activity.
+4. View actual heart-rate readings.
+5. Temporarily disconnect the device.
+6. Reconnect the device.
+7. Complete the activity.
+8. Review recorded heart-rate history.
+
+Do not fabricate readings during disconnection.
+
+Requires compatible physical hardware for complete verification.
+
+---
+
+## SECTION 124: ACCEPTANCE SCENARIO 12 — WEAR OS
+
+A user must be able to:
+
+1. Connect a compatible watch.
+2. Start a coordinated activity.
+3. View synchronized metrics.
+4. Pause using supported watch controls.
+5. Resume.
+6. Complete the activity.
+7. Review one unified activity record.
+
+Verify that duplicate activities are not created.
+
+---
+
+## SECTION 125: ACCEPTANCE SCENARIO 13 — STRAVA
+
+Where approved credentials are available, a user must be able to:
+
+1. Connect a Strava account.
+2. Authorize supported access.
+3. Complete an activity.
+4. Upload the activity.
+5. Review synchronization status.
+6. Synchronize again without duplicates.
+7. Disconnect the account.
+
+If credentials or approval are unavailable, document the exact blocker.
+
+---
+
+## SECTION 126: ACCEPTANCE SCENARIO 14 — ACTIVITY IMPORT AND EXPORT
+
+A user must be able to:
+
+1. Import a valid supported activity file.
+2. Review imported information.
+3. Save the activity.
+4. Export the activity.
+5. Reopen the exported file using an appropriate parser.
+6. Verify preserved measurements.
+
+Test malformed and unsupported files.
+
+---
+
+## SECTION 127: ACCEPTANCE SCENARIO 15 — LOCATION PRIVACY
+
+A user records an activity beginning near a private location.
+
+The user enables privacy protection and shares the activity.
+
+Verify:
+
+- Sensitive coordinates are removed from shared route data.
+- Sensitive coordinates are removed from exported protected files.
+- Public API responses do not expose protected locations.
+- Private original data remains accessible only to authorized users.
+
+---
+
+## SECTION 128: ACCEPTANCE SCENARIO 16 — LIVE TRACKING
+
+A user must be able to:
+
+1. Start an activity.
+2. Enable authorized live sharing.
+3. Generate temporary access.
+4. Allow the selected recipient to view permitted progress.
+5. Revoke access.
+6. Confirm access stops.
+
+Verify expired and unauthorized links are rejected.
+
+---
+
+## SECTION 129: ACCEPTANCE SCENARIO 17 — LONG-DURATION ACTIVITY
+
+Test representative long-duration activities.
+
+Include suitable scenarios such as:
+
+- Two-hour run.
+- Four-hour cycling activity.
+- Extended hiking activity.
+
+Measure:
+
+- Battery consumption.
+- Memory usage.
+- GPS sample retention.
+- Database growth.
+- Route rendering performance.
+- Synchronization behavior.
+
+Do not claim long-duration physical-device reliability based solely on short emulator tests.
+
+---
+
+## SECTION 130: ACCEPTANCE SCENARIO 18 — FUTURE CAMERA READINESS
+
+Verify that:
+
+- The activity engine is independent of its recording screen.
+- Activity sessions expose synchronized telemetry.
+- Multiple future media clips can reference one activity.
+- Telemetry can be retrieved by timestamp.
+- Future camera state changes do not require activity restart.
+- Shared session contracts are documented.
+
+Actual simultaneous camera and GPS recording will be implemented and verified in Prompt 03.
+
+---
+
+## SECTION 131: ACCEPTANCE SCENARIO 19 — EXISTING CORE FITNESS REGRESSION
+
+Verify that Prompt 01 functionality remains operational.
+
+Test:
+
+- Exercise library.
+- Workout builder.
+- Training programs.
+- Strength workouts.
+- Timers.
+- Workout history.
+- Personal records.
+- Fitness goals.
+- Offline core workouts.
+
+Do not allow activity tracking additions to break existing fitness functionality.
+
+---
+
+# PART AA: IMPLEMENTATION EXECUTION ORDER
+
+## SECTION 132: MANDATORY DEVELOPMENT STAGES
+
+Execute the implementation in controlled stages.
+
+### Stage 01: Existing application investigation
+
+- Review Prompt 01.
+- Inspect existing tracking infrastructure.
+- Establish baseline build.
+- Identify missing dependencies.
+- Update feature registry.
+
+### Stage 02: Competitive and technical research
+
+- Research relevant applications.
+- Review current Android documentation.
+- Review mapping APIs.
+- Review wearable APIs.
+- Review provider restrictions.
+- Update competitive matrix.
+
+### Stage 03: Independent activity engine
+
+- Implement activity models.
+- Implement session state machine.
+- Implement GPS service.
+- Implement sample persistence.
+- Implement distance and time calculations.
+
+### Stage 04: Advanced GPS processing
+
+- Implement sample validation.
+- Implement speed and pace calculations.
+- Implement elevation processing.
+- Implement automatic pause.
+- Implement battery-aware tracking.
+
+### Stage 05: Live activity experience
+
+- Implement activity configuration.
+- Implement recording interface.
+- Implement metric layouts.
+- Implement audio coaching.
+- Implement activity completion.
+
+### Stage 06: Google Maps and Places
+
+- Implement maps.
+- Implement route visualization.
+- Implement fitness location discovery.
+- Implement location profiles.
+- Implement credential handling.
+
+### Stage 07: Routes and navigation
+
+- Implement route creation.
+- Implement route planning.
+- Implement route management.
+- Implement route following.
+- Implement supported navigation.
+
+### Stage 08: Performance infrastructure
+
+- Implement splits.
+- Implement laps.
+- Implement personal records.
+- Implement segments.
+- Implement heatmaps.
+- Implement ghost competitors.
+- Implement virtual pacemakers.
+
+### Stage 09: Sports training
+
+- Implement structured running.
+- Implement cycling workouts.
+- Implement race preparation.
+- Implement multisport infrastructure.
+- Implement equipment tracking.
+
+### Stage 10: Health Connect
+
+- Implement permission management.
+- Implement supported record synchronization.
+- Implement provenance.
+- Implement duplicate prevention.
+
+### Stage 11: Wear OS
+
+- Implement companion infrastructure.
+- Implement coordinated sessions.
+- Implement watch controls.
+- Implement standalone recording where supported.
+
+### Stage 12: Bluetooth devices
+
+- Implement device manager.
+- Implement heart-rate sensors.
+- Implement cycling sensors.
+- Implement running sensors.
+- Implement supported smart equipment.
+
+### Stage 13: External integrations
+
+- Implement Strava adapter.
+- Implement supported synchronization.
+- Establish additional provider contracts.
+- Implement connection management.
+
+### Stage 14: Data portability and safety
+
+- Implement activity imports.
+- Implement activity exports.
+- Implement live tracking.
+- Implement privacy zones.
+- Implement outdoor safety controls.
+
+### Stage 15: Future system preparation
+
+- Implement telemetry timeline.
+- Establish camera integration contracts.
+- Establish virtual fitness contracts.
+- Establish AI integration contracts.
+- Establish trainer integration contracts.
+
+### Stage 16: Testing and verification
+
+- Execute automated tests.
+- Execute acceptance scenarios.
+- Execute available hardware tests.
+- Correct defects.
+- Verify Prompt 01 regression.
+- Document outstanding limitations.
+
+### Stage 17: Final handover
+
+- Update master feature registry.
+- Update architecture documentation.
+- Update competitive matrix.
+- Produce completion report.
+- Produce Prompt 03 handover.
+
+Do not postpone known critical defects until Prompt 08.
+
+Where external credentials or hardware block one feature, continue independent implementation work and document the blocker.
+
+---
+
+# PART AB: REQUIRED DOCUMENTATION
+
+## SECTION 133: PERSISTENT PROJECT DOCUMENTATION
+
+Create or update appropriate documentation.
+
+Use existing repository conventions.
+
+Suggested files:
+
+docs/fitness/activity/
+
+- 01_ACTIVITY_SYSTEM_AUDIT.md
+- 02_COMPETITIVE_SPORTS_RESEARCH.md
+- 03_ACTIVITY_TRACKING_ARCHITECTURE.md
+- 04_GPS_ENGINE.md
+- 05_GPS_ACCURACY_AND_FILTERING.md
+- 06_DISTANCE_PACE_AND_SPEED.md
+- 07_ELEVATION_ENGINE.md
+- 08_ACTIVITY_SESSION_STATE_MACHINE.md
+- 09_GOOGLE_MAPS_CONFIGURATION.md
+- 10_GOOGLE_PLACES_CONFIGURATION.md
+- 11_GOOGLE_ROUTES_AND_NAVIGATION.md
+- 12_ROUTE_MANAGEMENT.md
+- 13_SEGMENT_ENGINE.md
+- 14_PERSONAL_HEATMAPS.md
+- 15_GHOST_COMPETITOR_ENGINE.md
+- 16_RUNNING_AND_CYCLING_PROGRAMS.md
+- 17_MULTISPORT_INFRASTRUCTURE.md
+- 18_EQUIPMENT_TRACKING.md
+- 19_ACTIVITY_ANALYTICS.md
+- 20_HEALTH_CONNECT_INTEGRATION.md
+- 21_WEAR_OS_ARCHITECTURE.md
+- 22_BLUETOOTH_DEVICE_MANAGER.md
+- 23_SUPPORTED_SENSOR_PROTOCOLS.md
+- 24_STRAVA_INTEGRATION.md
+- 25_EXTERNAL_PROVIDER_CONTRACTS.md
+- 26_ACTIVITY_IMPORT_EXPORT.md
+- 27_LIVE_TRACKING_AND_SAFETY.md
+- 28_LOCATION_PRIVACY.md
+- 29_OFFLINE_ACTIVITY_RECORDING.md
+- 30_ACTIVITY_SYNCHRONIZATION.md
+- 31_CAMERA_GPS_INTEGRATION_CONTRACT.md
+- 32_TELEMETRY_TIMELINE.md
+- 33_API_COST_AND_QUOTA_INVENTORY.md
+- 34_DEVICE_COMPATIBILITY.md
+- 35_TESTING_AND_ACCEPTANCE.md
+- 36_PERFORMANCE_BENCHMARKS.md
+- 37_KNOWN_LIMITATIONS.md
+- 38_PROMPT_02_COMPLETION_REPORT.md
+- 39_PROMPT_03_HANDOVER.md
+
+Do not create redundant documentation where equivalent maintained documentation exists.
+
+Documentation must reflect actual implementation.
+
+---
+
+# PART AC: NON-NEGOTIABLE DEVELOPMENT RULES
+
+## SECTION 134: PROHIBITED PRACTICES
+
+Do not:
+
+- Replace the existing application unnecessarily.
+- Create a separate incompatible running application.
+- Duplicate the workout history.
+- Duplicate the personal record engine.
+- Delete existing user data.
+- Fabricate GPS coordinates.
+- Fabricate activity distance.
+- Fabricate pace.
+- Fabricate speed.
+- Fabricate elevation.
+- Fabricate heart-rate measurements.
+- Fabricate cycling power.
+- Fabricate wearable connections.
+- Fabricate Bluetooth devices.
+- Fabricate Google Places results.
+- Fabricate route availability.
+- Fabricate Strava synchronization.
+- Claim Google Maps works without valid configuration.
+- Claim wearable compatibility without appropriate testing.
+- Claim physical GPS accuracy using emulator tests alone.
+- Claim offline maps without appropriate technical and licensing support.
+- Copy proprietary Strava algorithms or databases.
+- Embed unrestricted API credentials.
+- Expose private locations.
+- Publish live location by default.
+- Ignore Android foreground service restrictions.
+- Ignore battery consumption.
+- Ignore sensor disconnection.
+- Ignore offline recording.
+- Hide activity recording gaps.
+- Use fake demonstration statistics as actual user measurements.
+- Claim unsupported navigation functionality.
+- Automatically control exercise equipment without appropriate safeguards.
+- Claim medical-grade measurement accuracy.
+- Disable tests to achieve a successful build.
+- Report unexecuted tests as passed.
+- Claim Prompt 03 camera functionality is already implemented.
+
+Every user-facing feature must have actual business logic, persistence, error handling and appropriate verification.
+
+---
+
+# PART AD: FINAL DELIVERY
+
+## SECTION 135: REQUIRED DELIVERABLES
+
+Provide:
+
+1. Existing activity system audit.
+2. Updated competitive research.
+3. Updated master feature registry.
+4. Independent GPS tracking engine.
+5. Activity session state machine.
+6. GPS accuracy processing.
+7. Distance calculation engine.
+8. Time calculation engine.
+9. Speed and pace engine.
+10. Elevation engine.
+11. Automatic pause infrastructure.
+12. Battery-aware tracking.
+13. Live activity recording interface.
+14. Customizable metric layouts.
+15. Audio fitness coaching.
+16. Google Maps integration.
+17. Google Places integration.
+18. Fitness location profiles.
+19. Google Routes integration.
+20. Supported navigation infrastructure.
+21. Route creation.
+22. Route management.
+23. Intelligent route generation.
+24. Offline route infrastructure.
+25. Route following.
+26. Activity splits.
+27. Activity laps.
+28. Activity personal records.
+29. Independent segment engine.
+30. Personal heatmaps.
+31. Ghost competitor engine.
+32. Virtual pacemaker.
+33. Running training programs.
+34. Structured running workouts.
+35. Cycling training programs.
+36. Race preparation infrastructure.
+37. Multisport infrastructure.
+38. Running shoe tracker.
+39. Cycling equipment tracker.
+40. Environmental data integration where configured.
+41. Activity analytics.
+42. Health Connect integration.
+43. Health data provenance.
+44. Health data duplicate prevention.
+45. Wear OS companion infrastructure.
+46. Phone-watch synchronization.
+47. Bluetooth device manager.
+48. Supported fitness sensor integrations.
+49. Supported smart equipment integrations.
+50. Strava integration adapter.
+51. External provider architecture.
+52. GPX import and export.
+53. TCX support where implemented.
+54. FIT support where implemented.
+55. Activity data portability.
+56. Live activity sharing.
+57. Trusted contact infrastructure.
+58. Outdoor safety controls.
+59. Location privacy zones.
+60. Offline activity recording.
+61. Activity interruption recovery.
+62. Activity synchronization.
+63. Camera and GPS integration contracts.
+64. Telemetry timeline.
+65. Virtual fitness integration contracts.
+66. AI coaching integration contracts.
+67. Updated database schemas.
+68. Non-destructive database migrations.
+69. Automated test suite.
+70. Acceptance test results.
+71. Hardware compatibility report.
+72. Performance report.
+73. API cost inventory.
+74. External dependency inventory.
+75. Updated build instructions.
+76. Debug APK where supported.
+77. Prompt 02 completion report.
+78. Prompt 03 handover.
+
+Report actual implementation and verification status for every deliverable.
+
+---
+
+## SECTION 136: COMPLETION REPORT
+
+Produce a structured completion report.
+
+### A. Existing infrastructure
+
+Report:
+
+- Features discovered.
+- Features preserved.
+- Features repaired.
+- Features replaced and reasons.
+- Features newly implemented.
+
+### B. GPS tracking results
+
+Report:
+
+- Supported activity types.
+- Supported recording modes.
+- GPS sampling behavior.
+- Distance calculation methods.
+- Pace calculation methods.
+- Elevation methods.
+- Automatic pause behavior.
+- Offline recording behavior.
+- Recovery behavior.
+
+### C. External integrations
+
+For every integration, report:
+
+- Implementation status.
+- Configuration status.
+- Authorization status.
+- Actual test results.
+- Required credentials.
+- Required approval.
+- Known restrictions.
+- Estimated operational costs where verified.
+
+### D. Device compatibility
+
+Report:
+
+- Tested Android devices.
+- Tested Android versions.
+- Tested Wear OS devices.
+- Tested Bluetooth devices.
+- Supported sensor protocols.
+- Untested hardware.
+- Known compatibility issues.
+
+### E. Performance
+
+Report:
+
+- GPS processing performance.
+- Database performance.
+- Memory usage.
+- Battery measurements.
+- Long-duration recording results.
+- Map rendering performance.
+- Synchronization performance.
+
+Do not invent measurements.
+
+### F. Security and privacy
+
+Report:
+
+- Location permission handling.
+- Background recording controls.
+- Activity authorization.
+- Live tracking authorization.
+- Location privacy verification.
+- External credential security.
+- Health data access controls.
+
+### G. Remaining blockers
+
+Report:
+
+- Missing credentials.
+- External approvals.
+- Missing hardware.
+- Missing licensed data.
+- Unsupported regional features.
+- Unverified functionality.
+- Known defects.
+- Decisions requiring owner approval.
+
+### H. Prompt 03 readiness
+
+Report:
+
+- Activity engine source files.
+- Session state contracts.
+- Telemetry interfaces.
+- GPS timestamp strategy.
+- Sensor timestamp strategy.
+- Media attachment contracts.
+- Recording service architecture.
+- Battery and thermal monitoring contracts.
+- Required camera integration steps.
+
+---
+
+## SECTION 137: DEFINITION OF DONE
+
+Prompt 02 is complete only when:
+
+- The actual results of Prompt 01 have been inspected.
+- Existing working functionality has been preserved.
+- Independent activity tracking is implemented.
+- Supported outdoor activities can be recorded.
+- GPS samples are validated and persisted.
+- Distance, time, pace and speed are calculated correctly within tested tolerances.
+- Activity pause and resume function.
+- Supported automatic pause functions.
+- Activity history integrates with the existing fitness history.
+- Offline activity recording functions.
+- Supported interrupted activities can be recovered.
+- Maps and Places integrations function when valid configuration is available.
+- Routes can be created and managed.
+- Supported navigation functionality is correctly identified.
+- Activity splits and laps function.
+- Personal records are calculated from valid measurements.
+- Segment matching functions.
+- Ghost competitors use genuine recorded or explicitly configured performance data.
+- Health Connect infrastructure is implemented and tested where available.
+- Wear OS infrastructure is implemented with documented compatibility.
+- Bluetooth sensor infrastructure is implemented.
+- External provider integrations are accurately classified.
+- Activity imports and exports are validated.
+- Location privacy controls function.
+- Live tracking is authorization-controlled.
+- Existing core fitness functionality remains operational.
+- Critical automated tests pass.
+- Physical-device testing limitations are documented.
+- The application builds successfully or an exact external build blocker is documented.
+- The telemetry timeline is available.
+- Prompt 03 can implement simultaneous camera and GPS recording without redesigning the activity engine.
+
+Do not mark blocked external integrations as completed.
+
+Do not declare production readiness when critical acceptance scenarios remain broken.
+
+---
+
+# FINAL EXECUTION DIRECTIVE
+
+Begin by inspecting the existing Android repository and the actual implementation results of Prompt 01.
+
+Do not create a new standalone running application.
+
+Investigate current competing sports tracking platforms.
+
+Identify what has already been developed.
+
+Preserve working infrastructure.
+
+Repair broken infrastructure.
+
+Implement missing functionality.
+
+Develop an independent, reliable, extensible GPS activity tracking engine.
+
+Integrate Google Maps, Google Places and supported route planning services.
+
+Develop advanced running, walking, cycling, hiking and multisport infrastructure.
+
+Implement activity splits, laps, personal records, segments, personal heatmaps, ghost competitors and virtual pacemakers.
+
+Integrate Health Connect, Wear OS, Bluetooth fitness sensors and compatible smart exercise equipment.
+
+Implement authorized Strava integration without making the application dependent on Strava.
+
+Establish activity data portability, offline recording, live tracking and location privacy.
+
+Connect all functionality to the existing workout engine, fitness profiles, training programs, personal records and unified fitness history.
+
+Prepare the telemetry timeline and shared session architecture required for simultaneous camera recording in Prompt 03.
+
+Do not stop after producing documentation.
+
+Do not substitute interface demonstrations for working functionality.
+
+Execute the implementation stages.
+
+Run actual tests.
+
+Repair discovered defects.
+
+Document external dependencies.
+
+Report verified results.
+
+If the available execution session cannot complete the entire scope, persist the exact development checkpoint, completed work, outstanding tasks, test results and continuation instructions.
+
+The final result must be a genuine Android sports tracking infrastructure capable of supporting advanced fitness recording, connected devices, professional sports analysis, future synchronized video recording and intelligent virtual fitness experiences.
+
+END OF IMPLEMENTATION PROMPT 02/08.
