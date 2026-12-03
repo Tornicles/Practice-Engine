@@ -14,8 +14,9 @@ import {
   resolveCompanionPlaybackMode,
 } from "./companions";
 
-const WORKSPACE_ROOT = path.resolve(process.cwd());
-const OS_PUBLIC = path.join(WORKSPACE_ROOT, "os", "public");
+// Resolve from this file's location (os/src/lib) so the suite passes from any cwd.
+const OS_PUBLIC = path.resolve(import.meta.dirname, "../../public");
+const REPO_ROOT = path.resolve(import.meta.dirname, "../../..");
 
 test("all 6 separated companion assets exist, are valid lightweight PNGs, and source sheet is intact", () => {
   assert.equal(WORKOUT_COMPANIONS.length, 6);
@@ -39,7 +40,7 @@ test("all 6 separated companion assets exist, are valid lightweight PNGs, and so
     assert.equal(buf[3], 0x47);
   }
 
-  const sheetPath = path.join(WORKSPACE_ROOT, "public", "assets", "aistudio", "Gym-Avatars-Six-Styles_0a027674.png");
+  const sheetPath = path.join(REPO_ROOT, "public", "assets", "aistudio", "Gym-Avatars-Six-Styles_0a027674.png");
   assert.ok(fs.existsSync(sheetPath), "original reference sheet must remain untouched");
 });
 

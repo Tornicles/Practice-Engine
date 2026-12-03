@@ -110,3 +110,16 @@ npm run dev
 1. **Native Toolchains & Physical Devices**: Android Studio / Gradle / Kotlin SDK, Wear OS emulator/hardware, Xcode / Apple Developer signing certificates, and physical iOS + Android phones are not present in this Linux web container; background GPS, foreground camera services, Health Connect runtime, HealthKit, Wear OS, AlarmKit, physical BLE sensor testing, and battery profiling require physical-device verification.
 2. **External Credentials & Partner Approvals**: Strava/Fitbit/Polar/Wahoo/WHOOP/Oura OAuth client keys, Garmin/COROS/Suunto partner API approvals, Google Play Billing / StoreKit sandbox merchant IDs, and production PostgreSQL / object storage credentials must be supplied via `.env` (never hardcoded).
 
+
+---
+
+## Audit corrections (2026-12-03)
+
+Verified against the code at `main` (typecheck, 169 unit tests, production build, route smoke test):
+
+- **Test suite**: 169 tests (not 140). Runner now wired: `npm test` in `os/` (node:test via tsx). Two suites previously resolved asset paths from the process cwd and only passed from the repo root; fixed to resolve from the test file location.
+- **Dependencies**: `@google/genai` and `@vis.gl/react-google-maps` were declared only in the root `package.json`; moved to `os/package.json` where they are imported (with `@types/google.maps`). A standalone `os/` install previously failed typecheck with missing-module errors.
+- **AI fallback**: Gemini failures (error or empty response) previously returned immediately without trying xAI. `chat()` and `chatVision()` now fall through to the xAI fallback and report both errors if both fail.
+- **PhoneStage route sync**: the synced href now includes the query string, so switching phone → desktop preserves `?tab=` state.
+- **Secrets**: `.env.example` files (root, `os/`, `artifacts/api-server/`) contained real credential values; scrubbed to placeholders. **The exposed keys remain in git history and must be rotated** (OpenAI, Gemini, xAI, Google Maps, database URL, Stripe webhook secret, academy/business webhook secrets).
+- **Repo hygiene**: removed `.gmp_cache/` (tool cache), `bun.lock` (npm/pnpm are the package managers in use), tracked `os/.output/` build artifacts (already covered by `os/.gitignore`), and leftover Replit files (`.replitignore`, `pyproject.toml`, `.gitignore` block).

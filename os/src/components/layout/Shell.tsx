@@ -197,11 +197,14 @@ export function Shell() {
   useEffect(() => {
     if (!isInsidePhone || typeof window === "undefined") return;
     try {
-      window.parent?.postMessage({ type: "forge-route", href: pathname }, window.location.origin);
+      const href = searchStr
+        ? `${pathname}${searchStr.startsWith("?") ? searchStr : `?${searchStr}`}`
+        : pathname;
+      window.parent?.postMessage({ type: "forge-route", href }, window.location.origin);
     } catch {
       // Ignore cross-origin parent frames
     }
-  }, [isInsidePhone, pathname]);
+  }, [isInsidePhone, pathname, searchStr]);
 
   const switchViewMode = (mode: ViewportMode, syncedPath?: string) => {
     setViewMode(mode);
@@ -210,8 +213,16 @@ export function Shell() {
     } catch {
       // Ignore storage failures
     }
-    if (mode === "desktop" && syncedPath && syncedPath !== pathname) {
-      void navigate({ to: syncedPath as AreaPath });
+    if (mode === "desktop" && syncedPath) {
+      const [targetPath, targetQuery] = syncedPath.split("?", 2);
+      if (targetPath !== pathname || targetQuery) {
+        void navigate({
+          to: targetPath as AreaPath,
+          search: targetQuery
+            ? (Object.fromEntries(new URLSearchParams(targetQuery)) as never)
+            : undefined,
+        });
+      }
     }
   };
 

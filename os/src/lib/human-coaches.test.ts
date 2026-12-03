@@ -22,7 +22,7 @@ describe("FORM Human Coach Identity & Motion Registry", () => {
     assert.deepEqual(ids, new Set(["nova", "atlas", "kai", "maya", "jade", "orion"]));
 
     const portraits = new Set<string>();
-    const publicDir = path.resolve(process.cwd(), "os/public");
+    const publicDir = path.resolve(import.meta.dirname, "../../public");
 
     for (const coach of HUMAN_COACHES) {
       assert.ok(!portraits.has(coach.portraitSrc), `Duplicate portrait for ${coach.id}`);

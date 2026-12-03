@@ -39,6 +39,7 @@ async function chat(
   opts?: { maxTokens?: number; jsonMode?: boolean },
 ): Promise<ChatResult> {
   const gemini = getGeminiClient();
+  let geminiError: string | null = null;
   if (gemini) {
     try {
       const response = await gemini.models.generateContent({
@@ -50,20 +51,23 @@ async function chat(
         },
       });
       const text = (response.text ?? "").trim();
-      if (!text) return { ok: false, error: "Gemini returned an empty response.", provider: "google_gemini_server" };
-      return { ok: true, text, provider: "google_gemini_server", model: "gemini-4-hydrogen" };
+      if (text) return { ok: true, text, provider: "google_gemini_server", model: "gemini-4-hydrogen" };
+      geminiError = "Gemini returned an empty response.";
     } catch (err) {
       const msg = err instanceof Error ? err.message : "Gemini request failed";
-      return { ok: false, error: `Gemini API error: ${msg}`, provider: "google_gemini_server" };
+      geminiError = `Gemini API error: ${msg}`;
     }
+    // Fall through to the xAI fallback on any Gemini failure.
   }
 
   const xaiKey = process.env.XAI_API_KEY;
   if (!xaiKey) {
     return {
       ok: false,
-      error: "Cloud AI provider is not configured in this environment (deterministic local intelligence remains active).",
-      provider: "none",
+      error:
+        geminiError ??
+        "Cloud AI provider is not configured in this environment (deterministic local intelligence remains active).",
+      provider: geminiError ? "google_gemini_server" : "none",
     };
   }
 
@@ -81,7 +85,14 @@ async function chat(
         ],
       }),
     });
-    if (!res.ok) return { ok: false, error: `xAI API error ${res.status}`, provider: "xai_server" };
+    if (!res.ok) {
+      const xaiError = `xAI API error ${res.status}`;
+      return {
+        ok: false,
+        error: geminiError ? `${geminiError} Fallback also failed: ${xaiError}` : xaiError,
+        provider: "xai_server",
+      };
+    }
     const body = (await res.json()) as { choices: { message: { content: string } }[] };
     return {
       ok: true,
@@ -91,12 +102,18 @@ async function chat(
     };
   } catch (err) {
     const msg = err instanceof Error ? err.message : "Network error";
-    return { ok: false, error: `Cloud AI request failed: ${msg}`, provider: "xai_server" };
+    const xaiError = `Cloud AI request failed: ${msg}`;
+    return {
+      ok: false,
+      error: geminiError ? `${geminiError} Fallback also failed: ${xaiError}` : xaiError,
+      provider: "xai_server",
+    };
   }
 }
 
 async function chatVision(system: string, user: string, imageDataUrl: string): Promise<ChatResult> {
   const gemini = getGeminiClient();
+  let geminiError: string | null = null;
   if (gemini) {
     try {
       const match = imageDataUrl.match(/^data:(image\/[a-zA-Z0-9.+-]+);base64,(.+)$/);
@@ -117,20 +134,23 @@ async function chatVision(system: string, user: string, imageDataUrl: string): P
         },
       });
       const text = (response.text ?? "").trim();
-      if (!text) return { ok: false, error: "Gemini Vision returned empty response.", provider: "google_gemini_server" };
-      return { ok: true, text, provider: "google_gemini_server", model: "gemini-4-hydrogen" };
+      if (text) return { ok: true, text, provider: "google_gemini_server", model: "gemini-4-hydrogen" };
+      geminiError = "Gemini Vision returned empty response.";
     } catch (err) {
       const msg = err instanceof Error ? err.message : "Gemini vision request failed";
-      return { ok: false, error: `Gemini Vision error: ${msg}`, provider: "google_gemini_server" };
+      geminiError = `Gemini Vision error: ${msg}`;
     }
+    // Fall through to the xAI fallback on any Gemini failure.
   }
 
   const xaiKey = process.env.XAI_API_KEY;
   if (!xaiKey) {
     return {
       ok: false,
-      error: "Cloud vision provider is not configured in this environment — edit or type items manually.",
-      provider: "none",
+      error:
+        geminiError ??
+        "Cloud vision provider is not configured in this environment — edit or type items manually.",
+      provider: geminiError ? "google_gemini_server" : "none",
     };
   }
   try {
@@ -153,7 +173,14 @@ async function chatVision(system: string, user: string, imageDataUrl: string): P
         ],
       }),
     });
-    if (!res.ok) return { ok: false, error: `xAI vision error ${res.status}`, provider: "xai_server" };
+    if (!res.ok) {
+      const xaiError = `xAI vision error ${res.status}`;
+      return {
+        ok: false,
+        error: geminiError ? `${geminiError} Fallback also failed: ${xaiError}` : xaiError,
+        provider: "xai_server",
+      };
+    }
     const body = (await res.json()) as { choices: { message: { content: string } }[] };
     return {
       ok: true,
@@ -163,7 +190,12 @@ async function chatVision(system: string, user: string, imageDataUrl: string): P
     };
   } catch (err) {
     const msg = err instanceof Error ? err.message : "Vision request failed";
-    return { ok: false, error: `Cloud vision failed: ${msg}`, provider: "xai_server" };
+    const xaiError = `Cloud vision failed: ${msg}`;
+    return {
+      ok: false,
+      error: geminiError ? `${geminiError} Fallback also failed: ${xaiError}` : xaiError,
+      provider: "xai_server",
+    };
   }
 }
 

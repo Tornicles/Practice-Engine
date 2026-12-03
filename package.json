@@ -14,12 +14,7 @@
     "os"
   ],
   "devDependencies": {
-    "@types/google.maps": "^3.67.0",
     "prettier": "^3.9.6",
     "typescript": "~5.9.3"
-  },
-  "dependencies": {
-    "@google/genai": "^3.6.1",
-    "@vis.gl/react-google-maps": "^1.10.2"
   }
 }
