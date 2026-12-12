@@ -3,6 +3,10 @@ import fs from "node:fs";
 import path from "node:path";
 import { describe, it } from "node:test";
 import {
+  ARCHETYPE_MOTIONS,
+  resolveAnimationArchetype,
+} from "./exercise-animation";
+import {
   CORE_MOTION_EXERCISES,
   HUMAN_COACHES,
   REAL_PERSON_REFERENCE_VIDEOS,
@@ -10,6 +14,7 @@ import {
   buildCoachCoverageMatrix,
   compileCoachMotionManifest,
   createInitialCoachWorkoutPlaybackState,
+  getCoachRigPalette,
   getRequiredOfflineUrlsForCoach,
   reduceCoachWorkoutPlayback,
   resolveCoachMotionAsset,
@@ -214,5 +219,36 @@ describe("FORM Human Coach Identity & Motion Registry", () => {
     const atlasPack = getRequiredOfflineUrlsForCoach("atlas");
     assert.ok(atlasPack.urls.includes("/human-coaches/portraits/atlas-portrait.png"));
     assert.ok(!atlasPack.urls.some((u) => u.includes("nova")));
+  });
+
+  it("gives every coach an animated-rig palette and face so the demo always moves", () => {
+    const hex = /^#[0-9a-f]{6}$/i;
+    for (const coach of HUMAN_COACHES) {
+      const palette = getCoachRigPalette(coach.id);
+      for (const key of ["skin", "kit", "shorts", "hair"] as const) {
+        assert.match(palette[key], hex, `${coach.id} palette.${key} must be a hex color`);
+      }
+      assert.ok(coach.faceSrc.endsWith("-face.png"), `${coach.id} needs a face image for the rig head`);
+    }
+    // Unknown ids fall back to Nova's palette instead of crashing the stage.
+    assert.deepEqual(getCoachRigPalette("nobody"), getCoachRigPalette("nova"));
+  });
+
+  it("resolves movement patterns by name for ids outside the knowledge catalog", () => {
+    assert.equal(resolveAnimationArchetype("deadlift"), "hinge");
+    assert.equal(resolveAnimationArchetype("custom-kettlebell-swing"), "hinge");
+    assert.equal(resolveAnimationArchetype("wall-sit"), "squat");
+  });
+
+  it("resolves an animated movement pattern for every core motion exercise", () => {
+    for (const def of CORE_MOTION_EXERCISES) {
+      for (const catalogId of def.catalogExerciseIds) {
+        const archetype = resolveAnimationArchetype(catalogId);
+        const motion = ARCHETYPE_MOTIONS[archetype];
+        assert.ok(motion, `No animated motion for ${catalogId}`);
+        assert.ok(motion.frames.length >= 2, `Motion for ${catalogId} needs keyframes`);
+        assert.ok(motion.durationMs > 0, `Motion for ${catalogId} needs a duration`);
+      }
+    }
   });
 });

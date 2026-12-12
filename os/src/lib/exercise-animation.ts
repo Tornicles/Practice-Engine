@@ -933,8 +933,9 @@ export function resolveAnimationArchetype(exerciseId: string): AnimationArchetyp
   if (direct) return direct;
 
   const ex = exerciseKnowledgeById.get(exerciseId);
-  if (!ex) return "squat";
 
+  // Name patterns run even when the id is missing from the knowledge catalog
+  // (custom exercises, alias ids) so e.g. "deadlift" still hinges instead of squatting.
   const id = exerciseId.toLowerCase();
   if (/lunge|split|step-up|curtsy|skater|pistol/.test(id)) return "lunge";
   if (/bridge|hip-thrust|frog-pump|clamshell/.test(id)) return "gluteBridge";
@@ -956,6 +957,8 @@ export function resolveAnimationArchetype(exerciseId: string): AnimationArchetyp
   if (/hinge|rdl|deadlift|swing|good-morning|pullthrough/.test(id)) return "hinge";
   if (/squat|sit|sumo|box-jump|broad-jump/.test(id)) return "squat";
   if (/child|breath|savasana|stretch|pigeon|hamstring|quad-stretch|hip-flexor|downward|warrior|tree/.test(id)) return "rest";
+
+  if (!ex) return "squat";
 
   switch (ex.pattern) {
     case "push":

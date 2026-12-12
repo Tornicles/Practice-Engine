@@ -106,7 +106,7 @@ export function HumanCoachPicker({
                 <span className="text-foreground">Reviewed Motion Clips:</span>{" "}
                 {countReviewedAssetsForCoach(selectedCoach.id) > 0
                   ? `${countReviewedAssetsForCoach(selectedCoach.id)} reviewed preview (Bodyweight squat · pulse preview)`
-                  : "0 reviewed video clips yet (approved portrait preserved; no generic body substituted)"}
+                  : "0 reviewed video clips yet — animated avatar demo performs every exercise in this coach’s likeness"}
               </div>
             </div>
           </div>
@@ -170,7 +170,7 @@ export function HumanCoachPicker({
                   <div className="text-[0.6875rem] text-muted-foreground">{coach.specialty}</div>
                 </div>
                 <div className="pt-1 font-mono text-[0.625rem] text-muted-foreground">
-                  {clips > 0 ? "1 reviewed video · pulse" : "Portrait · video pending"}
+                  {clips > 0 ? "1 reviewed video · pulse" : "Animated demo · video pending"}
                 </div>
               </div>
             </button>
@@ -386,7 +386,7 @@ export function HumanCoachStudio() {
                             ? "Reviewed video"
                             : hasAlt
                               ? "Pulse preview · Standard pending"
-                              : "Portrait · Pending"}
+                              : "Animated demo"}
                         </div>
                       </button>
                     );
@@ -468,7 +468,7 @@ export function HumanCoachStudio() {
                         <div className="truncate text-xs font-semibold text-foreground">{coach.name}</div>
                         <div className="truncate text-[0.6875rem] text-muted-foreground">{coach.specialty}</div>
                         <div className="mt-0.5 font-mono text-[0.625rem] text-muted-foreground">
-                          {count > 0 ? "1 pulse video" : "Portrait only"}
+                          {count > 0 ? "1 pulse video" : "Animated demo"}
                         </div>
                       </div>
                     </button>

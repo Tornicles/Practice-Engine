@@ -775,7 +775,7 @@ function TodaySession() {
                 }}
               />
               <p className="mt-2 text-[0.6875rem] text-muted-foreground">
-                Video demonstration is a visual reference only — logging sets and reps below stays strictly under your control.
+                Your coach demonstrates each movement with you — a visual reference only; logging sets and reps below stays strictly under your control.
               </p>
             </div>
           );

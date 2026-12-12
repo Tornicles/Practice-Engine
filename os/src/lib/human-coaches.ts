@@ -466,6 +466,37 @@ export function getHumanCoachById(id: unknown): HumanCoachIdentityReference {
   return HUMAN_COACHES.find((c) => c.id === safeId) ?? HUMAN_COACHES[0];
 }
 
+export interface CoachRigPalette {
+  skin: string;
+  kit: string;
+  shorts: string;
+  hair: string;
+}
+
+/**
+ * Animated-rig palettes derived from each coach's approved visualSpec
+ * (skin tone, kit colors, hair) so the animated demo body matches the
+ * coach's portrait identity. The coach's own face image rides on the rig head.
+ */
+export const COACH_RIG_PALETTES: Record<HumanCoachId, CoachRigPalette> = {
+  // Warm brown skin; black tee with lime piping; charcoal leggings; dark curly puff.
+  nova: { skin: "#8a5a3b", kit: "#171a1f", shorts: "#23272e", hair: "#14100d" },
+  // Deep brown skin; charcoal tank; black shorts; short tight curls.
+  atlas: { skin: "#5d3a24", kit: "#2b2f36", shorts: "#14161a", hair: "#100d0b" },
+  // Light-medium East Asian complexion; black tee with lime tab; black joggers.
+  kai: { skin: "#e8b98f", kit: "#171a1f", shorts: "#171a1f", hair: "#1c1a18" },
+  // Warm olive-brown South Asian complexion; black quarter-zip; charcoal leggings.
+  maya: { skin: "#a06a42", kit: "#171a1f", shorts: "#23272e", hair: "#171310" },
+  // Fair complexion; forest-green racerback; charcoal leggings; auburn ponytail.
+  jade: { skin: "#f1c7a6", kit: "#1f4d2e", shorts: "#23272e", hair: "#8a3b1e" },
+  // Medium-tan; deep navy tee and pants; salt-and-pepper hair.
+  orion: { skin: "#c98d64", kit: "#1b2a4a", shorts: "#1b2a4a", hair: "#6b7480" },
+};
+
+export function getCoachRigPalette(id: unknown): CoachRigPalette {
+  return COACH_RIG_PALETTES[normalizeHumanCoachId(id)] ?? COACH_RIG_PALETTES.nova;
+}
+
 export function mapExerciseIdToCoreMotionExercise(exerciseId: string): CoreMotionExerciseId | null {
   const normalized = exerciseId.trim().toLowerCase();
   for (const def of CORE_MOTION_EXERCISES) {

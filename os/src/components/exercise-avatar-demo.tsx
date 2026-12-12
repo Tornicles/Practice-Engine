@@ -24,36 +24,74 @@ export function ExerciseAvatarDemo({
   size = "md",
   showControls = true,
   className,
+  portraitSrc,
+  paletteOverride,
+  playing: controlledPlaying,
+  onPlayingChange,
+  replayNonce = 0,
+  fill = false,
 }: {
   exerciseId?: string;
   archetype?: AnimationArchetype;
   prop?: ExerciseProp;
-  spec: AvatarSpec;
-  stage: AvatarStage;
+  /** User avatar spec. Optional when portraitSrc + paletteOverride fully describe the figure (coach mode). */
+  spec?: AvatarSpec;
+  stage?: AvatarStage;
   size?: "sm" | "md" | "lg";
   showControls?: boolean;
   className?: string;
+  /** Explicit head portrait (e.g. the selected coach's face) — overrides the spec portrait. */
+  portraitSrc?: string;
+  /** Explicit body palette (e.g. the selected coach's kit) — overrides the spec palette. */
+  paletteOverride?: { skin: string; kit: string; shorts: string; hair: string };
+  /** Controlled playback. When provided, the internal toggle reports via onPlayingChange. */
+  playing?: boolean;
+  onPlayingChange?: (playing: boolean) => void;
+  /** Bump to restart the motion cycle from the first frame. */
+  replayNonce?: number;
+  /** Fill the parent box instead of the fixed demo heights. */
+  fill?: boolean;
 }) {
   const uid = useId().replace(/:/g, "");
   const archetype: AnimationArchetype =
     archetypeOverride ?? (exerciseId ? resolveAnimationArchetype(exerciseId) : "squat");
   const prop: ExerciseProp = propOverride ?? (exerciseId ? resolveExerciseProp(exerciseId) : "none");
   const motion = ARCHETYPE_MOTIONS[archetype] ?? ARCHETYPE_MOTIONS.squat;
-  const palette = resolveAvatarAppearance(spec);
-  const portrait = resolveAvatarPortrait(spec);
-  const stageMeta = STAGE_META[stage];
+  const effectiveSpec: AvatarSpec =
+    spec ?? { skin: "#c98d64", color: "#F7B32B", style: "spark" };
+  const palette = paletteOverride
+    ? { ...paletteOverride, accessory: "none" as const }
+    : resolveAvatarAppearance(effectiveSpec);
+  const portrait = portraitSrc
+    ? { src: portraitSrc, isTallPortrait: false }
+    : resolveAvatarPortrait(effectiveSpec);
+  const stageMeta = STAGE_META[stage ?? "spark"];
 
-  const [playing, setPlaying] = useState(true);
+  const [internalPlaying, setInternalPlaying] = useState(true);
+  const playing = controlledPlaying ?? internalPlaying;
+  const setPlaying = (next: boolean | ((prev: boolean) => boolean)) => {
+    const value = typeof next === "function" ? next(playing) : next;
+    if (controlledPlaying === undefined) setInternalPlaying(value);
+    onPlayingChange?.(value);
+  };
   const [progress, setProgress] = useState(0.18);
   const rafRef = useRef<number | null>(null);
   const lastTsRef = useRef<number | null>(null);
+
+  // Restart the motion cycle on exercise change or explicit replay.
+  useEffect(() => {
+    setProgress(0.02);
+    lastTsRef.current = null;
+  }, [archetype, replayNonce]);
 
   useEffect(() => {
     if (!playing) {
       lastTsRef.current = null;
       return;
     }
+    // In controlled mode the parent owns reduced-motion policy (explicit Play still animates).
     const reduced =
+      controlledPlaying === undefined &&
       typeof window !== "undefined" &&
       window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
     if (reduced) return;
@@ -71,7 +109,7 @@ export function ExerciseAvatarDemo({
       if (rafRef.current !== null) window.cancelAnimationFrame(rafRef.current);
       lastTsRef.current = null;
     };
-  }, [playing, motion.durationMs]);
+  }, [playing, motion.durationMs, controlledPlaying]);
 
   const pose = interpolatePose(archetype, progress);
   const skel = computeSkeleton(pose);
@@ -86,12 +124,13 @@ export function ExerciseAvatarDemo({
     x: r2(skel.hip.x + (skel.kneeR.x - skel.hip.x) * 0.56),
     y: r2(skel.hip.y + (skel.kneeR.y - skel.hip.y) * 0.56),
   };
-  const heightClass = size === "sm" ? "h-24" : size === "lg" ? "h-40" : "h-32";
+  const heightClass = fill ? "h-full w-full" : size === "sm" ? "h-24" : size === "lg" ? "h-40" : "h-32";
 
   return (
     <div
       className={cn(
-        "relative overflow-hidden rounded-md border border-border bg-[#0d1117]",
+        "relative overflow-hidden bg-[#0d1117]",
+        fill ? "" : "rounded-md border border-border",
         heightClass,
         className,
       )}

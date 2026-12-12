@@ -1,7 +1,13 @@
-import { AlertCircle, Pause, Play, RefreshCw, RotateCcw, VideoOff } from "lucide-react";
+import { AlertCircle, Pause, Play, RefreshCw, RotateCcw } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { ExerciseAvatarDemo } from "@/components/exercise-avatar-demo";
 import { Button } from "@/components/ui/button";
 import {
+  ARCHETYPE_MOTIONS,
+  resolveAnimationArchetype,
+} from "@/lib/exercise-animation";
+import {
+  getCoachRigPalette,
   getHumanCoachById,
   getStandardVariantForExercise,
   resolveCoachMotionAsset,
@@ -129,16 +135,23 @@ export function HumanCoachStage({
 
   const [loadStatus, setLoadStatus] = useState<StageLoadStatus>(asset ? "loading" : "unavailable");
   const [playback, setPlayback] = useState<StagePlaybackState>("paused");
+  // Animated coach rig fallback: when no reviewed video clip exists for this
+  // coach + exercise, the coach's own avatar (face + kit colors) performs the
+  // movement pattern so the demo always moves with the user.
+  const rigMode = !asset;
+  const [rigPlaying, setRigPlaying] = useState(false);
+  const [rigReplayNonce, setRigReplayNonce] = useState(0);
+  const rigMotionSeconds =
+    (ARCHETYPE_MOTIONS[resolveAnimationArchetype(exerciseId)]?.durationMs ?? 2100) / 1000;
+
+  useEffect(() => {
+    if (rigMode) setRigPlaying(!reducedMotion);
+  }, [rigMode, coachId, exerciseId, reducedMotion]);
   const [currentTime, setCurrentTime] = useState<number>(0);
   const [duration, setDuration] = useState<number>(asset?.durationSeconds ?? 0);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const [retryCount, setRetryCount] = useState<number>(0);
-  const [portraitFailed, setPortraitFailed] = useState<boolean>(false);
   const [seeking, setSeeking] = useState<boolean>(false);
-
-  useEffect(() => {
-    setPortraitFailed(false);
-  }, [coach.portraitSrc]);
 
   const onPlaybackSnapshotRef = useRef(onPlaybackSnapshot);
   onPlaybackSnapshotRef.current = onPlaybackSnapshot;
@@ -416,7 +429,18 @@ export function HumanCoachStage({
   useEffect(() => {
     if (!externalCommand || externalCommand.nonce === lastExternalNonceRef.current) return;
     lastExternalNonceRef.current = externalCommand.nonce;
-    if (!asset) return;
+    if (!asset) {
+      // Animated rig fallback follows the same workout play/pause commands.
+      if (externalCommand.action === "pause") {
+        setRigPlaying(false);
+      } else if (externalCommand.action === "play") {
+        setRigPlaying(true);
+      } else if (externalCommand.action === "replay") {
+        setRigReplayNonce((n) => n + 1);
+        setRigPlaying(true);
+      }
+      return;
+    }
     if (externalCommand.action === "pause") {
       pauseMedia(false);
     } else if (externalCommand.action === "play") {
@@ -428,10 +452,20 @@ export function HumanCoachStage({
 
   // Emit state snapshots for parent observers
   useEffect(() => {
+    if (rigMode) {
+      emitSnapshot("ready", rigPlaying ? "playing" : "paused", 0, rigMotionSeconds);
+      return;
+    }
     emitSnapshot(loadStatus, playback, currentTime, duration);
-  }, [currentTime, duration, emitSnapshot, loadStatus, playback]);
+  }, [currentTime, duration, emitSnapshot, loadStatus, playback, rigMode, rigPlaying, rigMotionSeconds]);
 
   const handleTogglePlay = () => {
+    if (rigMode) {
+      const next = !rigPlaying;
+      setRigPlaying(next);
+      onUserPlayStateChange?.(next, 0);
+      return;
+    }
     if (!asset || !videoRef.current) return;
     if (playback === "playing") {
       pauseMedia(true);
@@ -463,7 +497,7 @@ export function HumanCoachStage({
   };
 
   const statusText = useMemo(() => {
-    if (!asset) return "Portrait only · Motion pending";
+    if (!asset) return rigPlaying ? "Animated coach demo · Playing" : "Animated coach demo · Paused";
     if (loadStatus === "loading") return "Loading coach video…";
     if (loadStatus === "error") return "Video playback error";
     if (playback === "playing") return "Video playing · Fixed front view";
@@ -471,7 +505,7 @@ export function HumanCoachStage({
     if (playback === "blocked") return "Playback paused by browser · Tap Play";
     if (playback === "ended") return "Preview finished · Tap Replay";
     return "Video ready · Fixed front view";
-  }, [asset, loadStatus, playback]);
+  }, [asset, loadStatus, playback, rigPlaying]);
 
   const stageHeight = heightClass ?? (compact ? "h-64 sm:h-72" : "h-[360px] sm:h-[420px]");
 
@@ -483,8 +517,9 @@ export function HumanCoachStage({
       data-identity-version={coach.identityVersion}
       data-exercise-id={exerciseId}
       data-variant-id={effectiveVariantId}
-      data-load-status={loadStatus}
-      data-playback-state={playback}
+      data-load-status={rigMode ? "ready" : loadStatus}
+      data-playback-state={rigMode ? (rigPlaying ? "playing" : "paused") : playback}
+      data-demo-mode={rigMode ? "animated-rig" : "video"}
       data-asset-id={asset?.id ?? "none"}
       className={cn("rounded-lg border border-border bg-card p-3.5", className)}
     >
@@ -566,28 +601,29 @@ export function HumanCoachStage({
             ) : null}
           </>
         ) : (
-          <div className="relative flex h-full w-full items-center justify-center">
-            {!portraitFailed ? (
-              <img
-                key={coach.portraitSrc}
-                src={coach.portraitSrc}
-                alt={`${coach.name} full-body approved reference portrait`}
-                referrerPolicy="no-referrer"
-                onError={() => setPortraitFailed(true)}
-                className="h-full w-full object-contain"
-              />
-            ) : (
-              <div className="flex flex-col items-center gap-1.5 px-4 text-center text-xs text-muted-foreground">
-                <VideoOff className="size-6" />
-                <span>{coach.name} portrait unavailable</span>
-              </div>
-            )}
+          <div className="relative h-full w-full">
+            {/* Animated coach rig: the selected coach's own face + kit colors perform
+                the exercise movement pattern, looping in sync with the workout. */}
+            <ExerciseAvatarDemo
+              exerciseId={exerciseId}
+              stage="spark"
+              fill
+              showControls={false}
+              portraitSrc={coach.faceSrc}
+              paletteOverride={getCoachRigPalette(coach.id)}
+              playing={rigPlaying}
+              onPlayingChange={(next) => {
+                setRigPlaying(next);
+                onUserPlayStateChange?.(next, 0);
+              }}
+              replayNonce={rigReplayNonce}
+            />
             <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/55 to-transparent px-3.5 pb-3 pt-8 text-left">
               <div className="text-xs font-medium text-white">
-                Motion clip unavailable for {coach.name} ({effectiveVariantId})
+                {coach.name} is doing this exercise with you
               </div>
               <div className="mt-0.5 text-[0.6875rem] text-neutral-300">
-                Approved portrait shown statically — no other coach or generic 3D model is substituted.
+                Animated demo in {coach.name}’s likeness — no reviewed video clip for this exercise yet.
               </div>
             </div>
           </div>
@@ -692,8 +728,53 @@ export function HumanCoachStage({
           </p>
         </div>
       ) : (
-        <div className="mt-2.5 text-[0.6875rem] leading-relaxed text-muted-foreground">
-          {resolution.reason}
+        <div className="mt-3 space-y-2">
+          <div className="flex flex-wrap items-center gap-2">
+            <Button
+              type="button"
+              size="sm"
+              className="min-h-[40px] whitespace-nowrap"
+              aria-pressed={rigPlaying}
+              onClick={handleTogglePlay}
+            >
+              {rigPlaying ? (
+                <>
+                  <Pause className="mr-1.5 size-3.5" />
+                  Pause demonstration
+                </>
+              ) : (
+                <>
+                  <Play className="mr-1.5 size-3.5" />
+                  Play demonstration
+                </>
+              )}
+            </Button>
+            <Button
+              type="button"
+              size="sm"
+              variant="outline"
+              className="min-h-[40px] whitespace-nowrap"
+              onClick={() => {
+                setRigReplayNonce((n) => n + 1);
+                setRigPlaying(true);
+                onUserPlayStateChange?.(true, 0);
+              }}
+            >
+              <RotateCcw className="mr-1.5 size-3.5" />
+              Replay
+            </Button>
+            <div className="ml-auto font-mono text-xs tabular-nums text-muted-foreground">
+              {rigMotionSeconds.toFixed(1)}s loop
+            </div>
+          </div>
+          <p className="text-[0.6875rem] leading-relaxed text-muted-foreground">
+            {resolution.reason} Until a reviewed clip lands, {coach.name}’s animated avatar performs
+            the movement pattern in sync with your workout — a visual reference only; logging sets and
+            reps stays strictly under your control.
+            {reducedMotion
+              ? " Reduced motion is active — the demo holds still until you press Play."
+              : ""}
+          </p>
         </div>
       )}
     </section>
